@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-11-28 | guess the grade (lv answers, A–D → Grade 1/3/5/8; D = 3rd mvt Presto) + plan phone + end card · Moonlight Sonata | Guess the grade: Moonlight Sonata 🌙 Grade 1 to 8 #shorts | mn |
+| 2026-11-28 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Beethoven 5th | Guess the grade: Beethoven's 5th ⚡ Grade 1 to 8 #shorts | b5 |
+| 2026-11-28 | gets harder (lv, levels 1–4) + plan phone + end card · God Rest Ye Merry Gentlemen | God Rest Ye Merry Gentlemen but it gets HARDER 🎄😳 #shorts | gr |
 | 2026-11-27 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Jingle Bells | Guess the grade: Jingle Bells 🔔 Grade 1 to 8 #shorts | jg |
 | 2026-11-27 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Happy Birthday | Guess the grade: Happy Birthday 🎂 Grade 1 to 8 #shorts | hbg |
 | 2026-11-27 | guess the song Easy → Impossible (lv) + plan phone + end card · Mountain King, Swan Lake, Carol of the Bells, Bach Toccata in D minor | Guess the song #6: Easy → Impossible 💀 #shorts | g6 |
