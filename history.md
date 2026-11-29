@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-11-29 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · We Wish You a Merry Christmas | Guess the grade: We Wish You a Merry Christmas 🎄 Grade 1 to 8 #shorts | ww |
+| 2026-11-29 | but epic (lv, calm → brighter → bigger → EPIC) + plan phone + end card · Für Elise | Für Elise but it gets EPIC 🔥 #shorts | fz |
+| 2026-11-29 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Joy to the World | Guess the grade: Joy to the World ⭐ Grade 1 to 8 #shorts | jw |
 | 2026-11-28 | guess the grade (lv answers, A–D → Grade 1/3/5/8; D = 3rd mvt Presto) + plan phone + end card · Moonlight Sonata | Guess the grade: Moonlight Sonata 🌙 Grade 1 to 8 #shorts | mn |
 | 2026-11-28 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Beethoven 5th | Guess the grade: Beethoven's 5th ⚡ Grade 1 to 8 #shorts | b5 |
 | 2026-11-28 | gets harder (lv, levels 1–4) + plan phone + end card · God Rest Ye Merry Gentlemen | God Rest Ye Merry Gentlemen but it gets HARDER 🎄😳 #shorts | gr |
