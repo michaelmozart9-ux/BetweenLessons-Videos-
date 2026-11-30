@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-11-30 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Silent Night | Guess the grade: Silent Night 🌟 Grade 1 to 8 #shorts | sg |
+| 2026-11-30 | guess the song Easy → Impossible (lv) + plan phone + end card · Ode to Joy, Canon in D, Vivaldi Spring, Turkish March | Guess the song #7: Easy → Impossible 💀 #shorts | g7 |
+| 2026-11-30 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Hall of the Mountain King | Guess the grade: Mountain King 👹 Grade 1 to 8 #shorts | mg |
 | 2026-11-29 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · We Wish You a Merry Christmas | Guess the grade: We Wish You a Merry Christmas 🎄 Grade 1 to 8 #shorts | ww |
 | 2026-11-29 | but epic (lv, calm → brighter → bigger → EPIC) + plan phone + end card · Für Elise | Für Elise but it gets EPIC 🔥 #shorts | fz |
 | 2026-11-29 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Joy to the World | Guess the grade: Joy to the World ⭐ Grade 1 to 8 #shorts | jw |
