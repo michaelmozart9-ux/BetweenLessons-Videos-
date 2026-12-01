@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Inter"; font-weight: 900; src: url("/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; src: url("/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-weight: 700; src: url("/node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-700-normal.woff2") format("woff2"); }
+html, body { margin: 0; background: #0E0C0A; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Inter"; color: #F5EEDC;
+  background: radial-gradient(ellipse at 30% 20%, #2A1E14 0%, #17110C 55%, #0E0B08 100%); }
+#notes { position: absolute; inset: 0; }
+#notes span { position: absolute; font-family: "Cormorant"; color: rgba(224,168,75,.10); font-size: 90px; }
+.staff { position: absolute; left: 0; right: 0; height: 1px; background: rgba(224,168,75,.07); }
+#keys { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; display: flex; opacity: .5; }
+#keys i { flex: 1; background: linear-gradient(#EDE3CF, #CDBFA5); border-right: 2px solid #8C7A60; position: relative; }
+#keys i.lit { background: linear-gradient(#F2C66B, #C89A3E); }
+#keys b { position: absolute; width: 1.4%; height: 36px; top: 0; background: #1A1410; border-radius: 0 0 4px 4px; z-index: 2; }
+#brand { position: absolute; left: 60px; top: 44px; font-weight: 800; font-size: 30px; color: #E0A84B; letter-spacing: .5px; }
+#brand small { color: #B9A78E; font-weight: 700; font-size: 22px; margin-left: 12px; }
+#chap { position: absolute; right: 60px; top: 44px; font-weight: 800; font-size: 24px; color: #B9A78E; border: 2px solid #4A3E33; border-radius: 999px; padding: 6px 18px; }
+#adtag { position: absolute; right: 60px; top: 100px; font-weight: 700; font-size: 20px; color: #B9A78E; opacity: 0; }
+#cap { position: absolute; left: 160px; right: 160px; bottom: 92px; text-align: center; font-weight: 800; font-size: 44px; line-height: 1.25; text-shadow: 0 4px 18px rgba(0,0,0,.95); }
+#cap .w { opacity: .55; } #cap .on { opacity: 1; color: #F2C66B; } #cap .done { opacity: 1; }
+.scn { position: absolute; left: 0; right: 0; top: 120px; height: 760px; opacity: 0; }
+.el { position: absolute; opacity: 0; }
+.big { font-weight: 900; font-size: 96px; line-height: 1.02; text-align: center; left: 120px; right: 120px; }
+.hl { color: #F2C66B; }
+.card { background: rgba(26,20,15,.92); border: 2px solid #4A3E33; border-radius: 34px; box-shadow: 0 30px 70px rgba(0,0,0,.5); padding: 36px 44px; }
+.vs { font-weight: 900; font-size: 84px; color: #E0A84B; }
+.k { font-weight: 900; font-size: 74px; } .lbl { font-weight: 800; font-size: 34px; color: #B9A78E; margin-top: 6px; }
+.row { display: flex; align-items: center; gap: 26px; font-weight: 800; font-size: 50px; }
+.ico { width: 92px; height: 92px; border-radius: 26px; display: grid; place-items: center; font-size: 54px; background: #2A2018; flex: none; }
+.x { color: #E5484D; font-weight: 900; } .ok { color: #3ECF8E; font-weight: 900; }
+.src { font-weight: 700; font-size: 26px; color: #9C8B74; }
+.bar { position: absolute; height: 150px; border-radius: 26px; display: flex; flex-direction: column; justify-content: center; padding-left: 30px; font-weight: 900; font-size: 46px; overflow: hidden; color: #17110C; }
+.bar small { font-weight: 800; font-size: 28px; opacity: .8; }
+.pill { display: inline-block; background: #E0A84B; color: #17110C; font-weight: 900; font-size: 64px; border-radius: 999px; padding: 18px 56px; }
+</style></head><body>
+<div id="stage">
+  <div id="notes"></div>
+  <div id="keys"></div>
+  <div id="brand">🎹 Between Lessons <small>piano practice, explained</small></div>
+  <div id="chap"></div>
+  <div id="adtag">Promotion of our own product</div>
+  <div id="scenes"></div>
+  <div id="cap"></div>
+</div>
+<script type="module" src="./scene.js"></script>
+</body></html>

@@ -1,0 +1,16 @@
+# Long-form: "Does longer piano practice = more progress?" Segments: (id, scene, text). Facts checked 1 Dec 2026:
+# Duke, Simmons & Cash 2009 (JRME 56(4)); Macnamara et al. 2014 (Psych Sci); Platz et al. 2014 (Frontiers);
+# Simmons 2012 (JRME 59(4)); Wiseheart et al. 2017 (PLOS ONE).
+SEGS = [
+ ("s1", "hook", "Does practising longer actually make you better at piano? Two hours on a Sunday, or twenty minutes a day? Researchers have actually tested this. And the answer is not what most people expect."),
+ ("s2", "log", "Most of us measure practice in minutes. Thirty minutes. An hour. A practice log full of numbers. But time is just the container. What really matters is what you put inside it."),
+ ("s3", "study", "In two thousand and nine, three music researchers in Texas gave seventeen advanced piano students a hard, three bar passage from a Shostakovich concerto. They let them practise it however they wanted, recorded everything, and then tested them the next day."),
+ ("s4", "result", "Here is the surprise. How long they practised did not predict how well they played the next day. And neither did how many times they repeated the passage."),
+ ("s5", "three", "So what did the best players do differently? Three things. One. When they made a mistake, they found exactly where it happened, and fixed that one spot. Two. They slowed down until they could play it correctly. Three. They repeated it correctly, again and again, before moving on. Not just playing it. Getting it right."),
+ ("s6", "time", "So does practice time not matter at all? It does. Bigger studies of musicians show that more practice over the years goes along with higher skill. But researchers still argue about how much of the difference it explains. Time matters, but it is not the whole story. How you practise is the part you can change today."),
+ ("s7", "sleep", "There is one more twist. Your brain keeps working after you stop playing. In one study, musicians who had a full day and a night of sleep between practice sessions made fewer errors than those who practised with only short breaks. Not every study finds this, especially with complete beginners. But it fits what many teachers see. A little every day often beats one huge session on Sunday."),
+ ("s8", "recipe", "So here is what a smart twenty minute session looks like. Five minutes to warm up. Ten minutes of main work on one small, hard section, slowly, at a set tempo, fixing mistakes exactly where they happen. Then five minutes to run through the whole thing. Stop. Sleep on it. And tomorrow, go a little faster."),
+ ("s9", "pitch", "That is exactly why I built Between Lessons. You tell it your piece, your grade, and how much time you really have. It gives you a day by day plan for six weeks. Warm up, main work, run through, with a tempo target for every single session. Too easy? The next session gets five percent faster. Too hard? Five percent slower. Miss a day, and it just waits for you."),
+ ("s10", "cta", "Day one is completely free, and you don't need a card. If you like it, the full plan is a one time payment, with a seven day money back guarantee. The link is in the description."),
+ ("s11", "outro", "So, does longer practice mean more progress? Not on its own. Better practice does. Comment how long you practise each day, and I will see you in the next one."),
+]
