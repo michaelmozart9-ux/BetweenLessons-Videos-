@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-01 | guess the grade (lv answers, A–D → Grade 1/3/5/8, cg notes) + plan phone + end card · Carol of the Bells | Guess the grade: Carol of the Bells 🔔 Grade 1 to 8 #shorts | cq |
+| 2026-12-01 | guess the grade (lv answers, A–D → Grade 1/3/5/8, ek notes) + plan phone + end card · Eine kleine Nachtmusik | Guess the grade: Eine kleine Nachtmusik 🎻 Grade 1 to 8 #shorts | eq |
+| 2026-12-01 | gets harder (lv, levels 1–4) + plan phone + end card · Hark! the Herald Angels Sing | Hark! the Herald Angels Sing but it gets HARDER 🎄😳 #shorts | hh |
 | 2026-11-30 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Silent Night | Guess the grade: Silent Night 🌟 Grade 1 to 8 #shorts | sg |
 | 2026-11-30 | guess the song Easy → Impossible (lv) + plan phone + end card · Ode to Joy, Canon in D, Vivaldi Spring, Turkish March | Guess the song #7: Easy → Impossible 💀 #shorts | g7 |
 | 2026-11-30 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Hall of the Mountain King | Guess the grade: Mountain King 👹 Grade 1 to 8 #shorts | mg |
