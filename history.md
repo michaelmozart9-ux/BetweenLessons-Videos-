@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-02 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Greensleeves | Guess the grade: Greensleeves 🎄 Grade 1 to 8 #shorts | gs |
+| 2026-12-02 | but epic (lv, calm → brighter → bigger → EPIC, ragtime stride) + plan phone + end card · The Entertainer | The Entertainer but it gets EPIC 🎩🔥 #shorts | te |
+| 2026-12-02 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · O Come, All Ye Faithful | Guess the grade: O Come All Ye Faithful ⭐ Grade 1 to 8 #shorts | oc |
 | 2026-12-01 | guess the grade (lv answers, A–D → Grade 1/3/5/8, cg notes) + plan phone + end card · Carol of the Bells | Guess the grade: Carol of the Bells 🔔 Grade 1 to 8 #shorts | cq |
 | 2026-12-01 | guess the grade (lv answers, A–D → Grade 1/3/5/8, ek notes) + plan phone + end card · Eine kleine Nachtmusik | Guess the grade: Eine kleine Nachtmusik 🎻 Grade 1 to 8 #shorts | eq |
 | 2026-12-01 | gets harder (lv, levels 1–4) + plan phone + end card · Hark! the Herald Angels Sing | Hark! the Herald Angels Sing but it gets HARDER 🎄😳 #shorts | hh |
