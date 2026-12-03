@@ -5,7 +5,7 @@ from plib import *
 def hands(nn, split=60):
     return [(m, b, d, ("L" if m < split else "R") if h == "A" else h, v) for m, b, d, h, v in nn]
 
-def make(HERE, levels, final_beat, ui, answers=False, kicks=None, url_after=1.0, sfx=None, tail=3.3, plan=None, ec=None):
+def make(HERE, levels, final_beat, ui, answers=False, kicks=None, url_after=1.0, sfx=None, tail=3.3, plan=None, ec=None, lastrev=0.7):
     """ec: seconds after the final chord when the big end card (Which grade are you? / betweenlessons.org) appears"""
     """plan: dict for plan.js phone (its 'at' is seconds after the final chord); tail: seconds after the chord"""
     """levels: [(notes, units, bpm, pedal)]; kicks: {section_index: [beats]}"""
@@ -15,7 +15,7 @@ def make(HERE, levels, final_beat, ui, answers=False, kicks=None, url_after=1.0,
         notes += place(hands(nn), bpm, t0, ids[i], pedal=pedal, rng=rng, final_beat=(final_beat if last else None))
         end = t0 + units * q
         if last: CHORD = t0 + final_beat * q; end = CHORD + tail
-        secs.append({"id": ids[i], "start": round(t, 3), "end": round(end, 3)}); reveal.append(round((CHORD if last else end) - 0.7, 3)); t = end
+        secs.append({"id": ids[i], "start": round(t, 3), "end": round(end, 3)}); reveal.append(round((CHORD - lastrev) if last else (end - 0.7), 3)); t = end
     DUR = round(t, 2); secs[-1]["end"] = DUR
     mix = reverb(render(notes, DUR, {s["id"]: s["end"] for s in secs}), wet=0.22)
     for s in secs[1:]: add(mix, whoosh(0.35), s["start"] - 0.2, 0.011)

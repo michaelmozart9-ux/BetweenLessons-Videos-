@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-03 | guess the grade (lv, A–D → Grade 1/3/5/8) RETENTION cut: 17 s, answer on final chord, small plan phone during D, tail 1.4 s · God Rest Ye Merry Gentlemen | Guess the grade: God Rest Ye Merry Gentlemen 🎄 Grade 1 to 8 #shorts | gw |
+| 2026-12-03 | Grade 1 vs Grade 8 (lv, grade levels 1/3/5/8) RETENTION cut: 16 s, plan phone during Grade 8, tail 1.4 s · Toccata in D minor (Bach) | Toccata in D minor: Grade 1 vs Grade 8 🦇 #shorts | tc |
+| 2026-12-03 | guess the grade (lv, A–D → Grade 1/3/5/8) RETENTION cut: 15 s, answer on final chord, plan phone during D, tail 1.4 s · Swan Lake (Tchaikovsky) | Guess the grade: Swan Lake 🦢 Grade 1 to 8 #shorts | sw |
 | 2026-12-02 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · Greensleeves | Guess the grade: Greensleeves 🎄 Grade 1 to 8 #shorts | gs |
 | 2026-12-02 | but epic (lv, calm → brighter → bigger → EPIC, ragtime stride) + plan phone + end card · The Entertainer | The Entertainer but it gets EPIC 🎩🔥 #shorts | te |
 | 2026-12-02 | guess the grade (lv answers, A–D → Grade 1/3/5/8) + plan phone + end card · O Come, All Ye Faithful | Guess the grade: O Come All Ye Faithful ⭐ Grade 1 to 8 #shorts | oc |
