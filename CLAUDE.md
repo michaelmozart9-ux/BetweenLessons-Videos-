@@ -41,6 +41,15 @@ Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on I
 - Every video asks a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
 - Tell Michael in the daily message to pin the comment "Free Day 1 plan for this piece 👉 betweenlessons.org/plan/new" on each video (and keep link in bio set); he does this by hand.
 
+## RETENTION RULES (from YouTube Studio data of the 6 Shorts with 3k+ views, 3 Dec)
+Hits: Turkish March guess the grade 5.5k (19s, 70.7% stayed), Mountain King EPIC 5.1k (15s, 65.1%), Happy Birthday harder 3.6k (15s), Carol G1 vs G8 3.6k (30s, 54.7%), Guess the song #4 3.4k (16s, 63.4%), Beethoven 5th G1 vs G8 3.0k (26s).
+- TOTAL LENGTH 14-19 s. The 15-19 s hits still had ~45-55% of viewers at the last second and >100% at the start (rewatches). The 26-30 s ones fell to ~10% by the end.
+- The famous melody must start at frame 0 (no intro, no silence). Piece name + the question on screen from frame 0.
+- Payoff (Grade 8 / final level / answer reveal) lands in the last 2-3 s, then the video ENDS within ~1.5 s. The answer reveal at the very end is what makes people watch to the end and rewatch.
+- PRODUCT TAIL MAX 1.5 s. Do NOT append a 7 s plan + end card (tail=6.8/ec=3.8 made 20-22 s videos). Instead: small plan phone (scale ~0.5) slides in DURING the last level in the top area, and the "Which grade are you? betweenlessons.org" line is an overlay on the final chord. Use tail<=1.5. The link lives in the YouTube description + pinned comment.
+- Make it loop: end on the same chord/key as the first note so the replay feels seamless.
+- Title = exact famous piece name (Mountain King still gets ~100 YouTube-search views per 2 days): e.g. "In the Hall of the Mountain King but it gets EPIC", "Guess the grade: Turkish March".
+
 ## Daily run (fires 7:31pm Europe/Dublin)
 1. Read history.md. Make 3 NEW videos for TOMORROW, each a different format, none repeating the last 2 days' formats or pieces. Mix (from YouTube data 24 Nov): NO cartoons (last 6 cartoons got 0-24 views each), NO nursery/kids songs (Twinkle 24, Deck 49, Mary 45), NO talking/explainer videos (8-16 views). Use the formats that get 1-4k views: "Grade 1 vs Grade 8 <famous classical/Christmas piece>", "Guess the grade", "<famous piece> but it gets EPIC", "Guess the song: Easy to Impossible". Famous pieces only (Carol of the Bells, Beethoven 5th, Mountain King, Turkish March, Canon, Moonlight, Für Elise, Happy Birthday...). Grade formats are preferred: they attract learners and tie to the product ("Which grade are you? Get a plan for your grade"). UPDATE 27 Nov data: "Guess the grade" is the #1 format (Turkish March 5.1k, 5 comments); daily mix = 2x Guess the grade (gtg, copy cn/jg/hbg which include the plan phone + end card) + 1 other (Max vs Zoe practice cartoon got 1k, "but EPIC"/"gets HARDER" ~900). Avoid tip-style hooks ("don't start at 100%" got 482). Every caption/description asks "Comment your guess A, B, C or D". Hook in first second, payoff before 15 s, short Between Lessons pitch at the end.
 2. Render, check sheets, encode.
