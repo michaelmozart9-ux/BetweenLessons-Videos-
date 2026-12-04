@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-04 | gets harder (lv, levels 1–4) RETENTION cut: 14 s, plan phone during level 4, tail 1.4 s · Carol of the Bells | Carol of the Bells but it gets HARDER 🔔😳 #shorts | ch |
+| 2026-12-04 | guess the grade (lv, A–D → Grade 1/3/5/8, tm notes) RETENTION cut: 16.5 s, answer on final chord, plan phone during D, tail 1.4 s · Turkish March (Mozart) | Guess the grade: Turkish March 🎹 Grade 1 to 8 #shorts | tg |
+| 2026-12-04 | guess the grade (lv, A–D → Grade 1/3/5/8, fe notes) RETENTION cut: 16 s, answer on final chord, plan phone during D, tail 1.4 s · Für Elise (Beethoven) | Guess the grade: Für Elise 🎹 Grade 1 to 8 #shorts | fg |
 | 2026-12-03 | guess the grade (lv, A–D → Grade 1/3/5/8) RETENTION cut: 17 s, answer on final chord, small plan phone during D, tail 1.4 s · God Rest Ye Merry Gentlemen | Guess the grade: God Rest Ye Merry Gentlemen 🎄 Grade 1 to 8 #shorts | gw |
 | 2026-12-03 | Grade 1 vs Grade 8 (lv, grade levels 1/3/5/8) RETENTION cut: 16 s, plan phone during Grade 8, tail 1.4 s · Toccata in D minor (Bach) | Toccata in D minor: Grade 1 vs Grade 8 🦇 #shorts | tc |
 | 2026-12-03 | guess the grade (lv, A–D → Grade 1/3/5/8) RETENTION cut: 15 s, answer on final chord, plan phone during D, tail 1.4 s · Swan Lake (Tchaikovsky) | Guess the grade: Swan Lake 🦢 Grade 1 to 8 #shorts | sw |
