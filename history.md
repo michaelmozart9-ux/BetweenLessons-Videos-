@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-05 | guess the grade (lv, A–D → Grade 1/3/5/8, mg notes) RETENTION cut: 14.5 s, answer on final chord, plan phone during D, tail 1.4 s · Hall of the Mountain King (Grieg) | Guess the grade: In the Hall of the Mountain King 👹 #shorts | mr |
+| 2026-12-05 | guess the song Easy → Impossible (lv) RETENTION cut: 14.2 s, starts on E5, ends A minor (loops), plan phone during #4 · Ode to Joy, Beethoven 5th, The Entertainer, Flight of the Bumblebee | Guess the song #8: Easy → Impossible 💀 #shorts | g8 |
+| 2026-12-05 | guess the grade (lv, A–D → Grade 1/3/5/8, cn notes) RETENTION cut: 14.9 s, answer on final chord, plan phone during D, tail 1.4 s · Canon in D (Pachelbel) | Guess the grade: Canon in D 🎻 Grade 1 to 8 #shorts | cr |
 | 2026-12-04 | gets harder (lv, levels 1–4) RETENTION cut: 14 s, plan phone during level 4, tail 1.4 s · Carol of the Bells | Carol of the Bells but it gets HARDER 🔔😳 #shorts | ch |
 | 2026-12-04 | guess the grade (lv, A–D → Grade 1/3/5/8, tm notes) RETENTION cut: 16.5 s, answer on final chord, plan phone during D, tail 1.4 s · Turkish March (Mozart) | Guess the grade: Turkish March 🎹 Grade 1 to 8 #shorts | tg |
 | 2026-12-04 | guess the grade (lv, A–D → Grade 1/3/5/8, fe notes) RETENTION cut: 16 s, answer on final chord, plan phone during D, tail 1.4 s · Für Elise (Beethoven) | Guess the grade: Für Elise 🎹 Grade 1 to 8 #shorts | fg |
