@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-06 | guess the grade (lv, A–D → Grade 1/3/5/8, mn notes; D = 3rd mvt Presto) RETENTION cut: 16.5 s, answer on final C# minor chord, plan phone during D, tail 1.4 s · Moonlight Sonata (Beethoven) | Guess the grade: Moonlight Sonata 🌙 Grade 1 to 8 #shorts | mt |
+| 2026-12-06 | Grade 1 vs Grade 8 (lv, grade levels 1/3/5/8, jg notes) RETENTION cut: 15.2 s, plan phone during Grade 8, tail 1.4 s · Jingle Bells | Jingle Bells: Grade 1 vs Grade 8 🔔 #shorts | jv |
+| 2026-12-06 | guess the grade (lv, A–D → Grade 1/3/5/8, jw notes) RETENTION cut: 14.3 s, answer on final D chord, plan phone during D, tail 1.4 s · Joy to the World | Guess the grade: Joy to the World ⭐ Grade 1 to 8 #shorts | jt |
 | 2026-12-05 | guess the grade (lv, A–D → Grade 1/3/5/8, mg notes) RETENTION cut: 14.5 s, answer on final chord, plan phone during D, tail 1.4 s · Hall of the Mountain King (Grieg) | Guess the grade: In the Hall of the Mountain King 👹 #shorts | mr |
 | 2026-12-05 | guess the song Easy → Impossible (lv) RETENTION cut: 14.2 s, starts on E5, ends A minor (loops), plan phone during #4 · Ode to Joy, Beethoven 5th, The Entertainer, Flight of the Bumblebee | Guess the song #8: Easy → Impossible 💀 #shorts | g8 |
 | 2026-12-05 | guess the grade (lv, A–D → Grade 1/3/5/8, cn notes) RETENTION cut: 14.9 s, answer on final chord, plan phone during D, tail 1.4 s · Canon in D (Pachelbel) | Guess the grade: Canon in D 🎻 Grade 1 to 8 #shorts | cr |
