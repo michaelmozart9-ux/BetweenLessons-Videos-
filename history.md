@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-07 | guess the grade (lv, A–D → Grade 1/3/5/8, cq notes) RETENTION cut: 14.2 s, answer on final G minor chord, plan phone during D, tail 1.4 s · Carol of the Bells | Guess the grade: Carol of the Bells 🔔 Grade 1 to 8 #shorts | cbt |
+| 2026-12-07 | but epic (lv, calm → brighter → bigger → EPIC, sn notes) RETENTION cut: 14.1 s, starts and ends C major (loops), plan phone during EPIC, tail 1.4 s · Silent Night | Silent Night but it gets EPIC 🌟🔥 #shorts | sne |
+| 2026-12-07 | guess the grade (lv, A–D → Grade 1/3/5/8, hbg notes) RETENTION cut: 15.5 s, answer on final C chord, plan phone during D, tail 1.4 s · Happy Birthday | Guess the grade: Happy Birthday 🎂 Grade 1 to 8 #shorts | hbt |
 | 2026-12-06 | guess the grade (lv, A–D → Grade 1/3/5/8, mn notes; D = 3rd mvt Presto) RETENTION cut: 16.5 s, answer on final C# minor chord, plan phone during D, tail 1.4 s · Moonlight Sonata (Beethoven) | Guess the grade: Moonlight Sonata 🌙 Grade 1 to 8 #shorts | mt |
 | 2026-12-06 | Grade 1 vs Grade 8 (lv, grade levels 1/3/5/8, jg notes) RETENTION cut: 15.2 s, plan phone during Grade 8, tail 1.4 s · Jingle Bells | Jingle Bells: Grade 1 vs Grade 8 🔔 #shorts | jv |
 | 2026-12-06 | guess the grade (lv, A–D → Grade 1/3/5/8, jw notes) RETENTION cut: 14.3 s, answer on final D chord, plan phone during D, tail 1.4 s · Joy to the World | Guess the grade: Joy to the World ⭐ Grade 1 to 8 #shorts | jt |
