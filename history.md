@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-08 | guess the grade (lv, A–D → Grade 1/3/5/8, b5 notes, motif from frame 0) RETENTION cut: 15.2 s, answer on final C minor chord, plan phone during D, tail 1.4 s · Beethoven 5th | Guess the grade: Beethoven's 5th ⚡ Grade 1 to 8 #shorts | b5t |
+| 2026-12-08 | guess the song Easy → Impossible (lv) RETENTION cut: 14.4 s, starts on E5, ends A minor (loops), plan phone during #4 · Für Elise, Swan Lake, Turkish March, Mountain King (in A minor) | Guess the song #9: Easy → Impossible 💀 #shorts | gs9 |
+| 2026-12-08 | guess the grade (lv, A–D → Grade 1/3/5/8, eq notes) RETENTION cut: 16 s, answer on final G chord, plan phone during D, tail 1.4 s · Eine kleine Nachtmusik (Mozart) | Guess the grade: Eine kleine Nachtmusik 🎻 Grade 1 to 8 #shorts | ekt |
 | 2026-12-07 | guess the grade (lv, A–D → Grade 1/3/5/8, cq notes) RETENTION cut: 14.2 s, answer on final G minor chord, plan phone during D, tail 1.4 s · Carol of the Bells | Guess the grade: Carol of the Bells 🔔 Grade 1 to 8 #shorts | cbt |
 | 2026-12-07 | but epic (lv, calm → brighter → bigger → EPIC, sn notes) RETENTION cut: 14.1 s, starts and ends C major (loops), plan phone during EPIC, tail 1.4 s · Silent Night | Silent Night but it gets EPIC 🌟🔥 #shorts | sne |
 | 2026-12-07 | guess the grade (lv, A–D → Grade 1/3/5/8, hbg notes) RETENTION cut: 15.5 s, answer on final C chord, plan phone during D, tail 1.4 s · Happy Birthday | Guess the grade: Happy Birthday 🎂 Grade 1 to 8 #shorts | hbt |
