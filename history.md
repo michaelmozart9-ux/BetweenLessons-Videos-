@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-10 | guess the grade (lv, A–D → Grade 1/3/5/8, ww notes) RETENTION cut: 15.4 s, pickup D5 from frame 0, answer on final G chord, plan phone during D, tail 1.4 s · We Wish You a Merry Christmas | Guess the grade: We Wish You a Merry Christmas 🎄 Grade 1 to 8 #shorts | wwt |
+| 2026-12-10 | guess the grade (lv, A–D → Grade 1/3/5/8, oj notes) RETENTION cut: 15.7 s, starts E5 over C, answer on final C chord (loops), plan phone during D, tail 1.4 s · Ode to Joy (Beethoven) | Guess the grade: Ode to Joy 🎶 Grade 1 to 8 #shorts | ojt |
+| 2026-12-10 | Grade 1 vs Grade 8 (lv, grade levels 1/3/5/8, cr notes) RETENTION cut: 14.9 s, plan phone during Grade 8, ends D major (loops), tail 1.4 s · Canon in D (Pachelbel) | Canon in D: Grade 1 vs Grade 8 🎻 #shorts | cnv |
 | 2026-12-09 | comment reply (EXAMPLE comment labelled on screen) LH → RH → 2H → goal, real example plan W1 D1 LH 40%/36 BPM · Clair de Lune | Can I learn Clair de Lune at Grade 6? 🌙 #shorts | cl |
 | 2026-12-09 | stuck bar, product-led: attempt #50 wrong → RH 50% → 2H 70% → full, Too hard = 5% slower · The Entertainer | The Entertainer: stuck on this bar? 🎩 #shorts | sb |
 | 2026-12-09 | Christmas tempo ladder 40→60→80→100%, product-led (tempo target) · Carol of the Bells | Carol of the Bells by Christmas? Start at 40% 🎄 #shorts | xc |
