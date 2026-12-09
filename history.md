@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-09 | comment reply (EXAMPLE comment labelled on screen) LH → RH → 2H → goal, real example plan W1 D1 LH 40%/36 BPM · Clair de Lune | Can I learn Clair de Lune at Grade 6? 🌙 #shorts | cl |
+| 2026-12-09 | stuck bar, product-led: attempt #50 wrong → RH 50% → 2H 70% → full, Too hard = 5% slower · The Entertainer | The Entertainer: stuck on this bar? 🎩 #shorts | sb |
+| 2026-12-09 | Christmas tempo ladder 40→60→80→100%, product-led (tempo target) · Carol of the Bells | Carol of the Bells by Christmas? Start at 40% 🎄 #shorts | xc |
 | 2026-12-08 | guess the grade (lv, A–D → Grade 1/3/5/8, b5 notes, motif from frame 0) RETENTION cut: 15.2 s, answer on final C minor chord, plan phone during D, tail 1.4 s · Beethoven 5th | Guess the grade: Beethoven's 5th ⚡ Grade 1 to 8 #shorts | b5t |
 | 2026-12-08 | guess the song Easy → Impossible (lv) RETENTION cut: 14.4 s, starts on E5, ends A minor (loops), plan phone during #4 · Für Elise, Swan Lake, Turkish March, Mountain King (in A minor) | Guess the song #9: Easy → Impossible 💀 #shorts | gs9 |
 | 2026-12-08 | guess the grade (lv, A–D → Grade 1/3/5/8, eq notes) RETENTION cut: 16 s, answer on final G chord, plan phone during D, tail 1.4 s · Eine kleine Nachtmusik (Mozart) | Guess the grade: Eine kleine Nachtmusik 🎻 Grade 1 to 8 #shorts | ekt |
