@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-11 | guess the grade (lv, A–D → Grade 1/3/5/8, jv notes) RETENTION cut: 15.2 s, chorus E5 from frame 0, answer on final C chord, plan phone during D, tail 1.4 s · Jingle Bells | Guess the grade: Jingle Bells 🔔 Grade 1 to 8 #shorts | jbg |
+| 2026-12-11 | gets harder (lv, levels 1–4, tg notes; 3 = thirds, 4 = octaves) RETENTION cut: 16.5 s, plan phone during level 4, ends A minor, tail 1.4 s · Turkish March (Mozart) | Turkish March but it gets HARDER 😳 #shorts | tmh |
+| 2026-12-11 | guess the grade (lv, A–D → Grade 1/3/5/8, hh notes) RETENTION cut: 16 s, tune from frame 0, answer on final G chord, plan phone during D, tail 1.4 s · Hark! the Herald Angels Sing (Mendelssohn) | Guess the grade: Hark! the Herald Angels Sing 🎄 Grade 1 to 8 #shorts | hht |
 | 2026-12-10 | SALE: Christmas bundle 20% off (€17 → €13.60, ends 20 Dec), 3 real bundle items appear per level, price on final chord · Carol of the Bells | Piano Christmas bundle: 20% off till 20 Dec 🎁 #shorts | xs |
 | 2026-12-10 | product use cases: 3 reasons you stop practising → 20-min sessions / missed day waits / Too hard = 5% slower, plan phone in D · Gymnopédie No. 1 | Why you stop practising piano (3 fixes) 😩 #shorts | uc |
 | 2026-12-10 | but epic (lv, sw notes) RETENTION cut 14.7 s, plan phone during EPIC, ends B minor · Swan Lake | Swan Lake but it gets EPIC 🦢🔥 #shorts | swe |
