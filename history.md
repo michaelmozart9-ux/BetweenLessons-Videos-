@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-10 | SALE: Christmas bundle 20% off (€17 → €13.60, ends 20 Dec), 3 real bundle items appear per level, price on final chord · Carol of the Bells | Piano Christmas bundle: 20% off till 20 Dec 🎁 #shorts | xs |
+| 2026-12-10 | product use cases: 3 reasons you stop practising → 20-min sessions / missed day waits / Too hard = 5% slower, plan phone in D · Gymnopédie No. 1 | Why you stop practising piano (3 fixes) 😩 #shorts | uc |
+| 2026-12-10 | but epic (lv, sw notes) RETENTION cut 14.7 s, plan phone during EPIC, ends B minor · Swan Lake | Swan Lake but it gets EPIC 🦢🔥 #shorts | swe |
 | 2026-12-10 | guess the grade (lv, A–D → Grade 1/3/5/8, ww notes) RETENTION cut: 15.4 s, pickup D5 from frame 0, answer on final G chord, plan phone during D, tail 1.4 s · We Wish You a Merry Christmas | Guess the grade: We Wish You a Merry Christmas 🎄 Grade 1 to 8 #shorts | wwt |
 | 2026-12-10 | guess the grade (lv, A–D → Grade 1/3/5/8, oj notes) RETENTION cut: 15.7 s, starts E5 over C, answer on final C chord (loops), plan phone during D, tail 1.4 s · Ode to Joy (Beethoven) | Guess the grade: Ode to Joy 🎶 Grade 1 to 8 #shorts | ojt |
 | 2026-12-10 | Grade 1 vs Grade 8 (lv, grade levels 1/3/5/8, cr notes) RETENTION cut: 14.9 s, plan phone during Grade 8, ends D major (loops), tail 1.4 s · Canon in D (Pachelbel) | Canon in D: Grade 1 vs Grade 8 🎻 #shorts | cnv |
