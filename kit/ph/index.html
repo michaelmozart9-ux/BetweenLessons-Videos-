@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Inter"; font-weight: 900; src: url("/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; src: url("/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2") format("woff2"); }
+html, body { margin: 0; background: #F2E6D4; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Inter"; }
+#gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+#chip { position: absolute; top: 200px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 18px 34px; border-radius: 22px; background: rgba(28,26,30,.9); color: #FFFFFF; font-weight: 900; font-size: 54px; box-shadow: 0 10px 30px rgba(0,0,0,.25); opacity: 0; }
+#chip b { color: #5FD3C0; } #chip b.hot { color: #FF8A4A; } #chip b.gold { color: #F2C66B; }
+#cap { position: absolute; top: 1250px; left: 50%; transform: translateX(-50%); width: 980px; text-align: center; font-weight: 900; font-size: 76px; line-height: 1.1; color: #FFFFFF;
+  text-shadow: 0 0 2px #000, 0 4px 0 rgba(0,0,0,.55), 0 8px 24px rgba(0,0,0,.6); -webkit-text-stroke: 3px rgba(0,0,0,.65); paint-order: stroke fill; opacity: 0; }
+#cap .cur { color: #FFD45C; }
+#pill { position: absolute; bottom: 210px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 26px 48px; border-radius: 999px; background: #14110E; border: 4px solid #E0A84B; color: #F6E7C4; font-weight: 900; font-size: 50px; opacity: 0; text-align: center; }
+#pill small { display: block; font-size: 32px; font-weight: 700; color: #B9A78E; margin-top: 6px; }
+#tag { position: absolute; top: 560px; left: 50%; transform: translateX(-50%); width: 820px; padding: 34px 20px 38px; border-radius: 40px; background: #14110E; border: 6px solid #E0A84B; color: #F6E7C4; text-align: center; font-weight: 900; opacity: 0; box-shadow: 0 30px 80px rgba(0,0,0,.4); }
+#tag .old { font-size: 70px; color: #8E8170; text-decoration: line-through; text-decoration-thickness: 8px; text-decoration-color: #FF5A4A; }
+#tag .new { font-size: 170px; color: #F2C66B; line-height: 1; display: block; margin: 6px 0 10px; }
+#tag .row { font-size: 48px; display: block; margin-top: 10px; }
+#tint { position: absolute; inset: 0; opacity: 0; mix-blend-mode: multiply; }
+#flash { position: absolute; inset: 0; background: #FFFFFF; opacity: 0; }
+</style></head><body>
+<div id="stage">
+  <canvas id="gl" width="720" height="1280"></canvas>
+  <div id="tint"></div>
+  <div id="chip"></div>
+  <div id="tag"></div>
+  <div id="cap"></div>
+  <div id="pill">🎹 betweenlessons.org<small>Day 1 free, no card</small></div>
+  <div id="flash"></div>
+</div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="./scene.js"></script>
+</body></html>

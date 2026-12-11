@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-11 | CARTOON awareness ad + Charlie voiceover (vidIQ compose): confused Zoe → types piece → 6 week blocks → warm-up/main/run-through → bundle gift + €13.60 · Carol + Für Elise | Learning piano? There's a plan for your piece 🎹 #shorts | aw |
+| 2026-12-11 | CARTOON sales (parents): unused piano books ❌ → gift phone with today's session → Too hard −5% → missed day waits → €13.60 / 20% off / 7-day money-back · Canon bed + Für Elise | Buying a piano gift? Don't buy another book 🎁 #shorts | gf |
+| 2026-12-11 | CARTOON growth: practising when parents home 😇 (scales) vs gone 😈 (Mountain King EPIC) → forgot keys → back to scales (loops) | Practising piano when parents are home vs when they leave 😇😈 #shorts | ph |
 | 2026-12-11 | guess the grade (lv, A–D → Grade 1/3/5/8, jv notes) RETENTION cut: 15.2 s, chorus E5 from frame 0, answer on final C chord, plan phone during D, tail 1.4 s · Jingle Bells | Guess the grade: Jingle Bells 🔔 Grade 1 to 8 #shorts | jbg |
 | 2026-12-11 | gets harder (lv, levels 1–4, tg notes; 3 = thirds, 4 = octaves) RETENTION cut: 16.5 s, plan phone during level 4, ends A minor, tail 1.4 s · Turkish March (Mozart) | Turkish March but it gets HARDER 😳 #shorts | tmh |
 | 2026-12-11 | guess the grade (lv, A–D → Grade 1/3/5/8, hh notes) RETENTION cut: 16 s, tune from frame 0, answer on final G chord, plan phone during D, tail 1.4 s · Hark! the Herald Angels Sing (Mendelssohn) | Guess the grade: Hark! the Herald Angels Sing 🎄 Grade 1 to 8 #shorts | hht |
