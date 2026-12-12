@@ -1,6 +1,9 @@
 # Posted videos (newest first). The daily run reads this to avoid repeating formats.
 | Date made | Format | Title | Project dir |
 |---|---|---|---|
+| 2026-12-12 | CARTOON awareness + Charlie VO: stuck on Moonlight for months → type piece → 6-step milestone staircase → tempo dial 40→100% → Day 1 free | Stuck on the same piano piece for months? 🎹 #shorts | st |
+| 2026-12-12 | CARTOON sales (busy adults) + VO: no time → 20-min sessions + days → timer & metronome → print PDF → €13.60 / 20% off / money-back | No time to practise piano? 🎹 #shorts | nt |
+| 2026-12-12 | CARTOON growth + VO: types of piano students (page 1 only / speeds up / fff / practises in head) → comment 1-4 | Types of piano students (which one are you?) #shorts | tp |
 | 2026-12-11 | CARTOON awareness ad + Charlie voiceover (vidIQ compose): confused Zoe → types piece → 6 week blocks → warm-up/main/run-through → bundle gift + €13.60 · Carol + Für Elise | Learning piano? There's a plan for your piece 🎹 #shorts | aw |
 | 2026-12-11 | CARTOON sales (parents): unused piano books ❌ → gift phone with today's session → Too hard −5% → missed day waits → €13.60 / 20% off / 7-day money-back · Canon bed + Für Elise | Buying a piano gift? Don't buy another book 🎁 #shorts | gf |
 | 2026-12-11 | CARTOON growth: practising when parents home 😇 (scales) vs gone 😈 (Mountain King EPIC) → forgot keys → back to scales (loops) | Practising piano when parents are home vs when they leave 😇😈 #shorts | ph |
