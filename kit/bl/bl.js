@@ -1,5 +1,5 @@
 // Shared "clean notation" style for 1080x1920 Shorts (light paper bg, bold lowercase text, blue accent, Bravura glyphs).
-export const W = 1080, H = 1920, BLUE = "#1f2bff", INK = "#141414", GREY = "#6b6f76";
+export const W = 1080, H = 1920, BLUE = "#E0A84B", INK = "#F5EEDC", GREY = "#B9A78E", BG = "#14110E", CARD = "#241c14";
 export const G = { gClef: "", fClef: "", cClef: "", whole: "", half: "", black: "",
   p: "", m: "", f: "", sharp: "", flat: "" };
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
@@ -12,7 +12,7 @@ export async function setup() {
   return ctx;
 }
 export function bg() {
-  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#eef0f3"); g.addColorStop(1, "#e3e6ea");
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#1c1712"); g.addColorStop(1, "#0f0c09");
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 }
 export function text(s, x, y, { size = 64, weight = 800, color = INK, align = "center", alpha = 1, lh = 1.18 } = {}) {
@@ -50,10 +50,10 @@ export function brand(alpha = 1) {
 // mini plan card (real product UI facts), slides in from right
 export function planCard(p, y = 250, left = false) {
   if (p <= 0) return; const a = ease(p), x = left ? 40 - (1 - a) * 480 : W - 40 - 420 + (1 - a) * 480; ctx.save(); ctx.globalAlpha = a;
-  ctx.shadowColor = "rgba(0,0,0,.12)"; ctx.shadowBlur = 30; rrect(x, y, 420, 250, 28, "#fff"); ctx.shadowBlur = 0;
+  ctx.shadowColor = "rgba(0,0,0,.5)"; ctx.shadowBlur = 30; rrect(x, y, 420, 250, 28, CARD, 1, "rgba(224,168,75,.45)"); ctx.shadowBlur = 0;
   text("your plan · week 1 · day 1", x + 30, y + 44, { size: 26, weight: 800, color: BLUE, align: "left" });
   ["warm-up", "main work", "run-through"].forEach((s, i) => {
-    rrect(x + 30, y + 78 + i * 46, 20, 20, 6, i === 1 ? BLUE : "#cfd3da");
+    rrect(x + 30, y + 78 + i * 46, 20, 20, 6, i === 1 ? BLUE : "#4a3f33");
     text(s, x + 64, y + 88 + i * 46, { size: 28, weight: 700, align: "left" });
   });
   text("tempo 40% · 36 bpm", x + 30, y + 222, { size: 26, weight: 700, color: GREY, align: "left" });
@@ -63,7 +63,7 @@ export function planCard(p, y = 250, left = false) {
 export function endCTA(p, y = 1500) {
   if (p <= 0) return; const a = ease(p); ctx.save(); ctx.globalAlpha = a; const yy = y + (1 - a) * 60;
   rrect(90, yy - 110, W - 180, 220, 36, BLUE);
-  text("which grade are you? 👇", W / 2, yy - 42, { size: 50, weight: 900, color: "#fff" });
-  text("free day 1 plan → betweenlessons.org", W / 2, yy + 42, { size: 38, weight: 800, color: "#fff" });
+  text("which grade are you? 👇", W / 2, yy - 42, { size: 50, weight: 900, color: "#14110E" });
+  text("free day 1 plan → betweenlessons.org", W / 2, yy + 42, { size: 38, weight: 800, color: "#14110E" });
   ctx.restore();
 }

@@ -27,8 +27,8 @@ window.render = (t) => {
   const rate = n / T.bar, r = rate < 10 ? rate.toFixed(1).replace(".0", "") : Math.round(rate);
   text(i === 0 ? "1 whole note" : T.names[i], W / 2, 1200, { size: 62, weight: 900, color: BLUE });
   if (!fin) text(i === 0 ? `${r} notes a second` : `${n} in one bar · ${r} a second`, W / 2, 1280, { size: 44, weight: 700, color: GREY });
-  else text("683 a second.\nit's not a rhythm anymore.\nit's a pitch.", W / 2, 1300, { size: 48, weight: 800, alpha: ease((t - (L - 1) * T.bar - 0.6) / 0.3) });
-  wave(T.env, T.fps, t, W / 2, 1440, 760, 120, BLUE, 0.9);
+  else text("683 a second.\nit's not a rhythm anymore.\nit's a pitch.", W / 2, 1335, { size: 46, weight: 800, alpha: ease((t - (L - 1) * T.bar - 0.6) / 0.3) });
+  wave(T.env, T.fps, t, W / 2, 1490, 760, 110, BLUE, 0.9);
   planCard(cp, 640, true);
   endCTA(clamp((t - (T.duration - 1.5)) / 0.3), 1660);
   if (t < T.duration - 1.5) brand();

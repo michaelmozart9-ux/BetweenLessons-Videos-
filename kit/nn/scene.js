@@ -7,12 +7,13 @@ const dia = (w) => +w.slice(-1) * 7 + "CDEFGAB".indexOf(w[0]);
 const yOf = (s) => YB - s * g / 2;
 window.render = (t) => {
   bg();
-  const N = T.q.length, k = Math.min(N - 1, Math.floor(t / T.step)), lt = t - k * T.step, q = T.q[k], lv = Math.floor(k / 3);
-  const shown = lt >= T.rev || t >= N * T.step;
+  const N = T.q.length; let k = 0; while (k < N - 1 && t >= T.st[k + 1]) k++;
+  const lt = t - T.st[k], q = T.q[k], lv = Math.floor(k / 3), REV = 0.7 * T.lvd[lv];
+  const shown = lt >= REV || t >= T.st[N];
   text("name the note:\neasy → impossible", W / 2, 300, { size: 74, weight: 900 });
   // level chip
-  const cp = k % 3 === 0 ? back(lt / 0.3) : 1; ctx.save(); ctx.translate(W / 2, 720); ctx.scale(cp, cp);
-  rrect(-230, -46, 460, 92, 46, lv === 4 ? "#e0262b" : BLUE); text(`level ${lv + 1} · ${T.levels[lv]}`, 0, 2, { size: 44, weight: 900, color: "#fff" }); ctx.restore();
+  const cp = k % 3 === 0 ? back(lt / 0.3) : 1; ctx.save(); ctx.translate(W / 2, 735); ctx.scale(cp, cp);
+  rrect(-250, -46, 500, 92, 46, lv === 4 ? "#d9573f" : BLUE); text(`${T.levels[lv]} · ${T.lvd[lv]}s`, 0, 2, { size: 44, weight: 900, color: "#14110E" }); ctx.restore();
   // staff + clef
   rect(0, 0, 0, 0, INK); ctx.save(); ctx.strokeStyle = INK; ctx.lineWidth = 3;
   for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.moveTo(X0, YB - i * g); ctx.lineTo(X1, YB - i * g); ctx.stroke(); } ctx.restore();
@@ -26,13 +27,13 @@ window.render = (t) => {
   if (q.acc) glyph(q.acc === "#" ? G.sharp : G.flat, -2.3 * g, 0, 4 * g, { color: col });
   glyph(G.whole, -0.84 * g, 0, 4 * g, { color: col }); ctx.restore();
   // timer
-  if (!shown) { rrect(X0, 1255, (X1 - X0) * (1 - lt / T.rev), 14, 7, BLUE, 0.85); }
-  else text(q.ans, W / 2, 1320, { size: q.ans.length > 2 ? 96 : 150, weight: 900, color: BLUE, alpha: ease((lt - T.rev) / 0.12) });
+  if (!shown) { rrect(X0, 1255, (X1 - X0) * (1 - lt / REV), 14, 7, BLUE, 0.85); }
+  else text(q.ans, W / 2, 1320, { size: q.ans.length > 2 ? 96 : 150, weight: 900, color: BLUE, alpha: ease((lt - REV) / 0.12) });
   // progress dots
-  const ea = clamp((t - N * T.step) / 0.25);
+  const ea = clamp((t - T.st[N]) / 0.25);
   if (ea > 0) text("how many did you get? comment /15 👇", W / 2, 1450, { size: 44, weight: 900, alpha: ease(ea) });
-  else for (let j = 0; j < N; j++) { const x = W / 2 + (j - (N - 1) / 2) * 52; rrect(x - 12, 1460, 24, 24, 12, j < k || (j === k && shown) ? BLUE : "#cfd3da"); }
-  planCard(clamp((t - 12 * T.step) / 0.4), 430, false);
+  else for (let j = 0; j < N; j++) { const x = W / 2 + (j - (N - 1) / 2) * 52; rrect(x - 12, 1460, 24, 24, 12, j < k || (j === k && shown) ? BLUE : "#3a3029"); }
+  planCard(clamp((t - T.st[12]) / 0.4), 400, false);
   endCTA(clamp((t - (T.duration - 1.5)) / 0.3), 1660);
   if (t < T.duration - 1.5) brand();
 };

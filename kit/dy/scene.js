@@ -16,7 +16,7 @@ window.render = (t) => {
   mark(m, W / 2, 970, 0.7 + 0.3 * back(lt / 0.25));
   text(NAME[m], W / 2, 1120, { size: 60, weight: 900, color: INK });
   // volume meter
-  const lv = (i + 1) / L; rrect(190, 1205, 700, 34, 17, "#d5d9df");
+  const lv = (i + 1) / L; rrect(190, 1205, 700, 34, 17, "#3a3029");
   rrect(190, 1205, 700 * (lv - (1 - ease(lt / 0.2)) * (1 / L)), 34, 17, BLUE);
   text("quiet", 190, 1275, { size: 32, weight: 700, color: GREY, align: "left" }); text("loud", 890, 1275, { size: 32, weight: 700, color: GREY, align: "right" });
   if (fin) text("ligeti wrote both.\nin his piano études.", W / 2, 1400, { size: 52, weight: 900, color: INK, alpha: fa });
