@@ -91,3 +91,6 @@
 | 2026-12-13 | NEW clean-notation style (bl/, Bravura, Bandroom-inspired, 2D canvas render_v.mjs): keep halving a note whole → 1024th at 160 BPM, 1024ths = 683/s = a pitch · 17.6 s | What happens if you keep halving a note on piano? | hv |
 | 2026-12-13 | bl style: pppppppp → ffffffff on one A minor chord, payoff "Ligeti wrote both, in his piano études" · 17.0 s | How quiet can a piano get? pppppppp to ffffffff | dy |
 | 2026-12-13 | bl style: name the note easy → impossible, 5 levels × 3 (treble, bass, ledger, alto clef, E♯/C♭) · 16.6 s | Name the note: easy → impossible 🎹 | nn |
+| 2026-12-13 | PRACTICE channel (Buffer: YT BetweenLessonsPractice + IG betweenlessonspractice) · bl style: name the chord easy → impossible, slow → fast · 16.5 s | Name the chord: easy → impossible | nc |
+| 2026-12-13 | PRACTICE · bl style: Für Elise opening at 8 speeds 40% → 250% (40% = where the plan starts) · 15.2 s | Für Elise at 8 speeds. Where do you drop out? | ft |
+| 2026-12-13 | PRACTICE · bl style: clap along, 6 rhythm lines each harder, 100 BPM · 15.8 s | Clap along: which rhythm line breaks you? | rr |
