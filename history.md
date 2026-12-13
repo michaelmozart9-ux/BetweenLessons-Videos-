@@ -88,3 +88,6 @@
 | earlier | but epic | Carol of the Bells but epic | cb |
 | earlier | guess the song | Guess the classical piece | gc |
 | earlier | cartoon series | 3 types of piano students | k3 |
+| 2026-12-13 | NEW clean-notation style (bl/, Bravura, Bandroom-inspired, 2D canvas render_v.mjs): keep halving a note whole → 1024th at 160 BPM, 1024ths = 683/s = a pitch · 17.6 s | What happens if you keep halving a note on piano? | hv |
+| 2026-12-13 | bl style: pppppppp → ffffffff on one A minor chord, payoff "Ligeti wrote both, in his piano études" · 17.0 s | How quiet can a piano get? pppppppp to ffffffff | dy |
+| 2026-12-13 | bl style: name the note easy → impossible, 5 levels × 3 (treble, bass, ledger, alto clef, E♯/C♭) · 16.6 s | Name the note: easy → impossible 🎹 | nn |
