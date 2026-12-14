@@ -94,3 +94,6 @@
 | 2026-12-13 | PRACTICE channel (Buffer: YT BetweenLessonsPractice + IG betweenlessonspractice) · bl style: name the chord easy → impossible, slow → fast · 16.5 s | Name the chord: easy → impossible | nc |
 | 2026-12-13 | PRACTICE · bl style: Für Elise opening at 8 speeds 40% → 250% (40% = where the plan starts) · 15.2 s | Für Elise at 8 speeds. Where do you drop out? | ft |
 | 2026-12-13 | PRACTICE · bl style: clap along, 6 rhythm lines each harder, 100 BPM · 15.8 s | Clap along: which rhythm line breaks you? | rr |
+| 2026-12-14 | bl style: major or minor? ear test, easy → impossible, slow → fast (inversions, flats) · 16.5 s | Major or minor? Easy → impossible 🎧 | mm |
+| 2026-12-14 | bl style: name the key signature, C → C♭ major, slow → fast · 16.5 s | Name the key: easy → impossible 🎹 | ks |
+| 2026-12-14 | bl style: spot the wrong note, Ode to Joy, 4 rounds each subtler (last = semitone) · 16.5 s | Spot the wrong note: Ode to Joy 🎧 | ow |
