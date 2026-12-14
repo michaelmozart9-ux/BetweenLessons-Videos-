@@ -75,7 +75,7 @@
 | 2026-11-21 | same melody, 4 left hands (lv) · Greensleeves | Same melody, 4 left hands: Greensleeves 🎹 #shorts | lh |
 | 2026-11-20 | cartoon (hard bar: Max vs Zoe, Too hard = 5% slower) · Minuet in G | The hard bar: Max vs Zoe 😩🐢 #shorts | c3 |
 | 2026-11-20 | but epic (lv) · Hall of the Mountain King | In the Hall of the Mountain King but it gets EPIC 🔥 | hk |
-| 2026-11-20 | pedal: none vs too much vs right (lv) · Gymnopédie No. 1 | No pedal vs TOO much pedal 😬 Gymnopédie No. 1 | gp |
+| 2026-11-20 | pedal: none vs too much vs right (lv) · Gymnopédie No. 1 | No pedal vs TOO much pedal 😬 Gymnopédie No. 1 | sm |
 | 2026-11-16 | cartoon series (3 types part 3) | 3 types of piano students PART 3 😭 #shorts | p3 |
 | 2026-11-16 | gets harder (lv) | Mary Had a Little Lamb but it gets HARDER 🎹 | ml2 |
 | 2026-11-16 | guess the grade (gtg) | Guess the grade: Für Elise 🎹 Grade 1 to 8 | fe |
@@ -97,3 +97,5 @@
 | 2026-12-14 | bl style: major or minor? ear test, easy → impossible, slow → fast (inversions, flats) · 16.5 s | Major or minor? Easy → impossible 🎧 | mm |
 | 2026-12-14 | bl style: name the key signature, C → C♭ major, slow → fast · 16.5 s | Name the key: easy → impossible 🎹 | ks |
 | 2026-12-14 | bl style: spot the wrong note, Ode to Joy, 4 rounds each subtler (last = semitone) · 16.5 s | Spot the wrong note: Ode to Joy 🎧 | ow |
+| 2026-12-15 | PRACTICE · bl style: name the interval easy → impossible, 15 intervals melodic then harmonic, slow → fast (P5 → aug 5th) · 16.5 s | Name the interval: easy → impossible 🎹 | iv |
+| 2026-12-15 | PRACTICE · bl style: guess the piece from the sheet music, 5 rounds (Ode to Joy, Für Elise, Eine kleine Nachtmusik, Mountain King, Bach Prelude in C) · 18.8 s | Guess the piece from the sheet music 🎼 | sm |
