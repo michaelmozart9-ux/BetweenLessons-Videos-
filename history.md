@@ -99,3 +99,6 @@
 | 2026-12-14 | bl style: spot the wrong note, Ode to Joy, 4 rounds each subtler (last = semitone) · 16.5 s | Spot the wrong note: Ode to Joy 🎧 | ow |
 | 2026-12-15 | PRACTICE · bl style: name the interval easy → impossible, 15 intervals melodic then harmonic, slow → fast (P5 → aug 5th) · 16.5 s | Name the interval: easy → impossible 🎹 | iv |
 | 2026-12-15 | PRACTICE · bl style: guess the piece from the sheet music, 5 rounds (Ode to Joy, Für Elise, Eine kleine Nachtmusik, Mountain King, Bach Prelude in C) · 18.8 s | Guess the piece from the sheet music 🎼 | sm |
+| 2026-12-15 | guess the grade (lv, A–D → Grade 1/3/5/8, hk notes) RETENTION: 14.8 s, B3 from frame 0, answer on final B minor chord (loops), plan phone during D, tail 1.4 s · In the Hall of the Mountain King | Guess the grade: In the Hall of the Mountain King 👹 Grade 1 to 8 #shorts | mkg |
+| 2026-12-15 | bl style: name the scale easy → impossible, 12 scales (major, minor, harmonic/melodic, whole-tone, Dorian, Lydian, blues), slow → fast, starts and ends on C · 17.7 s | Name the scale: easy → impossible 🎹 #shorts | sc |
+| 2026-12-15 | guess the grade (lv, A–D → Grade 1/3/5/8, swe notes) RETENTION: 14.7 s, answer on final B minor chord, plan phone during D, tail 1.4 s · Swan Lake | Guess the grade: Swan Lake 🦢 Grade 1 to 8 #shorts | slg |
