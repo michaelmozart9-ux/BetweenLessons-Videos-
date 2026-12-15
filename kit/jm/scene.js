@@ -1,0 +1,43 @@
+import { setup, bg, text, glyph, rect, rrect, brand, planCard, endCTA, ctx, G, W, H, BLUE, INK, GREY, clamp, ease, back } from "../bl/bl.js";
+const T = await (await fetch("timing.json")).json();
+await setup();
+const g = 46, YB = 1140, X0 = 60, X1 = 1020, RED = "#d9573f", NAT = "", FLAG = "", DOT = "", HALF = "";
+const COL = ["#ffd98a", "#E0A84B", "#df9048", "#dc7644", "#d9573f", "#cf5568", "#b874c9"];
+const dia = (w) => +w.slice(-1) * 7 + "CDEFGAB".indexOf(w[0]);
+const yOf = (s) => YB - s * g / 2;
+const xs = [240, 345, 466, 566, 688, 790, 880, 970], KIND = ["q", "8.", "16", "q.", "8", "q", "q", "h"];
+window.render = (t) => {
+  bg();
+  const N = T.modes.length, i = Math.min(N - 1, Math.floor(t / T.rl + 1e-6)), lt = t - i * T.rl, M = T.modes[i], done = t >= N * T.rl, C = COL[i];
+  text("joy to the world\nin 7 modes: bright → dark", W / 2, 290, { size: 72, weight: 900 });
+  const cp = clamp((t - (N - 1) * T.rl) / 0.4), sc = t < 0.3 ? 1 : 0.75 + 0.25 * back(lt / 0.25), cx = W / 2 - 225 * ease(cp);
+  ctx.save(); ctx.translate(cx, 560); ctx.scale(sc, sc);
+  text(M.n, 0, 0, { size: cp > 0 ? 100 : 118, weight: 900, color: C }); ctx.restore();
+  text(M.mood, cx, 670, { size: 50, weight: 800, color: GREY });
+  ctx.save(); ctx.strokeStyle = INK; ctx.lineWidth = 3;
+  for (let k = 0; k < 5; k++) { ctx.beginPath(); ctx.moveTo(X0, YB - k * g); ctx.lineTo(X1, YB - k * g); ctx.stroke(); } ctx.restore();
+  glyph(G.gClef, X0 + 12, yOf(2), 4 * g);
+  let cur = 0; T.on.forEach((o, j) => { if (lt >= o - 1e-4) cur = j; });
+  const ch = M.ch[0], ys = T.notes.map((w) => yOf(dia(w) - 30)), top = ys.map((y) => y - 3.4 * g);
+  top[2] = top[1];
+  T.notes.forEach((w, j) => {
+    const x = xs[j], y = ys[j], changed = w[0] === ch, col = j === cur ? C : INK, a = M.acc[w[0]];
+    if (changed) rrect(x - 58, YB - 6.6 * g, 100, 9 * g, 22, C, 0.2);
+    if (w === "C4") rect(x - 42, y - 2, 84, 3, INK);
+    const ac = a === 1 ? G.sharp : a === -1 ? G.flat : changed ? NAT : "";
+    if (ac) glyph(ac, x - 1.42 * g, y, 3.5 * g, { color: changed ? C : col });
+    glyph(KIND[j] === "h" ? HALF : G.black, x - 0.59 * g, y, 4 * g, { color: col });
+    if (j === 0) rect(x - 0.59 * g, y + 6, 4, 3.4 * g, col); else rect(x + 0.59 * g - 4, top[j], 4, y - top[j] - 6, col);
+    if (KIND[j].endsWith(".")) glyph(DOT, x + 0.78 * g, y - (dia(w) % 2 === 0 ? 0.5 * g : 0), 4 * g, { color: col });
+    if (KIND[j] === "8") glyph(FLAG, x + 0.59 * g - 4, top[j], 4 * g, { color: col });
+  });
+  const b0 = xs[1] + 0.59 * g - 4, b1 = xs[2] + 0.59 * g; rect(b0, top[1], b1 - b0, 0.45 * g, INK); rect(b1 - 0.9 * g, top[1] + 0.75 * g, 0.9 * g, 0.45 * g, INK);
+  const nice = M.ch.replace("#", "♯").replace(/b$/, "♭").replace(" natural", "♮");
+  if (!done) text(i === 0 ? "start with F♯, the brightest" : `lower one note: ${nice}`, W / 2, 1330, { size: 52, weight: 900, color: C });
+  else text("which one is best? comment 1–7 👇", W / 2, 1330, { size: 52, weight: 900 });
+  for (let j = 0; j < N; j++) { const x = W / 2 + (j - (N - 1) / 2) * 128; rrect(x - 54, 1410, 108, 64, 32, j <= i ? COL[j] : "#3a3029"); text(`${j + 1}`, x, 1443, { size: 36, weight: 900, color: j <= i ? "#14110E" : GREY }); }
+  planCard(cp, 420, false);
+  endCTA(clamp((t - (T.duration - 1.45)) / 0.3), 1660);
+  if (t < T.duration - 1.45) brand();
+};
+window.__ready = true;
