@@ -1,0 +1,22 @@
+import { setup, bg, text, rrect, brand, planCard, endCTA, ctx, W, BLUE, GREY, clamp, ease, back } from "../bl/bl.js";
+import { melStaff, curIdx } from "../bl/mel.js";
+const T = await (await fetch("timing.json")).json();
+await setup();
+const RED = "#d9573f", EMO = ["🎂", "🌸", "🌙", "⚡"];
+window.render = (t) => {
+  bg();
+  const N = T.levels.length; let r = 0; while (r < N - 1 && t >= T.levels[r + 1].st - 1e-6) r++;
+  const L = T.levels[r], lt = t - L.st;
+  text("happy birthday,\nbut beethoven wrote it 🎂", W / 2, 300, { size: 76, weight: 900 });
+  text("beethoven's birthday · 16 dec", W / 2, 470, { size: 38, weight: 800, color: GREY });
+  const cp = lt < 0.3 && t > 0.3 ? back(lt / 0.3) : 1; ctx.save(); ctx.translate(W / 2, 735); ctx.scale(cp, cp);
+  rrect(-330, -50, 660, 100, 50, r === N - 1 ? RED : BLUE); text(`${r + 1}/4 · ${L.lab} ${EMO[r]}`, 0, 2, { size: 44, weight: 900, color: "#14110E" }); ctx.restore();
+  const off = r === N - 1 && lt >= L.on[4] - 1e-4 ? 4 : 0, notes = r === N - 1 ? (off ? L.notes.slice(4) : L.notes.slice(0, 4)) : L.notes;
+  const cur = t >= T.end ? -1 : curIdx(L.on, lt) - off;
+  melStaff(notes, { YB: 1110, col: (j) => (j === cur ? BLUE : null) });
+  text("which version is best?\ncomment 1–4 👇", W / 2, 1600, { size: 54, weight: 900, alpha: t < T.end ? 1 : 1 - ease((t - T.end) / 0.3) });
+  planCard(clamp((t - T.levels[N - 1].st - 0.3) / 0.4), 1240, false);
+  endCTA(clamp((t - T.end) / 0.3), 1700);
+  if (t < T.end) brand();
+};
+window.__ready = true;
