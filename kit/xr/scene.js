@@ -3,6 +3,7 @@ import { melStaff, curIdx } from "../bl/mel.js";
 const T = await (await fetch("timing.json")).json();
 await setup();
 const RED = "#d9573f";
+const WTS = ["E5","D#5","E5","D#5","E5","B4","D5","C5","A4","C4","E4","A4","B4"].map((w) => (w.length === 3 ? 1.5 : 1));
 window.render = (t) => {
   bg();
   const N = T.segs.length; let r = 0; while (r < N - 1 && t >= T.segs[r + 1].st - 1e-6) r++;
@@ -13,16 +14,15 @@ window.render = (t) => {
   rrect(-300, -52, 600, 104, 52, col); text(S.lab, 0, 2, { size: 50, weight: 900, color: "#14110E" }); ctx.restore();
   let cur = -1, bad = -1, shake = 0;
   if (r === 1) {
-    const second = lt >= S.on2[0] - 1e-4, on = second ? S.on2 : S.on, w = second ? S.w2 : S.w1;
-    cur = curIdx(on, lt); if (second && cur >= 4) cur = 5; if (lt >= w - 1e-4) { bad = 5; shake = Math.max(0, 1 - (lt - w) / 0.35); }
-    const notes = second ? S.notes.slice(0, 4).concat(["C#4"]) : S.notes;
+    const second = lt >= S.on2[0] - 1e-4, on = second ? S.on2 : S.on, w = second ? S.w2 : S.w1, notes = second ? S.notes2 : S.notes;
+    cur = curIdx(on, lt); const hit = lt >= w - 1e-4; if (hit) { bad = notes.length - 1; shake = Math.max(0, 1 - (lt - w) / 0.35); }
     ctx.save(); ctx.translate(Math.sin(t * 90) * 14 * shake, 0);
-    melStaff(lt >= w - 1e-4 ? notes : notes.slice(0, Math.max(1, cur + 1)), { YB: 1000, slot: 8, col: (j) => (j === notes.length - 1 && bad >= 0 ? RED : j === cur ? BLUE : null) });
+    melStaff(notes.slice(0, Math.max(1, cur + 1)), { YB: 1000, slot: 13, wts: WTS, col: (j) => (j === bad ? RED : j === cur && !hit ? BLUE : null) });
     ctx.restore();
     if (bad >= 0) text(second ? "…again 😭" : "uh oh ❌", W / 2, 1150, { size: 64, weight: 900, color: RED });
   } else {
     cur = t >= T.end ? -1 : curIdx(S.on, lt);
-    melStaff(S.notes, { YB: 1000, slot: 8, col: (j) => (j === cur ? BLUE : null) });
+    melStaff(S.notes, { YB: 1000, slot: r === 2 ? 4 : 13, wts: r === 2 ? null : WTS, col: (j) => (j === cur ? BLUE : null) });
   }
   if (r === 2) { const a = ease(lt / 0.3), x = 140, y = 1110 + (1 - a) * 40; ctx.save(); ctx.globalAlpha = a;
     rrect(x, y, 800, 240, 30, CARD, 1, "rgba(224,168,75,.45)");

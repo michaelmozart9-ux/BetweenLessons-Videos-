@@ -8,3 +8,8 @@
 | 2026-12-15 | P5 "Remind me tomorrow" calendar button after Day 1 (proposed) | product | SALES | 8 | 1 in 3 Day-1 finishers tap it | | |
 | 2026-12-15 | P6 WILD: Turkish March Wrapped, which key gets hit most? (proposed) | main video | GROWTH | 8 | 1.5–3k YouTube views in 48 h | | |
 | 2026-12-15 | P7 WILD: playable clap-along game from the rhythm Short (proposed) | website + Practice | SALES | 8 | 20+ game plays, 2+ plans from src=game-clap in 7 days | | |
+| 2026-12-16 | hbz Happy Birthday, but Beethoven wrote it | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
+| 2026-12-16 | gcn Guess the carol: 1 note → 5 notes | main | GROWTH | 8 | 1–2.5k YT views 48h | | |
+| 2026-12-16 | cs Carol of the Bells at 7 speeds | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
+| 2026-12-16 | snc 9 days to learn Silent Night before Christmas | Practice | SALES | 8 | 1.5k+ YT views, 2+ plans from src=yt2-silent* or bio in 7 days (needs Related video on Practice YT) | | |
+| 2026-12-16 | xr Für Elise for family: expectation vs reality (remade from Deck the Halls, which scored 7) | Practice | SALES | 8 | 500+ IG views, 1+ plan in 7 days | | |
