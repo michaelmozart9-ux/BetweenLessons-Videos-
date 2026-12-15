@@ -34,6 +34,7 @@ Michael runs Between Lessons (betweenlessons.org): an AI 6-week piano practice p
 - Aim the hook at people who play or are learning piano (problems, grades, practice), not only general music fans. They are the buyers.
 
 ## Funnel rules (Michael, 24 Nov: videos must actually send people to the website)
+- FIX 15 Dec: links in Shorts descriptions and comments are NOT clickable (YouTube Help 13748639); main YouTube sent 0 visits. Clickable route = each Short's "Related video" (set by hand in YouTube Studio, Michael does it) → long video "How to Learn Für Elise in 6 Weeks" whose description link IS clickable (src=yt-related-fe6w). Keep the description link line anyway (it works on desktop search/long views) and remind Michael to set Related video on each new Short.
 Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on IG/TikTok are not clickable, YouTube descriptions are.
 - YouTube description: FIRST line is the full link `https://betweenlessons.org/plan/new?src=yt-<video-slug>` with a reason, e.g. "Get your free Day 1 plan for this piece 👉 https://betweenlessons.org/plan/new?src=yt-carol". Then the hook line, then #ad and hashtags. (The site tracks `src`.)
 - TikTok/Instagram captions: "Free Day 1 plan 👉 link in bio (betweenlessons.org)" on the first line.
