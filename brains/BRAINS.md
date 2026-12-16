@@ -36,7 +36,7 @@ Attacks every idea. Kills or forces a fix. Must check:
 
 ## JUDGE (brain 3)
 Scores each idea /10.
-- GROWTH (main channel, view videos): 80% = predicted views (rewatch payoff in last 2–3 s, 14–19 s, famous piece or strange-fact title, one simple question, format history), 20% = fit/effort.
+- GROWTH (main channel, view videos): 80% = predicted views (sneak-peek of the hardest level in the first second, rewatch payoff in last 2–3 s, 14–19 s, famous piece or strange-fact title, one simple question, format history), 20% = fit/effort.
 - SALES (Practice channel product videos, website, product): 80% = predicted conversion (clicks to betweenlessons.org/plan/new?src=..., plans started by real devices, sales), 20% = fit/effort.
 - ELIGIBLE = 8 or more. Write the prediction (e.g. "1.5–3k views" or "5+ clicks") into brains/predictions.md.
 

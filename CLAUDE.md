@@ -42,6 +42,9 @@ Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on I
 - Every video asks a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
 - Tell Michael in the daily message to pin the comment "Free Day 1 plan for this piece 👉 betweenlessons.org/plan/new" on each video (and keep link in bio set); he does this by hand.
 
+## SNEAK-PEEK HOOK (Michael, 16 Dec: WINS over "start at level 1")
+Every levels / easy → impossible / speeds / grades video OPENS with a ~0.8–1.2 s glimpse of the HARDEST level (its sound + visuals, labelled e.g. "level 6 👀" or "wait for this one"), then a quick whoosh/cut to level 1 and the normal build-up. The full hardest level still plays at the end as the payoff. The glimpse counts toward the 14–19 s total, starts at frame 0 (no silence), and must not give away a quiz answer (show the hard question, never its reveal).
+
 ## RETENTION RULES (these WIN over any older rule above) (from YouTube Studio data of the 6 Shorts with 3k+ views, 3 Dec)
 Hits: Turkish March guess the grade 5.5k (19s, 70.7% stayed), Mountain King EPIC 5.1k (15s, 65.1%), Happy Birthday harder 3.6k (15s), Carol G1 vs G8 3.6k (30s, 54.7%), Guess the song #4 3.4k (16s, 63.4%), Beethoven 5th G1 vs G8 3.0k (26s).
 - TOTAL LENGTH 14-19 s. The 15-19 s hits still had ~45-55% of viewers at the last second and >100% at the start (rewatches). The 26-30 s ones fell to ~10% by the end.
