@@ -15,3 +15,6 @@
 | 2026-12-16 | xr Für Elise for family: expectation vs reality (remade from Deck the Halls, which scored 7) | Practice | SALES | 8 | 500+ IG views, 1+ plan in 7 days | | |
 | 2026-12-17 | gor guess the piece from ONLY the rhythm (last = wedding AND funeral) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 500+ IG views 48h | | |
 | 2026-12-17 | mlt Moonlight tap-along: left, right, both → hands separate plan | Practice | SALES | 8 | 700+ IG views, 1+ plan in 7 days | | |
+| 2026-12-17 | hm how many notes do you hear? 1 → 88 | main | GROWTH | 8.5 | 1.5–3k YT views 48h | | |
+| 2026-12-17 | spf Guess the grade: Sugar Plum Fairy | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
+| 2026-12-17 | bh what did Beethoven hear as he went deaf? | main | GROWTH | 8.5 | 2–4k YT views 48h | | |

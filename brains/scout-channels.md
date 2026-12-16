@@ -6,3 +6,4 @@
 - virlo.ai/trending-on-tiktok-this-week (updated daily): hook types with hit rates. 15 Dec: curiosity 36.3%, cliffhanger 36.1%, question 28%.
 - naise.ai/trends: top posts per trend with views and dates.
 - BLOCKED for free (15 Dec): YouTube Shorts pages and RSS, TikTok discover pages. vidIQ vidiq_youtube_search and vidiq_channel_videos now cost 5 credits each.
+- vidiq.com/youtube-stats/channel/@<handle>/videos/ = FREE list of a channel's Shorts with views and dates (stored copy, can be ~1 week old; open it from a WebSearch result). Works for @keystutorialspage, @pianodeuss. Keys Tutorials: Carol of the Bells 1.69M (3 Dec 2026).
