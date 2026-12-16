@@ -13,3 +13,5 @@
 | 2026-12-16 | cs Carol of the Bells at 7 speeds | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
 | 2026-12-16 | snc 9 days to learn Silent Night before Christmas | Practice | SALES | 8 | 1.5k+ YT views, 2+ plans from src=yt2-silent* or bio in 7 days (needs Related video on Practice YT) | | |
 | 2026-12-16 | xr Für Elise for family: expectation vs reality (remade from Deck the Halls, which scored 7) | Practice | SALES | 8 | 500+ IG views, 1+ plan in 7 days | | |
+| 2026-12-17 | gor guess the piece from ONLY the rhythm (last = wedding AND funeral) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 500+ IG views 48h | | |
+| 2026-12-17 | mlt Moonlight tap-along: left, right, both → hands separate plan | Practice | SALES | 8 | 700+ IG views, 1+ plan in 7 days | | |
