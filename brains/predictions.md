@@ -26,3 +26,5 @@
 | 2026-12-17 | R6 Carol of the Bells: guess the instrument (proposed, 23 Dec) | main video | GROWTH | 8 | 2–4k YT views 48h | | |
 | 2026-12-17 | R7 long video: Guess the grade, 10 pieces, clickable link (proposed) | main YouTube | SALES | 8 | 5+ visits from src=yt-long-grade in 7 days | | |
 | 2026-12-17 | R8 plan link that already knows the piece, 2 questions not 6 (proposed) | website | SALES | 8 | of real visitors opening /plan/new, 1 in 4 starts a plan | | |
+| 2026-12-18 | rch can your hand reach this? fifth → twelfth (Rachmaninoff) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 400+ IG views 48h, first comments ever on this channel | | |
+| 2026-12-18 | skp skip piano over Christmas → missed days wait | Practice | SALES | 8 | 300+ IG views, 1+ plan in 7 days | | |
