@@ -14,3 +14,5 @@
 | Guess the grade: Sugar Plum Fairy | #1 format, piece never used, Nutcracker season (premiere 18 Dec 1892). Format ran 15 Dec, piece is new | 8 MADE |
 | Carol of the Bells, new format | dead for tomorrow: piece ran 16 Dec. Best candidate for 18–20 Dec | – |
 | Polyrhythm both hands (P3) | waits for 22 Dec and Michael's go | – |
+
+**17 Dec 08:05 UTC:** YouTube uploads done: hm E2QG73wqw3M (13:00), spf boPGKANqBhw (16:00), bh 7PN8A3kRgmQ (20:00). vidIQ had dropped all 3 YouTube times again overnight. Always re-check and re-set publishAt right before a delayed YouTube publish.
