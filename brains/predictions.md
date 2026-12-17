@@ -19,7 +19,7 @@
 | 2026-12-17 | spf Guess the grade: Sugar Plum Fairy | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
 | 2026-12-17 | bh what did Beethoven hear as he went deaf? | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
 | 2026-12-17 | R1 switch home page off Christmas on 21 Dec → New Year page (proposed) | website | SALES | 9 | no expired offer shown on 21 Dec; 3+ plans from src=newyear-* by 31 Dec | | |
-| 2026-12-17 | R2 post the 2 finished Practice videos that YouTube rejected (proposed) | Practice | GROWTH | 9 | sheet music 1.5–3k YT views 48h | | |
+| 2026-12-17 | R2 post 2 finished videos that never reached Practice YouTube: sheet music, what note comes next (proposed) | Practice | GROWTH | 9 | sheet music 1.5–3k YT views 48h | | |
 | 2026-12-17 | R3 clickable channel profile link + "tap our name" on the final chord (proposed) | both YouTube channels | SALES | 8.5 | 5+ visits from src=yt-profile in 7 days | | |
 | 2026-12-17 | R4 WILD loop Short: a practice loop you repeat until it is clean (proposed, 25–26 Dec) | Practice | SALES | 8.5 | 2–4k YT views, 2+ plans in 7 days | | |
 | 2026-12-17 | R5 WILD Auld Lang Syne countdown 10 → 0 (proposed, 30 Dec) | main video | GROWTH | 8.5 | 2–4k YT views 48h | | |
