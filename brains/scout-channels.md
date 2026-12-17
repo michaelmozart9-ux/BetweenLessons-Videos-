@@ -7,3 +7,7 @@
 - naise.ai/trends: top posts per trend with views and dates.
 - BLOCKED for free (15 Dec): YouTube Shorts pages and RSS, TikTok discover pages. vidIQ vidiq_youtube_search and vidiq_channel_videos now cost 5 credits each.
 - vidiq.com/youtube-stats/channel/@<handle>/videos/ = FREE list of a channel's Shorts with views and dates (stored copy, can be ~1 week old; open it from a WebSearch result). Works for @keystutorialspage, @pianodeuss. Keys Tutorials: Carol of the Bells 1.69M (3 Dec 2026).
+- Guomin (vidiq.com/youtube-stats/channel/@guomin8/videos/, copy 5 Dec 2026): same tune on real instruments. "Can you guess this song?" 163,117 (3 Dec), "Catnap with 4 REAL instruments" 1,195,664 (1 Dec), Jingle Bells 171,424 (24 Nov). Kids' songs, so take the mechanism (guess the instrument), not the songs.
+- Also readable on vidiq.com free pages: @pianodeuss, @amosdollmusic (copy 13 Nov), @sheetmusicboss, @lord_vinheteiro (latest video only), @pianovideolessons (inactive). NOT piano: @cryptopianist.
+- Link rules: wyrld.de/en/guides/links-on-youtube (updated 12 Dec 2026): channel profile links are clickable (first one sits near Subscribe). Related video → own video only. External links in long-video descriptions need advanced features.
+- Seasonal: UK ABRSM spring booking 12–25 Jan, exams 22 Feb–25 Mar 2027 (auralroom.com, third-party; abrsm.org copy was outdated). A 6-week plan started Mon 11 Jan ends Sun 21 Feb.
