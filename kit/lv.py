@@ -5,7 +5,8 @@ from plib import *
 def hands(nn, split=60):
     return [(m, b, d, ("L" if m < split else "R") if h == "A" else h, v) for m, b, d, h, v in nn]
 
-def make(HERE, levels, final_beat, ui, answers=False, kicks=None, url_after=1.0, sfx=None, tail=3.3, plan=None, ec=None, lastrev=0.7):
+def make(HERE, levels, final_beat, ui, answers=False, kicks=None, url_after=1.0, sfx=None, tail=3.3, plan=None, ec=None, lastrev=0.7, peek=None):
+    """peek: (beat_in_level_d, seconds) -> the video opens with that glimpse of level d (sneak-peek hook), everything else shifts by `seconds`"""
     """ec: seconds after the final chord when the big end card (Which grade are you? / betweenlessons.org) appears"""
     """plan: dict for plan.js phone (its 'at' is seconds after the final chord); tail: seconds after the chord"""
     """levels: [(notes, units, bpm, pedal)]; kicks: {section_index: [beats]}"""
@@ -33,6 +34,15 @@ def make(HERE, levels, final_beat, ui, answers=False, kicks=None, url_after=1.0,
     URL = secs[1]["start"] + url_after; add(mix, pop(1200), URL, 0.035)
     if plan: plan = dict(plan, at=round(CHORD + plan['at'], 3)); ui = dict(ui, plan=plan); add(mix, whoosh(0.4), plan['at'] - 0.2, 0.012); add(mix, pop(1300), plan['at'] + 0.3, 0.03)
     if ec is not None: add(mix, whoosh(0.4), CHORD + ec - 0.2, 0.012); add(mix, ding(2093.0, 1.2), CHORD + ec + 0.2, 0.035)
+    PK = 0.0
+    if peek:
+        PK = peek[1]; t0, q = t0s[3]; src = t0 + peek[0] * q; n = int(PK * SR); cut = mix[int(src * SR):int(src * SR) + n].copy(); f = int(.06 * SR)
+        cut[:96] *= np.linspace(0, 1, 96); cut[-f:] *= np.linspace(1, 0, f); mix = np.concatenate([cut, mix]).astype(np.float32); add(mix, whoosh(0.4), PK - 0.25, 0.02)
+        for x in notes: x["t"] = round(x["t"] + PK, 4); x["rel"] = round(x["rel"] + PK, 4)
+        for x in secs: x["start"] = round(x["start"] + PK, 3); x["end"] = round(x["end"] + PK, 3)
+        DUR = round(DUR + PK, 2); CHORD += PK; URL += PK; reveal = [round(r + PK, 3) for r in reveal]
+        if plan: ui = dict(ui, plan=dict(plan, at=round(plan["at"] + PK, 3)))
+        ui = dict(ui, peek=dict(len=PK, src=round(src + PK, 3)))
     master(mix, DUR, f"{HERE}/audio.wav", fade=0.25)
     ui = dict(ui, chord=round(CHORD, 3), url=round(URL, 3), lt=round(CHORD, 3), revealAt=(reveal if answers else None))
     if ec is not None: ui['ec'] = round(CHORD + ec, 3)

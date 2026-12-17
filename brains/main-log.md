@@ -1,5 +1,23 @@
 # Main channel: light-loop log
 
+## 2026-12-17 (videos for 18 Dec)
+**Fresh data:** main YouTube 137,194 lifetime views, 75 subs, 122 videos (free vidIQ total, 17 Dec 19:35 UTC) = +4,185 views, +2 subs since 16 Dec 19:10. That total had not moved since the 15:45 UTC review, so it is probably a stored figure. Per-video views: NO DATA (costs credits). Site 11–17 Dec: 66 visitors, youtube.com 0. Practice (Buffer) unchanged: Clap along 5,833.
+**Predictions 48 h+ old:** none due. The 16 Dec videos reach 48 h on 18 Dec from 13:00.
+**TikTok problem 17 Dec:** "How many notes" and "Sugar Plum" ended as reconciliationRequired (vidIQ cannot confirm them; they may already be live). Not republished.
+
+**Scout:** Piano click (vidiq.com free page, data of 17 Dec): Silent Night 50,220 (23 Nov), We Wish You 10,817 (6 Dec), Little Drummer Boy 4,480 (13 Dec), most others 3–20k: carols hold up, nothing exceptional. Keys Tutorials could not be re-read; last known copy 10 Dec: Carol of the Bells 1,692,740.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| This scale is secretly a Christmas song | new on both channels, strange true fact, one-number answer, timely. Fix: the glimpse must not play the tune | 8.5 MADE |
+| Carol of the Bells but it gets EPIC | Carol ran 16 Dec, but as speeds; EPIC + Carol last ran mid-Nov. #2 format on the season's biggest tune. Warned: R6 (Carol, 23 Dec) is now the third Carol in 8 days | 8.5 MADE |
+| Guess the grade: the Can-Can | #1 format, piece never used. Not seasonal, so capped | 8 MADE |
+| Nutcracker Trepak EPIC (premiere day 18 Dec 1892) | second Nutcracker in two days, and the notes could not be checked against a score | dead |
+| Guess the grade: O Holy Night | same note-accuracy problem | dead |
+
+**Kit:** lv.py has `peek=(beat_in_level_d, seconds)`; needs the scene.js from ccg/cbe (copy those, not spf). Camera is wider there (fov 51), so high and low notes stay in frame.
+
 ## 2026-12-16 (videos for 17 Dec)
 **Fresh data:** main YouTube 133,009 lifetime views, 73 subs, 119 videos (free vidIQ total, 16 Dec 19:10 UTC) = +7,993 views, +3 subs since 15 Dec ~22:45 UTC. Per-video views: NO DATA (every vidIQ stats call now costs 5 credits; YouTube pages not readable). Practice (Buffer): Clap along 5,833, Für Elise speeds 1,712, Name the chord 1,622, Name the interval 1,164. Site 10–16 Dec: 58 visitors, youtube.com 0.
 **Predictions 48 h+ old:** none due. First ones (16 Dec videos) are due 18 Dec, and need a data source for main.

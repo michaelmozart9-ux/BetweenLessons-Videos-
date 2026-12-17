@@ -11,3 +11,4 @@
 - Also readable on vidiq.com free pages: @pianodeuss, @amosdollmusic (copy 13 Nov), @sheetmusicboss, @lord_vinheteiro (latest video only), @pianovideolessons (inactive). NOT piano: @cryptopianist.
 - Link rules: wyrld.de/en/guides/links-on-youtube (updated 12 Dec 2026): channel profile links are clickable (first one sits near Subscribe). Related video → own video only. External links in long-video descriptions need advanced features.
 - Seasonal: UK ABRSM spring booking 12–25 Jan, exams 22 Feb–25 Mar 2027 (auralroom.com, third-party; abrsm.org copy was outdated). A 6-week plan started Mon 11 Jan ends Sun 21 Feb.
+- @pianoclick (vidiq.com free page, data of 17 Dec 2026): Spanish piano tutorials, mostly 3–20k a Short, Silent Night 50k. Good carol-demand check.
