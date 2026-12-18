@@ -36,3 +36,4 @@
 | 2026-12-19 | grg Guess the grade: God Rest Ye Merry Gentlemen | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
 | 2026-12-19 | gcb Guess the carol played BACKWARDS | main | GROWTH | 8 | 1.5–3k YT views 48h, 3+ score comments | | |
 | 2026-12-19 | mks Mountain King at 7 speeds | main | GROWTH | 8 | 2–4k YT views 48h | | |
+| 2026-12-23 | cgi R6 Carol of the Bells: guess the instrument (built 18 Dec) | main | GROWTH | 8 | 2–4k YT views 48h | | |
