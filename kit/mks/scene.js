@@ -1,0 +1,28 @@
+import { setup, bg, text, rrect, brand, planCard, endCTA, ctx, W, BLUE, INK, GREY, clamp, ease, back } from "../bl/bl.js";
+import { melStaff } from "../bl/mel.js";
+const T = await (await fetch("timing.json")).json();
+await setup();
+const RED = "#d9573f";
+const LAB = { 40: "week 1 · where a plan starts", 60: "getting there", 80: "nearly", 100: "full speed", 130: "show-off", 170: "impossible?", 250: "😵" };
+const cur = (ons, t) => { let c = null; ons.forEach((o) => { if (t >= o[0] - 1e-4) c = o; }); return c; };
+window.render = (t) => {
+  bg();
+  const peek = t < T.peek, N = T.pct.length, done = t >= T.end;
+  let i = 0; while (i < N - 1 && t >= T.st[i + 1]) i++;
+  const p = peek ? 250 : T.pct[i], lt = peek ? t : t - T.st[i], ons = peek ? T.peekOn : T.on[i];
+  text("mountain king at 7 speeds.\nwhere do you drop out? 👹", W / 2, 300, { size: 62, weight: 900 });
+  const cp = clamp((t - T.st[N - 1]) / 0.4) * (peek ? 0 : 1);
+  const sc = 0.7 + 0.3 * back(lt / 0.25);
+  ctx.save(); ctx.translate(W / 2 - 235 * ease(cp), 680); ctx.scale(sc, sc);
+  text(`${p}%`, 0, 0, { size: 220 - 45 * ease(cp), weight: 900, color: p > 100 ? RED : BLUE }); ctx.restore();
+  text(peek ? "wait for this one 👀" : LAB[p], W / 2 - 235 * ease(cp), 835, { size: 46, weight: 800, color: peek ? INK : GREY });
+  const c = done ? null : cur(ons, t), bar = c ? c[1] : (done ? 3 : 0), notes = T.bars[bar];
+  melStaff(notes, { YB: 1230, g: 46, slot: 8, col: (j) => (done ? BLUE : c && j === c[2] ? BLUE : null) });
+  T.pct.forEach((q, j) => { const x = W / 2 + (j - (N - 1) / 2) * 126, on = peek ? j === N - 1 : j <= i;
+    rrect(x - 54, 1400, 108, 60, 30, on ? (q > 100 ? RED : BLUE) : "#3a3029");
+    text(`${q}`, x, 1431, { size: 34, weight: 900, color: on ? "#14110E" : GREY }); });
+  planCard(cp, 560, false);
+  endCTA(clamp((t - T.end) / 0.3), 1640);
+  if (!done) brand();
+};
+window.__ready = true;

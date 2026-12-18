@@ -8,9 +8,9 @@
 | 2026-12-15 | P5 "Remind me tomorrow" calendar button after Day 1 (proposed) | product | SALES | 8 | 1 in 3 Day-1 finishers tap it | INTERIM 17 Dec (~41 h): not built | no go yet |
 | 2026-12-15 | P6 WILD: Turkish March Wrapped, which key gets hit most? (proposed) | main video | GROWTH | 8 | 1.5–3k YouTube views in 48 h | INTERIM 17 Dec (~41 h): not built | no go yet |
 | 2026-12-15 | P7 WILD: playable clap-along game from the rhythm Short (proposed) | website + Practice | SALES | 8 | 20+ game plays, 2+ plans from src=game-clap in 7 days | INTERIM 17 Dec (~41 h): not built; existing /games pages got 2 page views in 7 days | Planner: a game without a clickable route gets no players |
-| 2026-12-16 | hbz Happy Birthday, but Beethoven wrote it | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
-| 2026-12-16 | gcn Guess the carol: 1 note → 5 notes | main | GROWTH | 8 | 1–2.5k YT views 48h | | |
-| 2026-12-16 | cs Carol of the Bells at 7 speeds | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
+| 2026-12-16 | hbz Happy Birthday, but Beethoven wrote it | main | GROWTH | 8 | 1.5–3k YT views 48h | NO DATA per video (free sources only). Channel: +5,182 views/24 h to 142,376 (18 Dec 19:35 UTC) | unjudgeable: need a free per-video source |
+| 2026-12-16 | gcn Guess the carol: 1 note → 5 notes | main | GROWTH | 8 | 1–2.5k YT views 48h | NO DATA per video (see hbz) | unjudgeable |
+| 2026-12-16 | cs Carol of the Bells at 7 speeds | main | GROWTH | 8 | 1.5–3k YT views 48h | NO DATA per video (see hbz) | unjudgeable |
 | 2026-12-16 | snc 9 days to learn Silent Night before Christmas | Practice | SALES | 8 | 1.5k+ YT views, 2+ plans from src=yt2-silent* or bio in 7 days (needs Related video on Practice YT) | 48 h (18 Dec): IG 140 views, 5.7 s avg watch; YouTube never posted; 0 plans (last plan on the site: 13 Dec) | Judge over-predicted: timely product hook did not convert; also ignored the 24-h YouTube limit |
 | 2026-12-16 | xr Für Elise for family: expectation vs reality (remade from Deck the Halls, which scored 7) | Practice | SALES | 8 | 500+ IG views, 1+ plan in 7 days | 48 h (18 Dec): IG 140 views, 7.2 s avg; 0 plans so far | Judge over-predicted (2nd product video in a row at ~140 IG). Interactive product video mlt did 1,302 IG: favour 'do it with me' over story |
 | 2026-12-17 | gor guess the piece from ONLY the rhythm (last = wedding AND funeral) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 500+ IG views 48h | INTERIM: YT 1,383 at ~4 h (Buffer figure of 17 Dec 21:46, not refreshed since); IG 156 at ~15 h | final 19 Dec |
@@ -33,3 +33,6 @@
 | 2026-12-18 | cbe Carol of the Bells but it gets EPIC | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
 | 2026-12-19 | gbp Guess the BPM: Gymnopédie → Flight of the Bumblebee | Practice | GROWTH (concept test) | 8.5 | 1.5–3k YT views, 300+ IG views 48h, 1+ comment | | |
 | 2026-12-19 | cdl only 20 min a day? Clair de Lune Day 1 (warm-up / main work LH 40% 36 bpm / run-through) | Practice | SALES | 8 | 700+ IG views, 1+ plan in 7 days | | |
+| 2026-12-19 | grg Guess the grade: God Rest Ye Merry Gentlemen | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
+| 2026-12-19 | gcb Guess the carol played BACKWARDS | main | GROWTH | 8 | 1.5–3k YT views 48h, 3+ score comments | | |
+| 2026-12-19 | mks Mountain King at 7 speeds | main | GROWTH | 8 | 2–4k YT views 48h | | |

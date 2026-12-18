@@ -1,5 +1,20 @@
 # Main channel: light-loop log
 
+## 2026-12-18 (videos for 19 Dec)
+**Fresh data (18 Dec 19:35 UTC):** main YouTube 142,376 lifetime views, 78 subs, 125 videos (free vidIQ total) = +5,182 views, +3 subs vs 17 Dec 19:35. Per-video views: NO DATA (credits). Site 12–18 Dec: 65 visitors; sources instagram 31, direct 29, facebook 3, google 2, youtube.com 0. /plan/new 50 views. Plans (roadmaps): last 13 Dec, 0 since. Practice/Buffer: not pulled (main run).
+**TikTok health (vidIQ list):** 17 Dec "How many notes" + "Sugar Plum" = FAILED (never published); "Beethoven deaf" + 18 Dec "secret scale" = reconciliationRequired. Can-Can completed. 4 of the last 6 TikToks unconfirmed. Michael to check the TikTok app.
+**Predictions 48 h+:** hbz, gcn, cs = no per-video data (free). Channel-level growth steady ~5k/day.
+**Scout:** free web search (standard) found nothing new and dated in 14 days for piano Shorts; Carol of the Bells still the season tune (laughingsquid 13 Dec string trio). Not decision-changing.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Guess the grade: God Rest Ye Merry Gentlemen | #1 format, piece new on both channels, carol 6 days before Christmas, minor key makes a big Grade 8 | 8 MADE |
+| Guess the carol played BACKWARDS | guess-the-song format = 3.4k hit; backwards is new on both channels; close to gcn (16 Dec) but different mechanism | 8 MADE |
+| Mountain King at 7 speeds | Mountain King = best search title; speeds last ran 16 Dec (Carol), not last 2 days; piece+format new. Not Christmas, capped | 8 MADE |
+| Turkish March at 7 speeds | Practice gbp (19 Dec) uses Turkish March same day = channels copying | dead |
+| Polyrhythm both hands (P3) / Carol guess the instrument (R6) | wait for 22–23 Dec slots | – |
+
 ## 2026-12-17 (videos for 18 Dec)
 **Fresh data:** main YouTube 137,194 lifetime views, 75 subs, 122 videos (free vidIQ total, 17 Dec 19:35 UTC) = +4,185 views, +2 subs since 16 Dec 19:10. That total had not moved since the 15:45 UTC review, so it is probably a stored figure. Per-video views: NO DATA (costs credits). Site 11–17 Dec: 66 visitors, youtube.com 0. Practice (Buffer) unchanged: Clap along 5,833.
 **Predictions 48 h+ old:** none due. The 16 Dec videos reach 48 h on 18 Dec from 13:00.
