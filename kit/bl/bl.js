@@ -64,6 +64,6 @@ export function endCTA(p, y = 1500) {
   if (p <= 0) return; const a = ease(p); ctx.save(); ctx.globalAlpha = a; const yy = y + (1 - a) * 60;
   rrect(90, yy - 110, W - 180, 220, 36, BLUE);
   text("which grade are you? 👇", W / 2, yy - 42, { size: 50, weight: 900, color: "#14110E" });
-  text("free day 1 plan → betweenlessons.org", W / 2, yy + 42, { size: 38, weight: 800, color: "#14110E" });
+  text("free day 1 plan: tap our name 👇", W / 2, yy + 42, { size: 40, weight: 800, color: "#14110E" });
   ctx.restore();
 }

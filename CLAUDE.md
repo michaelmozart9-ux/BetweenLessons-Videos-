@@ -42,6 +42,9 @@ Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on I
 - Every video asks a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
 - Tell Michael in the daily message to pin the comment "Free Day 1 plan for this piece 👉 betweenlessons.org/plan/new" on each video (and keep link in bio set); he does this by hand.
 
+## TAP-OUR-NAME CTA (Michael, 18 Dec: WINS over "betweenlessons.org" end text)
+Links in Shorts can't be tapped, but the channel name can, and the channel profile has a clickable link (main: betweenlessons.org/plan/new?src=yt-profile, Practice: ?src=yt2-profile; Michael sets these in YouTube Studio). So the end overlay on the final chord says "free Day 1 plan: tap our name 👇" (bl/bl.js endCTA already does). In lv/gtg videos set ui "endq" to "Which grade are you? … Free Day 1 plan: tap our name 👇" instead of "· betweenlessons.org". YouTube descriptions keep the src link line. TikTok/Instagram captions keep "link in bio".
+
 ## SNEAK-PEEK HOOK (Michael, 16 Dec: WINS over "start at level 1")
 Every levels / easy → impossible / speeds / grades video OPENS with a ~0.8–1.2 s glimpse of the HARDEST level (its sound + visuals, labelled e.g. "level 6 👀" or "wait for this one"), then a quick whoosh/cut to level 1 and the normal build-up. The full hardest level still plays at the end as the payoff. The glimpse counts toward the 14–19 s total, starts at frame 0 (no silence), and must not give away a quiz answer (show the hard question, never its reveal).
 
