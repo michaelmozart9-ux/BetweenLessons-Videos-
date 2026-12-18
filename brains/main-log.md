@@ -16,6 +16,7 @@
 | Nutcracker Trepak EPIC (premiere day 18 Dec 1892) | second Nutcracker in two days, and the notes could not be checked against a score | dead |
 | Guess the grade: O Holy Night | same note-accuracy problem | dead |
 
+**18 Dec 08:06 UTC:** YouTube uploads done (re-set publishAt first): sxs -85w4PCKyUw (13:00), ccg ADIpbVAXRF8 (16:00), cbe _jn7QGf8rbY (20:00). 17 Dec TikToks "How many notes" + "Sugar Plum" still reconciliationRequired: Michael to check in the app, do not republish.
 **Kit:** lv.py has `peek=(beat_in_level_d, seconds)`; needs the scene.js from ccg/cbe (copy those, not spf). Camera is wider there (fov 51), so high and low notes stay in frame.
 
 ## 2026-12-16 (videos for 17 Dec)
