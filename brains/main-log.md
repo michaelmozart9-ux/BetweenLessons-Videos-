@@ -15,6 +15,8 @@
 | Turkish March at 7 speeds | Practice gbp (19 Dec) uses Turkish March same day = channels copying | dead |
 | Polyrhythm both hands (P3) / Carol guess the instrument (R6) | wait for 22–23 Dec slots | – |
 
+**19 Dec 08:05 UTC:** YouTube uploads done (vidIQ had dropped all 3 YouTube times again; re-set before publishing; first try hit YouTube rateLimitExceeded, vidIQ retried OK): grg y9M9-qDCC8k (13:00), gcb gIxF_B6VM64 (16:00), mks KB-eaJ1B1UM (20:00). vidIQ status shows scheduledFor null after upload (same as previous days); could not check public/private from here (youtube.com blocked).
+
 ## 2026-12-17 (videos for 18 Dec)
 **Fresh data:** main YouTube 137,194 lifetime views, 75 subs, 122 videos (free vidIQ total, 17 Dec 19:35 UTC) = +4,185 views, +2 subs since 16 Dec 19:10. That total had not moved since the 15:45 UTC review, so it is probably a stored figure. Per-video views: NO DATA (costs credits). Site 11–17 Dec: 66 visitors, youtube.com 0. Practice (Buffer) unchanged: Clap along 5,833.
 **Predictions 48 h+ old:** none due. The 16 Dec videos reach 48 h on 18 Dec from 13:00.
