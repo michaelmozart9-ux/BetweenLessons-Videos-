@@ -46,3 +46,5 @@
 | 2026-12-19 | B6 Für Elise tap-along → hands separate 40% (proposed) | Practice | SALES | 8 | 700+ IG, 1+ plan in 7 days | | |
 | 2026-12-19 | B7 Guess the grade: Nutcracker March (proposed, 24 Dec) | main | GROWTH | 8 | 1.5–3k YT 48h | | |
 | 2026-12-19 | B8 WILD one finger → Grade 8: Turkish March (proposed) | main | GROWTH | 8 | 2–4k YT 48h | | |
+| 2026-12-20 | cbc Clap along: Carol of the Bells (B5) | Practice | GROWTH (concept test) | 8.5 | 3–6k YT, 700+ IG 48h, 1+ comment | | |
+| 2026-12-20 | fet Für Elise tap-along → hands separate 40% (B6) | Practice | SALES | 8 | 700+ IG 48h, 1+ plan in 7 days | | |

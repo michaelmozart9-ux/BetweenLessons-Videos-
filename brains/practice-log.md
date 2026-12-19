@@ -1,5 +1,20 @@
 # Practice channel: light-loop log
 
+## 2026-12-19 (videos for 20 Dec)
+**Fresh data** (Buffer, pulled 19 Dec 18:50; YouTube metrics last refreshed 19 Dec 00:53, IG 19 Dec 10:00; YouTube / Instagram views): Clap along 6,919 / 143 · Rhythm guess 2,806 / 156 · FE 8 speeds 1,873 / 1,427 · Chord 1,706 / 132 · Hand reach 1,638 / 178 · Interval 1,294 / 148 · Moonlight tap (IG) 1,305 · Sheet music (IG) 1,227 · Skip Christmas (IG) 141. Guess the BPM went out today (YT 17:45, IG 17:33): no numbers yet. Still 0 comments on every post.
+**Website 12–19 Dec (Lovable):** 77 visitors, 58 views of /plan/new, sources direct 38, l.instagram.com 31, youtube.com 3 (first YouTube visits; was 0), 66 of 77 desktop. Plans: 0 in 48 h, last 13 Dec, 51 all time. 0 sales.
+**YouTube limit:** last Practice YT post sent 19 Dec 17:45:26 → 20 Dec slot 17:50.
+**Predictions 48 h+:** none newly due (rch/skp ~25 h; metrics unchanged since 10:00).
+**Scout:** WebSearch "piano shorts viral December 2026" = SEO spam only. No fresh outside find; used the 19 Dec review's Scout notes (Guomin, Keys Tutorials Carol 1.69M).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| B5 Clap along: Carol of the Bells, faster every line | Practice YT's #1 ever is Clap along (6.9k); famous tune + test-yourself = the IG breakout rule (B4). Attack: rhythm ran 13 + 17 Dec; Carol on main 16/18/23 Dec. Passes: new piece+format on both channels, 5 days to Christmas, sneak peek of line 4 | 8.5 MADE (YouTube + IG) |
+| B6 Für Elise tap-along → hands separate 40% | copies mlt's mechanism (1,305 IG, the only product video that got views). Attack: Für Elise on Practice 13 + 16 Dec, tap-along 17 Dec. Fix: new payoff (one stream passed between hands) that leads straight to the hands-separate feature | 8 MADE (IG only) |
+| Guess the grade on Practice | dead: main channel's format | – |
+| Silent Night speeds | dead: speeds ran 13/16/19 Dec | – |
+
 ## 2026-12-18 (videos for 19 Dec)
 **Fresh data** (Buffer, pulled 18 Dec 18:50; YouTube / Instagram views): Clap along 6,471 / 143 · Für Elise 8 speeds 1,862 / 1,427 · Name the chord 1,703 / 130 · Name the interval 1,235 / 147 · Guess the rhythm 1,383 (at ~4 h, not refreshed) / 156 · Moonlight tap-along (IG only) 1,302, 11.0 s avg · Silent Night (IG) 140 · Für Elise for family (IG) 140 · Hand reach went out today 17:40 YT / 17:30 IG, no numbers yet. Still 0 comments on every post.
 **Website 11–18 Dec (Lovable):** 75 visitors, 57 views of /plan/new, 36 from l.instagram.com, 0 from youtube.com, 66 of 75 desktop. Plans (roadmaps table): 0 since 13 Dec (last two: src=christmas-hero 13 Dec, christmas-dayone 11 Dec). 0 purchases.
