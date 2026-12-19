@@ -12,3 +12,5 @@
 - Link rules: wyrld.de/en/guides/links-on-youtube (updated 12 Dec 2026): channel profile links are clickable (first one sits near Subscribe). Related video → own video only. External links in long-video descriptions need advanced features.
 - Seasonal: UK ABRSM spring booking 12–25 Jan, exams 22 Feb–25 Mar 2027 (auralroom.com, third-party; abrsm.org copy was outdated). A 6-week plan started Mon 11 Jan ends Sun 21 Feb.
 - @pianoclick (vidiq.com free page, data of 17 Dec 2026): Spanish piano tutorials, mostly 3–20k a Short, Silent Night 50k. Good carol-demand check.
+- Guomin (vidiq.com/youtube-stats/channel/@guomin8/, copy 19 Dec 2026): "Bella Ciao on 6 real instruments" 61.86k in 19 h (18 Dec); channel median 189k / 30 uploads. Same-tune-on-N-instruments still works; our cgi (23 Dec) tests it.
+- virlo.ai/trends/2026-12 (copy 18 Dec): top 10 TikTok/IG trends have no piano, quiz or New Year trend. Nothing to ride there.

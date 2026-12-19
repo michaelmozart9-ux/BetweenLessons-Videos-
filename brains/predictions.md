@@ -1,10 +1,10 @@
 # Judge predictions vs reality
 | date | idea | channel/area | goal | score | predicted | actual (48 h+) | who was wrong / why |
 |---|---|---|---|---|---|---|---|
-| 2026-12-15 | P1 carry the €13.60 price through /plan and /plan/today to checkout (proposed, not built) | website | SALES | 9 | 0 visitors see a higher price after Day 1; 1+ checkout opens by 20 Dec | INTERIM 17 Dec (~41 h): shipped 15 Dec 22:44 UTC; 0 plans started since, 0 purchases | untested: no visitor reached Day 1 |
-| 2026-12-15 | P2 Related Video on every Short → one long video with a clickable plan link (proposed) | main YouTube | SALES | 9 | 5+ visits from youtube.com in 7 days (last 8 days: 0) | INTERIM 17 Dec (~41 h): 0 visits from youtube.com in 7 days; no sign it was set | not judged: waits on Michael |
+| 2026-12-15 | P1 carry the €13.60 price through /plan and /plan/today to checkout (proposed, not built) | website | SALES | 9 | 0 visitors see a higher price after Day 1; 1+ checkout opens by 20 Dec | 19 Dec: still 0 plans since 13 Dec, 0 sales | untested: nobody reaches Day 1 |
+| 2026-12-15 | P2 Related Video on every Short → one long video with a clickable plan link (proposed) | main YouTube | SALES | 9 | 5+ visits from youtube.com in 7 days (last 8 days: 0) | 19 Dec (7 d): 0 youtube.com visits (sources: direct 34, l.instagram.com 25, m.facebook 3, google 2) | MISS so far; unclear if Related video was set |
 | 2026-12-15 | P3 polyrhythm "tap both hands" 2:1 → 5:4 (proposed, post 22 Dec) | main video | GROWTH | 8 | 2–4k YouTube views in 48 h | | |
-| 2026-12-15 | P4 home page that takes over on 21 Dec, spring exam angle (proposed) | website | SALES | 8 | 3+ plans from src=spring-* by 31 Dec | INTERIM 17 Dec (~41 h): not built; home page still needs a manual switch on 21 Dec | re-proposed 17 Dec as R1 |
+| 2026-12-15 | P4 home page that takes over on 21 Dec, spring exam angle (proposed) | website | SALES | 8 | 3+ plans from src=spring-* by 31 Dec | 19 Dec: index.tsx now switches by itself after 20 Dec (New Year banner src=newyear-banner) | done; judge plans 31 Dec |
 | 2026-12-15 | P5 "Remind me tomorrow" calendar button after Day 1 (proposed) | product | SALES | 8 | 1 in 3 Day-1 finishers tap it | INTERIM 17 Dec (~41 h): not built | no go yet |
 | 2026-12-15 | P6 WILD: Turkish March Wrapped, which key gets hit most? (proposed) | main video | GROWTH | 8 | 1.5–3k YouTube views in 48 h | INTERIM 17 Dec (~41 h): not built | no go yet |
 | 2026-12-15 | P7 WILD: playable clap-along game from the rhythm Short (proposed) | website + Practice | SALES | 8 | 20+ game plays, 2+ plans from src=game-clap in 7 days | INTERIM 17 Dec (~41 h): not built; existing /games pages got 2 page views in 7 days | Planner: a game without a clickable route gets no players |
@@ -13,12 +13,12 @@
 | 2026-12-16 | cs Carol of the Bells at 7 speeds | main | GROWTH | 8 | 1.5–3k YT views 48h | NO DATA per video (see hbz) | unjudgeable |
 | 2026-12-16 | snc 9 days to learn Silent Night before Christmas | Practice | SALES | 8 | 1.5k+ YT views, 2+ plans from src=yt2-silent* or bio in 7 days (needs Related video on Practice YT) | 48 h (18 Dec): IG 140 views, 5.7 s avg watch; YouTube never posted; 0 plans (last plan on the site: 13 Dec) | Judge over-predicted: timely product hook did not convert; also ignored the 24-h YouTube limit |
 | 2026-12-16 | xr Für Elise for family: expectation vs reality (remade from Deck the Halls, which scored 7) | Practice | SALES | 8 | 500+ IG views, 1+ plan in 7 days | 48 h (18 Dec): IG 140 views, 7.2 s avg; 0 plans so far | Judge over-predicted (2nd product video in a row at ~140 IG). Interactive product video mlt did 1,302 IG: favour 'do it with me' over story |
-| 2026-12-17 | gor guess the piece from ONLY the rhythm (last = wedding AND funeral) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 500+ IG views 48h | INTERIM: YT 1,383 at ~4 h (Buffer figure of 17 Dec 21:46, not refreshed since); IG 156 at ~15 h | final 19 Dec |
-| 2026-12-17 | mlt Moonlight tap-along: left, right, both → hands separate plan | Practice | SALES | 8 | 700+ IG views, 1+ plan in 7 days | INTERIM (~24 h): IG 1,302 views, 11.0 s avg (best Practice product video); 0 plans | final 19 Dec |
-| 2026-12-17 | hm how many notes do you hear? 1 → 88 | main | GROWTH | 8.5 | 1.5–3k YT views 48h | | |
-| 2026-12-17 | spf Guess the grade: Sugar Plum Fairy | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
-| 2026-12-17 | bh what did Beethoven hear as he went deaf? | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
-| 2026-12-17 | R1 switch home page off Christmas on 21 Dec → New Year page (proposed) | website | SALES | 9 | no expired offer shown on 21 Dec; 3+ plans from src=newyear-* by 31 Dec | | |
+| 2026-12-17 | gor guess the piece from ONLY the rhythm (last = wedding AND funeral) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 500+ IG views 48h | FINAL 19 Dec (~46 h): YT 2,806 · IG 156, 0 comments | Judge right on YT, over on IG (3rd IG miss for a non-famous-tune post) |
+| 2026-12-17 | mlt Moonlight tap-along: left, right, both → hands separate plan | Practice | SALES | 8 | 700+ IG views, 1+ plan in 7 days | FINAL 19 Dec (~45 h): IG 1,305 · 11.0 s avg · 5 shares · 3 saves; 0 plans | views HIT, sales MISS: views do not turn into plans (0 plans since 13 Dec) |
+| 2026-12-17 | hm how many notes do you hear? 1 → 88 | main | GROWTH | 8.5 | 1.5–3k YT views 48h | NO DATA per video (free sources). Channel 17→19 Dec: +10,270 views/48 h, 147,464 total, 78 subs | unjudgeable |
+| 2026-12-17 | spf Guess the grade: Sugar Plum Fairy | main | GROWTH | 8 | 1.5–3k YT views 48h | NO DATA per video (free sources). Channel 17→19 Dec: +10,270 views/48 h, 147,464 total, 78 subs | unjudgeable |
+| 2026-12-17 | bh what did Beethoven hear as he went deaf? | main | GROWTH | 8.5 | 2–4k YT views 48h | NO DATA per video (free sources). Channel 17→19 Dec: +10,270 views/48 h, 147,464 total, 78 subs | unjudgeable |
+| 2026-12-17 | R1 switch home page off Christmas on 21 Dec → New Year page (proposed) | website | SALES | 9 | no expired offer shown on 21 Dec; 3+ plans from src=newyear-* by 31 Dec | built: auto switch after 20 Dec (seen in index.tsx 19 Dec); plans judged 31 Dec |  |
 | 2026-12-17 | R2 post 2 finished videos that never reached Practice YouTube: sheet music, what note comes next (proposed) | Practice | GROWTH | 9 | sheet music 1.5–3k YT views 48h | | |
 | 2026-12-17 | R3 clickable channel profile link + "tap our name" on the final chord (proposed) | both YouTube channels | SALES | 8.5 | 5+ visits from src=yt-profile in 7 days | | |
 | 2026-12-17 | R4 WILD loop Short: a practice loop you repeat until it is clean (proposed, 25–26 Dec) | Practice | SALES | 8.5 | 2–4k YT views, 2+ plans in 7 days | | |
@@ -26,8 +26,8 @@
 | 2026-12-17 | R6 Carol of the Bells: guess the instrument (proposed, 23 Dec) | main video | GROWTH | 8 | 2–4k YT views 48h | | |
 | 2026-12-17 | R7 long video: Guess the grade, 10 pieces, clickable link (proposed) | main YouTube | SALES | 8 | 5+ visits from src=yt-long-grade in 7 days | | |
 | 2026-12-17 | R8 plan link that already knows the piece, 2 questions not 6 (proposed) | website | SALES | 8 | of real visitors opening /plan/new, 1 in 4 starts a plan | | |
-| 2026-12-18 | rch can your hand reach this? fifth → twelfth (Rachmaninoff) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 400+ IG views 48h, first comments ever on this channel | | |
-| 2026-12-18 | skp skip piano over Christmas → missed days wait | Practice | SALES | 8 | 300+ IG views, 1+ plan in 7 days | | |
+| 2026-12-18 | rch can your hand reach this? fifth → twelfth (Rachmaninoff) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 400+ IG views 48h, first comments ever on this channel | INTERIM (~46 h): YT 1,638 · IG 178 (10.8 s avg, 1 save), 0 comments | Judge over on YT (2–4k) and IG; final 20 Dec |
+| 2026-12-18 | skp skip piano over Christmas → missed days wait | Practice | SALES | 8 | 300+ IG views, 1+ plan in 7 days | INTERIM (~15 h): IG 141, 9.0 s avg, 0 plans | 5th product/story IG post stuck at ~140 |
 | 2026-12-18 | sxs this scale is secretly a Christmas song | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
 | 2026-12-18 | ccg Guess the grade: the Can-Can | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
 | 2026-12-18 | cbe Carol of the Bells but it gets EPIC | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
@@ -37,3 +37,12 @@
 | 2026-12-19 | gcb Guess the carol played BACKWARDS | main | GROWTH | 8 | 1.5–3k YT views 48h, 3+ score comments | | |
 | 2026-12-19 | mks Mountain King at 7 speeds | main | GROWTH | 8 | 2–4k YT views 48h | | |
 | 2026-12-23 | cgi R6 Carol of the Bells: guess the instrument (built 18 Dec) | main | GROWTH | 8 | 2–4k YT views 48h | | |
+
+| 2026-12-19 | B1 short URL per piece (/fe, /moon…) → Day 1 prefilled, grade only (proposed) | website | SALES | 8 | 3+ plans with src=short-* by 31 Dec | | |
+| 2026-12-19 | B2 WILD 'Learn it with me in 6 weeks' Practice series from 1 Jan, teaser 27–31 Dec (proposed) | Practice | SALES | 8 | 3+ plans from yt2-6w / bio by 10 Jan | | |
+| 2026-12-19 | B3 WILD 20-min 'Practice with me: Day 1' long video as Related video (proposed) | main YouTube | SALES | 8 | 5+ visits src=yt-pwm in 7 days | | |
+| 2026-12-19 | B4 Practice IG rule: famous tune + test-yourself only (proposed) | Practice | GROWTH | 8.5 | next 4 IG posts avg 700+ | | |
+| 2026-12-19 | B5 Clap along: Carol of the Bells (proposed, 22 Dec) | Practice | GROWTH | 8.5 | 3–6k YT, 700+ IG 48h | | |
+| 2026-12-19 | B6 Für Elise tap-along → hands separate 40% (proposed) | Practice | SALES | 8 | 700+ IG, 1+ plan in 7 days | | |
+| 2026-12-19 | B7 Guess the grade: Nutcracker March (proposed, 24 Dec) | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-19 | B8 WILD one finger → Grade 8: Turkish March (proposed) | main | GROWTH | 8 | 2–4k YT 48h | | |
