@@ -42,6 +42,9 @@ Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on I
 - Every video asks a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
 - Tell Michael in the daily message to pin the comment "Free Day 1 plan for this piece 👉 betweenlessons.org/plan/new" on each video (and keep link in bio set); he does this by hand.
 
+## RANDOMIZE GUESS-THE-GRADE (Michael, 19 Dec: WINS over any fixed 1/3/5/8 order)
+Never use the same answer order twice in a row. In every guess-the-grade video (Shorts and long ones), shuffle which letter is which grade (e.g. A = Grade 5, B = Grade 1, C = Grade 8, D = Grade 3) and vary the grades used (any 4 of Grades 1–8, not always 1/3/5/8). Play order stays A → D; the build-up comes from the reveal, not from the grades rising. Pick the order with a random shuffle in build.py and print it; check the last 3 guess-the-grade rows in history.md and change it if it matches any of them. Log the order in history.md.
+
 ## TAP-OUR-NAME CTA (Michael, 18 Dec: WINS over "betweenlessons.org" end text)
 Links in Shorts can't be tapped, but the channel name can, and the channel profile has a clickable link (main: betweenlessons.org/plan/new?src=yt-profile, Practice: ?src=yt2-profile; Michael sets these in YouTube Studio). So the end overlay on the final chord says "free Day 1 plan: tap our name 👇" (bl/bl.js endCTA already does). In lv/gtg videos set ui "endq" to "Which grade are you? … Free Day 1 plan: tap our name 👇" instead of "· betweenlessons.org". YouTube descriptions keep the src link line. TikTok/Instagram captions keep "link in bio".
 
