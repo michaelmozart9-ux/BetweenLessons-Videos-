@@ -48,3 +48,7 @@
 | 2026-12-19 | B8 WILD one finger → Grade 8: Turkish March (proposed) | main | GROWTH | 8 | 2–4k YT 48h | | |
 | 2026-12-20 | cbc Clap along: Carol of the Bells (B5) | Practice | GROWTH (concept test) | 8.5 | 3–6k YT, 700+ IG 48h, 1+ comment | | |
 | 2026-12-20 | fet Für Elise tap-along → hands separate 40% (B6) | Practice | SALES | 8 | 700+ IG 48h, 1+ plan in 7 days | | |
+| 2026-12-20 | Guess the carol in a minor key (x3mc) | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-20 | Joy to the World one finger → Grade 8 (x5jw) | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-20 | Guess the grade: Hark the Herald (x4hk) | main | GROWTH | 8 | 1–2.5k YT 48h | | |
+| 2026-12-20 | Festive set on alt Instagram (x2–x5) | practice IG | GROWTH | 8 | 2 of 4 over 1k (famous tune + test) | | |

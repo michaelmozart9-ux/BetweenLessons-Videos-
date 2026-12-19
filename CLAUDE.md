@@ -49,6 +49,9 @@ Every guess-the-grade video (Shorts and long ones) has 4 versions, A–D. Pick 4
 ## TAP-OUR-NAME CTA (Michael, 18 Dec: WINS over "betweenlessons.org" end text)
 Links in Shorts can't be tapped, but the channel name can, and the channel profile has a clickable link (main: betweenlessons.org/plan/new?src=yt-profile, Practice: ?src=yt2-profile; Michael sets these in YouTube Studio). So the end overlay on the final chord says "free Day 1 plan: tap our name 👇" (bl/bl.js endCTA already does). In lv/gtg videos set ui "endq" to "Which grade are you? … Free Day 1 plan: tap our name 👇" instead of "· betweenlessons.org". YouTube descriptions keep the src link line. TikTok/Instagram captions keep "link in bio".
 
+## ESCALATING EFFECTS (Michael, 19 Dec)
+The harder / later the level, the more visual effects (bl/fx.js: snow, fxBegin/fxEnd, sparks, keyboard glow, pulses). Level 1 plain; level 2 subtle glow/pulse on notes; level 3 sparkles + light shake on accents; final level gold flashes on downbeats + zoom punch + more sparkles. Intense but not too much: never cover the notation or text, no strobing (flash alpha <= 0.15), keep it readable. Subtle festive snow is fine in December.
+
 ## SNEAK-PEEK HOOK (Michael, 16 Dec: WINS over "start at level 1")
 Every levels / easy → impossible / speeds / grades video OPENS with a ~0.8–1.2 s glimpse of the HARDEST level (its sound + visuals, labelled e.g. "level 6 👀" or "wait for this one"), then a quick whoosh/cut to level 1 and the normal build-up. The full hardest level still plays at the end as the payoff. The glimpse counts toward the 14–19 s total, starts at frame 0 (no silence), and must not give away a quiz answer (show the hard question, never its reveal).
 
