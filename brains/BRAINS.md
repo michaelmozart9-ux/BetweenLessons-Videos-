@@ -14,6 +14,9 @@ One session plays all four roles in turn (cheaper than separate agents). Write e
 - Website: Lovable get_project_analytics (project cab012b8-de8f-47b5-864a-02694bba8322: visitors, time on site, sources) + query_database for plans started (count real devices; Michael's own tests are not customers).
 - Never call paid vidIQ tools (outliers, channel_analytics, user_videos, tiktok/instagram analytics) unless Michael says so.
 
+## HITS & FLOPS (Michael, 20 Dec)
+Read brains/hits-and-flops.md before any idea. Each run: for every video now 48 h+ old, log it as HIT (5k+), FLOP (<200 YT / <150 IG) or neither; write WHY for hits and flops; a format that flops twice goes to SCRAPPED. Planner must build at least 1 idea a day on a HIT mechanism (new topic); Michael brain kills anything in SCRAPPED.
+
 ## SCOUT (works alongside Michael)
 Finds brand-new ideas from OTHER channels, like "halving a note" came from Bandroom.
 - Free sources: WebSearch / WebFetch, vidIQ vidiq_youtube_search (free), vidiq_channel_videos for competitor channels (Bandroom and similar piano/music-theory Shorts channels; keep a list in brains/scout-channels.md and add good finds).

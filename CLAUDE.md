@@ -75,4 +75,5 @@ Hits: Turkish March guess the grade 5.5k (19s, 70.7% stayed), Mountain King EPIC
 7. Style: prefer the bl/ clean-notation formats (dark + gold, Bravura notation, 2D canvas, render_v.mjs): copy hv, dy, nn, nc, ft, rr. Quiz/test formats ("name the X easy → impossible, faster each level", "X at N speeds", "clap along") mixed with "Guess the grade".
 
 ## 3 BRAINS + SCOUT (Michael, 15 Dec: WINS over older idea rules)
+Always read and update brains/hits-and-flops.md (study hits 5k+, explain flops <200, scrap formats that flop twice).
 Before choosing ANY video idea (daily runs, both channels) and in the 2-day business review, follow brains/BRAINS.md: fresh data only, Scout (outside channels, free sources), Planner, Michael (brains/michael.md), Judge. An idea needs 8+/10 to be made. Daily runs use the LIGHT loop (1 round; if an idea loops 3 times the Judge decides post or scrap; no 8+ = proven format). Log each made idea's prediction in brains/predictions.md and fill in actuals for 48 h+ old ones. Main channel = growth, Practice channel = new concepts + product sales; they must not copy each other. Buffer now allows 1 Practice YouTube post a day.
