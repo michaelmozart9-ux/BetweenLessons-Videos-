@@ -26,8 +26,8 @@
 | 2026-12-17 | R6 Carol of the Bells: guess the instrument (proposed, 23 Dec) | main video | GROWTH | 8 | 2–4k YT views 48h | | |
 | 2026-12-17 | R7 long video: Guess the grade, 10 pieces, clickable link (proposed) | main YouTube | SALES | 8 | 5+ visits from src=yt-long-grade in 7 days | | |
 | 2026-12-17 | R8 plan link that already knows the piece, 2 questions not 6 (proposed) | website | SALES | 8 | of real visitors opening /plan/new, 1 in 4 starts a plan | | |
-| 2026-12-18 | rch can your hand reach this? fifth → twelfth (Rachmaninoff) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 400+ IG views 48h, first comments ever on this channel | INTERIM (~46 h): YT 1,638 · IG 178 (10.8 s avg, 1 save), 0 comments | Judge over on YT (2–4k) and IG; final 20 Dec |
-| 2026-12-18 | skp skip piano over Christmas → missed days wait | Practice | SALES | 8 | 300+ IG views, 1+ plan in 7 days | INTERIM (~15 h): IG 141, 9.0 s avg, 0 plans | 5th product/story IG post stuck at ~140 |
+| 2026-12-18 | rch can your hand reach this? fifth → twelfth (Rachmaninoff) | Practice | GROWTH (concept test) | 8.5 | 2–4k YT views, 400+ IG views 48h, first comments ever on this channel | FINAL 20 Dec (~49 h): YT 12,136, 7 comments (first ever) · IG 178 | Judge UNDER on YT (3x the top of range): physical self-test = Practice YT's best format; IG still ~150 |
+| 2026-12-18 | skp skip piano over Christmas → missed days wait | Practice | SALES | 8 | 300+ IG views, 1+ plan in 7 days | FINAL 20 Dec (~48 h): IG 141, 0 plans traceable (plans DB paused, no query) | Judge over: product story videos stay ~140 IG |
 | 2026-12-18 | sxs this scale is secretly a Christmas song | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
 | 2026-12-18 | ccg Guess the grade: the Can-Can | main | GROWTH | 8 | 1.5–3k YT views 48h | | |
 | 2026-12-18 | cbe Carol of the Bells but it gets EPIC | main | GROWTH | 8.5 | 2–4k YT views 48h | | |
@@ -53,3 +53,5 @@
 | 2026-12-20 | Guess the grade: Hark the Herald (x4hk) | main | GROWTH | 8 | 1–2.5k YT 48h | | |
 | 2026-12-20 | Festive set on alt Instagram (x2–x5) | practice IG | GROWTH | 8 | 2 of 4 over 1k (famous tune + test) | | |
 | 2026-12-20 | bee finger tap test → Bumblebee (copy of hand-reach mechanic: physical self-test + legend ending) | Main | GROWTH | 8 | 2–5k YT views 48h (if Michael uploads), 300+ TikTok | | |
+| 2026-12-21 | rft can your fingers do this? finger independence, thumb → ring → ring+pinky trill (copies rch's physical self-test mechanism) | Practice | GROWTH (concept test) | 8.5 | 3–8k YT 48h, 2+ comments, 200+ IG | | |
+| 2026-12-21 | tmw Turkish March too fast? which week are you? example 6-week tempo ladder 40→100% | Practice | SALES | 8 | 700+ IG 48h, 1+ plan in 7 days | | |

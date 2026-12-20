@@ -1,5 +1,20 @@
 # Practice channel: light-loop log
 
+## 2026-12-20 (videos for 21 Dec)
+**Fresh data** (Buffer, pulled 20 Dec 18:50; YT metrics refreshed 20 Dec 04:12, IG 20 Dec 10:00; YouTube / Instagram views): **Hand reach 12,136 + 7 comments (first ever)** / 178 · Clap along 7,006 · Rhythm guess 3,180 / 156 · FE 8 speeds 1,873 / 1,427 · Chord 1,713 · Guess the BPM 1,570 (~10 h) / 165 · Interval 1,301 / 148 · Moonlight tap (IG) 1,305 · Sheet music (IG) 1,227 · Clair de Lune Day 1 (IG) 115 · Skip Christmas (IG) 141. Clap along Carol went out today 17:50 YT / 17:30 IG: no numbers yet.
+**Website 13–20 Dec (Lovable):** 85 visitors, 64 views of /plan/new, sources direct 39, l.instagram.com 25, **youtube.com 15** (was 3). Plans: NO DATA, Lovable Cloud database is paused (query refused) — may also block real visitors from saving plans.
+**YouTube limit:** last Practice YT post sent 20 Dec 17:50:02 → 21 Dec slot 17:55.
+**Predictions 48 h+:** rch final 12,136 YT (Judge under by 3x); skp 141 IG (over).
+**Scout:** no fresh outside find this run (no free source refreshed); signal is internal: physical self-test beats quizzes 4–7x on Practice YT.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Can your fingers do this? hold 4, move one, ring finger last | data: rch 12.1k + 7 comments is the channel's best. Attack: main copied rch yesterday (bee finger tap). Passes: different test (independence, not speed), no tune needed (rch had none), real anatomy fact as payoff | 8.5 MADE (YT + IG) |
+| Turkish March too fast? which week are you? 6-week tempo ladder | IG's best Practice posts are speeds/tap formats (FE 8 speeds 1,427, Moonlight tap 1,305); stories ~140. Attack: speeds again (main Mountain King 19 Dec). Passes: question is self-placement ("which week"), every row is a real feature, labelled example | 8 MADE (IG only) |
+| Ring finger test → main | dead: Practice = new concepts; main ran bee | – |
+| Clap along part 2 | dead: Carol clap ran today | – |
+
 ## 2026-12-19 (videos for 20 Dec)
 **Fresh data** (Buffer, pulled 19 Dec 18:50; YouTube metrics last refreshed 19 Dec 00:53, IG 19 Dec 10:00; YouTube / Instagram views): Clap along 6,919 / 143 · Rhythm guess 2,806 / 156 · FE 8 speeds 1,873 / 1,427 · Chord 1,706 / 132 · Hand reach 1,638 / 178 · Interval 1,294 / 148 · Moonlight tap (IG) 1,305 · Sheet music (IG) 1,227 · Skip Christmas (IG) 141. Guess the BPM went out today (YT 17:45, IG 17:33): no numbers yet. Still 0 comments on every post.
 **Website 12–19 Dec (Lovable):** 77 visitors, 58 views of /plan/new, sources direct 38, l.instagram.com 31, youtube.com 3 (first YouTube visits; was 0), 66 of 77 desktop. Plans: 0 in 48 h, last 13 Dec, 51 all time. 0 sales.
