@@ -52,3 +52,4 @@
 | 2026-12-20 | Joy to the World one finger → Grade 8 (x5jw) | main | GROWTH | 8 | 1.5–3k YT 48h | | |
 | 2026-12-20 | Guess the grade: Hark the Herald (x4hk) | main | GROWTH | 8 | 1–2.5k YT 48h | | |
 | 2026-12-20 | Festive set on alt Instagram (x2–x5) | practice IG | GROWTH | 8 | 2 of 4 over 1k (famous tune + test) | | |
+| 2026-12-20 | bee finger tap test → Bumblebee (copy of hand-reach mechanic: physical self-test + legend ending) | Main | GROWTH | 8 | 2–5k YT views 48h (if Michael uploads), 300+ TikTok | | |
