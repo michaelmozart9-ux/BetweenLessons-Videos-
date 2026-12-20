@@ -1,5 +1,20 @@
 # Main channel: light-loop log
 
+## 2026-12-20 (videos for 21 Dec)
+**Fresh data (20 Dec 19:31 UTC):** main YouTube 153,492 lifetime views, 78 subs, 132 videos (free vidIQ total) = +11,116 views, +0 subs vs 18 Dec 19:35 (~5.5k/day, flat subs). Per-video views: NO DATA (credits). vidIQ list: 18 Dec TikTok "secret scale" FAILED (retriesExhausted); all 19–20 Dec TikToks completed. Site/Practice: not pulled this run (no data).
+**Predictions 48 h+:** sxs, ccg, cbe, grg, gcb, mks = no per-video data (free). Not filled.
+**Scout:** WebSearch "piano shorts viral December 2026": only spam/SEO pages, nothing dated + decision-useful. Fact check for hbo: Diana Deutsch 'mysterious melody' (deutsch.ucsd.edu).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Guess the grade: O Come, All Ye Faithful | #1 format, piece new in it, 4 days to Christmas. Was round 4 of 'backwards' (19 Dec): different format, passes | 8 MADE |
+| Silent Night: Grade 1 vs Grade 8, 16 s | proven 3–3.6k format, only ever failed on length (26–30 s); biggest carol; Silent Night gtg 30 Nov, EPIC 7 Dec = >14 days | 8 MADE |
+| Happy Birthday, every note in the wrong octave | HIT mechanism (halving a note 6.7k: 'what if' pushed to extreme) + 3.6k piece; real effect, no fake claims; new on both channels; not 'guess the carol' again (3 in 5 days) | 8 MADE |
+| Hearing test 4 kHz → 16 kHz | not piano, phone/TikTok audio cuts high notes so the test can't be honest | 6 dead |
+| Eine kleine Nachtmusik guess the grade | fine but not timely; O Come wins the slot | 7.5 parked |
+| Silent Night at 7 speeds | speeds ran 19 Dec (last 2 days) | dead |
+
 ## 2026-12-18 (videos for 19 Dec)
 **Fresh data (18 Dec 19:35 UTC):** main YouTube 142,376 lifetime views, 78 subs, 125 videos (free vidIQ total) = +5,182 views, +3 subs vs 17 Dec 19:35. Per-video views: NO DATA (credits). Site 12–18 Dec: 65 visitors; sources instagram 31, direct 29, facebook 3, google 2, youtube.com 0. /plan/new 50 views. Plans (roadmaps): last 13 Dec, 0 since. Practice/Buffer: not pulled (main run).
 **TikTok health (vidIQ list):** 17 Dec "How many notes" + "Sugar Plum" = FAILED (never published); "Beethoven deaf" + 18 Dec "secret scale" = reconciliationRequired. Can-Can completed. 4 of the last 6 TikToks unconfirmed. Michael to check the TikTok app.
