@@ -1,5 +1,20 @@
 # Practice channel: light-loop log
 
+## 2026-12-21 (videos for 22 Dec)
+**Fresh data** (Buffer, pulled 21 Dec 18:51; YT metrics refreshed 21 Dec 07:37, IG 10:00; YouTube / Instagram views): **Hand reach 23,634 + 11 comments** / 178 · Clap along 7,026 / 143 · Clap Carol 4,357 (~14 h) / 1,528 · Rhythm guess 3,300 / 156 · FE 8 speeds 1,883 / 1,427 · Guess the BPM 1,835 / 165 · Für Elise tap (IG) 1,251 · Bumblebee tap (alt IG) 1,358 · Clair de Lune Day 1 (IG) 115. Ring finger test went out today 17:55 YT / 17:33 IG: no numbers yet.
+**Website 14–21 Dec (Lovable):** 78 visitors, 62 views of /plan/new, sources direct 39, l.instagram.com 20, youtube.com 17; 71 desktop / 6 mobile. Plans: NO DATA, Lovable Cloud database STILL paused (503).
+**YouTube limit:** last Practice YT post sent 21 Dec 17:55:09 → 22 Dec slot 18:00.
+**Predictions 48 h+:** gbp final 1,835 YT / 165 IG; cdl final 115 IG.
+**Scout:** virlo.ai hooks (20 Dec): curiosity 43.5%, question 29.7%; no quiz/tap/music trend. Search for finger-number Shorts: only lesson pages, no dated views. No outside proof; signal is internal.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Tap these finger numbers: which song is it? | hands DO something (every 1k+ IG post except sheet music) + famous tunes + curiosity reveal. Attack: hand Short 2 days running after ring finger; rhythm guess had Jingle Bells on 17 Dec. Passes: new question (melody from fingers), Jingle Bells timely, Beethoven 5th dropped to avoid overlap | 8.5 MADE (YT + IG) |
+| The Entertainer: tap it, hands separate | both earlier tap-alongs hit on IG (1,305 / 1,251), stories ~115–141. Attack: third tap-along in 6 days. Passes: new piece on Practice, new real problem (syncopation) that leads to the hands-separate feature | 8 MADE (IG only) |
+| Hand jump → La Campanella (C4), two rhythms (C7) | waiting for Michael's go; C4 planned 28 Dec | – |
+| Metronome stops, keep the beat | dead: same as C3 Radetzky planned for main 31 Dec | – |
+
 ## 2026-12-20 (videos for 21 Dec)
 **Fresh data** (Buffer, pulled 20 Dec 18:50; YT metrics refreshed 20 Dec 04:12, IG 20 Dec 10:00; YouTube / Instagram views): **Hand reach 12,136 + 7 comments (first ever)** / 178 · Clap along 7,006 · Rhythm guess 3,180 / 156 · FE 8 speeds 1,873 / 1,427 · Chord 1,713 · Guess the BPM 1,570 (~10 h) / 165 · Interval 1,301 / 148 · Moonlight tap (IG) 1,305 · Sheet music (IG) 1,227 · Clair de Lune Day 1 (IG) 115 · Skip Christmas (IG) 141. Clap along Carol went out today 17:50 YT / 17:30 IG: no numbers yet.
 **Website 13–20 Dec (Lovable):** 85 visitors, 64 views of /plan/new, sources direct 39, l.instagram.com 25, **youtube.com 15** (was 3). Plans: NO DATA, Lovable Cloud database is paused (query refused) — may also block real visitors from saving plans.

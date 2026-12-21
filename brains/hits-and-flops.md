@@ -19,6 +19,7 @@ Every daily run and every 2-day review READS this first and UPDATES it after che
 |---|---|---|
 | Plain quizzes on Practice IG (name the chord/interval, etc.) | ~130–180 | no famous tune, nothing to do physically, IG |
 | Practice IG product videos (20 min/day, skip Christmas) | 115–141 | product pitch, no game |
+| Guess the BPM (19 Dec), Practice IG | 165 (YT 1,835) | guess with no hands involved; fine on YT, dead on IG |
 | Guess the grade / guess the carol / one finger → Grade 8 on alt IG (20 Dec, 4 posts, read at 13–22 h) | 123–163 | viewer only guesses, hands do nothing; same day clap/tap posts got 1,251–1,528 |
 
 ## SCRAPPED (do not make again)
