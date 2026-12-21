@@ -15,6 +15,8 @@
 | Eine kleine Nachtmusik guess the grade | fine but not timely; O Come wins the slot | 7.5 parked |
 | Silent Night at 7 speeds | speeds ran 19 Dec (last 2 days) | dead |
 
+**21 Dec 08:02 UTC:** YouTube uploads done (re-set publishAt first): ocg wJTGd0Hk90w (13:00), sng -TaZgcu3SGM (16:00), hbo WCaZS5iuWRY (20:00). vidIQ status shows scheduledFor null after upload (same as previous days).
+
 ## 2026-12-18 (videos for 19 Dec)
 **Fresh data (18 Dec 19:35 UTC):** main YouTube 142,376 lifetime views, 78 subs, 125 videos (free vidIQ total) = +5,182 views, +3 subs vs 17 Dec 19:35. Per-video views: NO DATA (credits). Site 12–18 Dec: 65 visitors; sources instagram 31, direct 29, facebook 3, google 2, youtube.com 0. /plan/new 50 views. Plans (roadmaps): last 13 Dec, 0 since. Practice/Buffer: not pulled (main run).
 **TikTok health (vidIQ list):** 17 Dec "How many notes" + "Sugar Plum" = FAILED (never published); "Beethoven deaf" + 18 Dec "secret scale" = reconciliationRequired. Can-Can completed. 4 of the last 6 TikToks unconfirmed. Michael to check the TikTok app.
