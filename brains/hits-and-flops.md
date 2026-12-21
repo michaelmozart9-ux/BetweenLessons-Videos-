@@ -9,9 +9,9 @@ Every daily run and every 2-day review READS this first and UPDATES it after che
 ## HITS (study these)
 | video | channel | views | why it worked |
 |---|---|---|---|
-| Can your hand reach this? fifth → Rachmaninoff (18 Dec) | Practice YT | 12k+ (22k per Michael 20 Dec) | Viewer physically tests themselves on the screen; escalates to a legend (Rachmaninoff); answer is a number (cm, level 1–6); sneak peek of the impossible level; 16 s; YouTube picked it up late (1.6k at 46 h, then took off). Flopped on IG (178) → YouTube format. |
+| Can your hand reach this? fifth → Rachmaninoff (18 Dec) | Practice YT | 23,634 + 11 comments (21 Dec) | Viewer physically tests themselves on the screen; escalates to a legend (Rachmaninoff); answer is a number (cm, level 1–6); sneak peek of the impossible level; 16 s; YouTube picked it up late (1.6k at 46 h, then took off). Flopped on IG (178) → YouTube format. |
 | Halving a note (13 Dec) | Main YT | 6.7k | Curiosity "what happens if…" pushed to an extreme, surprise sound at the end, rewatch >100%. |
-| Clap along (13 Dec) | Practice YT | 6.9k | Viewer does it (claps), each line harder, "which line broke you?". |
+| Clap along (13 Dec) | Practice YT | 7.0k | Viewer does it (claps), each line harder, "which line broke you?". |
 | Guess the grade: Mountain King (15 Dec) | Main YT | 4.7k | Famous piece + guess + reveal at the end. |
 
 ## FLOPS (why)
@@ -19,6 +19,7 @@ Every daily run and every 2-day review READS this first and UPDATES it after che
 |---|---|---|
 | Plain quizzes on Practice IG (name the chord/interval, etc.) | ~130–180 | no famous tune, nothing to do physically, IG |
 | Practice IG product videos (20 min/day, skip Christmas) | 115–141 | product pitch, no game |
+| Guess the grade / guess the carol / one finger → Grade 8 on alt IG (20 Dec, 4 posts, read at 13–22 h) | 123–163 | viewer only guesses, hands do nothing; same day clap/tap posts got 1,251–1,528 |
 
 ## SCRAPPED (do not make again)
 - Cartoons on Between Lessons (0–24 views ×6)

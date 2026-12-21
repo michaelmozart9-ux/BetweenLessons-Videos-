@@ -14,3 +14,6 @@
 - @pianoclick (vidiq.com free page, data of 17 Dec 2026): Spanish piano tutorials, mostly 3–20k a Short, Silent Night 50k. Good carol-demand check.
 - Guomin (vidiq.com/youtube-stats/channel/@guomin8/, copy 19 Dec 2026): "Bella Ciao on 6 real instruments" 61.86k in 19 h (18 Dec); channel median 189k / 30 uploads. Same-tune-on-N-instruments still works; our cgi (23 Dec) tests it.
 - virlo.ai/trends/2026-12 (copy 18 Dec): top 10 TikTok/IG trends have no piano, quiz or New Year trend. Nothing to ride there.
+- 21 Dec 2026: virlo.ai hook table (snapshot 20 Dec): curiosity 43.5%, trend reference 41.9%, cliffhanger 40.4%, question 29.7%. No quiz or New Year trend.
+- Seasonal: Vienna New Year's Concert 1 Jan 2027 ends with the Radetzky March, audience claps along (Strauss I, public domain).
+- vidiq.com free pages are old copies: Guomin /videos/ 5 Dec, Keys Tutorials 10 Dec, PianoDeuss 4 Dec. youtube.com/@learnbandroom/shorts shows no view counts.
