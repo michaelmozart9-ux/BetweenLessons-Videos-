@@ -23,7 +23,7 @@ def build(HERE, piece, mel, chords, length, tonic, seed=None, grades=None, slug=
             piano(mix, m, t, dd, min(1, v)); notes.append(dict(m=int(m), t=round(t, 3), d=round(dd, 3), s=sec))
     # sneak peek: 1.0 s of the hardest version (no letter, no grade)
     hard = max(gs); ev = arrange(hard, mels[gs.index(hard)], chords, length); put(ev, 0.0, BPM[hard], cut=1.0, sec=-1)
-    add(mix, whoosh(0.45), 0.85, 0.35)
+    add(mix, whoosh(0.45), 0.85, 0.008)
     t = 1.15
     for i, g in enumerate(gs):
         bpm = BPM[g]; b = 60 / bpm; ev = arrange(g, mels[i], chords, length)
@@ -32,9 +32,13 @@ def build(HERE, piece, mel, chords, length, tonic, seed=None, grades=None, slug=
         downs += [round(t + k * b, 3) for k in range(0, int(length), 2)]
         en = t + length * b; secs.append(dict(letter="ABCD"[i], grade=g, label=(labels[i] if labels else ""), st=round(t, 3), en=round(en, 3)))
         t = en + (0.22 if i < 3 else 0)
+    # even out the versions (phones + no 'quiet = low grade' giveaway): pull each section 70% of the way to the loudest one
+    rms = [float(np.sqrt(np.mean(mix[int(s["st"] * SR): int(s["en"] * SR)] ** 2))) for s in secs]; ref = max(rms); gain = np.ones(len(mix), np.float32)
+    for s, r in zip(secs, rms): gain[int((s["st"] - 0.1) * SR): int((s["en"] + 0.12) * SR)] = (ref / r) ** 0.7
+    k = int(0.05 * SR); gain = np.convolve(gain, np.ones(k) / k, "same").astype(np.float32); mix = mix * gain
     end = t
     for j, m in enumerate(end_chord(tonic, 31)): piano(mix, m, end + j * 0.012, 1.6, 0.8); notes.append(dict(m=int(m), t=round(end, 3), d=1.4, s=3))
-    add(mix, boom(1.3), end, 0.12); add(mix, sparkle(), end, 0.25)
+    add(mix, boom(1.3), end, 0.02); add(mix, sparkle(), end, 0.005)
     downs.append(round(end, 3)); accents.append(round(end, 3))
     DUR = round(end + 1.5, 3)
     mix = reverb(mix, wet=0.18, dec=0.4)

@@ -69,3 +69,6 @@
 | 2026-12-21 | C8 long video "Can your hand play these pieces?" as Related video on Hand reach (proposed) | Practice YT | SALES | 8 | 5+ mobile visits from src=yt2-hand-long in 7 days | | |
 | 2026-12-22 | fng tap these finger numbers: which song is it? (Jingle Bells → Ode to Joy → Mountain King) | Practice | GROWTH (concept test) | 8.5 | 3–7k YT 48h, 700+ IG, 2+ score comments | | |
 | 2026-12-22 | ent The Entertainer tap-along → hands separate 40% | Practice | SALES | 8 | 900+ IG 48h, 1+ plan in 7 days (unmeasurable while the database is paused) | | |
+| 2026-12-22 | awh Guess the grade: Angels We Have Heard on High | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-22 | kp Beethoven's 5th on 1 → 1,000 pianos (Halving-a-note mechanism, premiere anniversary) | main | GROWTH | 8.5 | 2–6k YT 48h, 3+ guess comments | | |
+| 2026-12-22 | vh how high can you sing? middle C → Queen of the Night (hand-reach mechanism) | main | GROWTH | 8.5 | 3–8k YT 48h, 3+ level comments | | |

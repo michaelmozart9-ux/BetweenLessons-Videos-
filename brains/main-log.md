@@ -1,5 +1,21 @@
 # Main channel: light-loop log
 
+## 2026-12-21 (videos for 22 Dec)
+**Fresh data (21 Dec ~19:40 UTC):** main YouTube 157,416 lifetime views, 78 subs, 135 videos (free vidIQ total). Per-video views: NO DATA (credits). All main TikToks 19–21 Dec 16:00 completed. Practice (Buffer, updated 21 Dec): hand reach 23,634 + 11 comments, clap Carol 4,357, tap test IG 1,358, all guess-type IG posts 123–165. Website: not pulled this run (no data).
+**Predictions 48 h+:** no new row due (20 Dec videos reach 48 h on 22 Dec).
+**Scout:** two free searches found nothing dated in the last 14 days with readable views. Own hits decide today. Facts checked: Queen of the Night aria F4–F6, Beethoven's 5th premiere 22 Dec 1808 (both Wikipedia).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| How high can you sing? C4 → F6 | our best mechanism (hand reach 23.6k: test your own body + legend ending), new on both channels. Risk: singers, not piano buyers. Passes because main = growth | 8.5 MADE |
+| Beethoven's 5th on 1 → 1,000 pianos | HIT mechanism (halving a note 6.7k), premiere anniversary on the day itself, famous piece. B5 guess the grade ran 8 Dec: different format. Fix: label it a simulation | 8.5 MADE |
+| Guess the grade: Angels We Have Heard on High | #1 format on main, carol never used, 3 days to Christmas. Warned: 3rd day in a row of this format | 8 MADE |
+| Guess the grade: O Christmas Tree | 3/4 phrase too long for 4 versions in 19 s | dead |
+| Two hands, two rhythms (P3/C7) | waits for Michael's go (Practice) | – |
+
+**Kit fix:** plib effects (whoosh, boom, sparkle, kick) are ~100× louder than a piano note. In bl/gg.py they set the peak and buried the piano before loudness matching. Gains are now ~0.005–0.02, and the four versions are levelled so "quiet = low grade" gives nothing away. Always loudnorm audio.wav to I=-15 before encode.
+
 ## 2026-12-20 (videos for 21 Dec)
 **Fresh data (20 Dec 19:31 UTC):** main YouTube 153,492 lifetime views, 78 subs, 132 videos (free vidIQ total) = +11,116 views, +0 subs vs 18 Dec 19:35 (~5.5k/day, flat subs). Per-video views: NO DATA (credits). vidIQ list: 18 Dec TikTok "secret scale" FAILED (retriesExhausted); all 19–20 Dec TikToks completed. Site/Practice: not pulled this run (no data).
 **Predictions 48 h+:** sxs, ccg, cbe, grg, gcb, mks = no per-video data (free). Not filled.

@@ -9,7 +9,7 @@ window.render = (t) => {
   bg(); snow(t, 0.16);
   const k = secAt(t), peek = t < S[0].st - 0.05, rev = t >= T.end - 0.02, L = peek ? 3 : Math.max(0, k);
   fxBegin(t, rev ? 3 : L, T.accents, T.downs);
-  text(U.piece, W / 2, 230, { size: 74, weight: 900 });
+  text(U.piece, W / 2, 230, { size: U.size || 74, weight: 900 });
   text(U.q || "guess the grade 🎹", W / 2, 330, { size: 62, weight: 900, color: BLUE });
   // cards
   S.forEach((s, i) => {
