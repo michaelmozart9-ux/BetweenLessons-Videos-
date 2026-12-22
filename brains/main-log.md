@@ -1,5 +1,18 @@
 # Main channel: light-loop log
 
+## 2026-12-22 (videos for 23 Dec; 16:00 pre-booked = cgi)
+**Fresh data (22 Dec 19:32 UTC):** main YouTube 159,635 lifetime views, 79 subs, 138 videos (free vidIQ total) = +2,219 views / ~24 h, +1 sub vs 21 Dec 19:40. Growth slowed from ~5k/day to ~2.2k/day. Per-video views: NO DATA (credits). Practice (Buffer, sent): finger test rft YT 2,200 + IG 1,670 (~26 h), Turkish March weeks IG 892, finger numbers YT 0 (just posted). Website: not pulled (no data).
+**Predictions 48 h+:** rft (YT under 3k so far, IG 1,670), tmw (IG 892, right). 21 Dec main videos: no per-video data.
+**Scout:** one free search (carol quiz / wrong note, Dec 2026): nothing dated in 14 days with readable views. Not decision-useful.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Guess the grade: The First Noel | #1 format, carol never used, 2 days to Christmas. Warned: 4th day in a row of this format while channel growth halved. Order 5,3,6,2 | 8 MADE |
+| Spot the wrong note: Jingle Bells, round 4 a quarter tone between the keys | HIT mechanisms: test yourself (hand reach) + pushed to an impossible extreme (halving a note); famous carol; wrong note ran 14 Dec on Ode to Joy (>7 days, other piece); Jingle Bells gtg 20 Dec was TikTok-only, different format | 8 MADE |
+| Grade 1 vs Grade 8: We Wish You a Merry Christmas | G1 vs G8 ran 21 Dec; Deck/Twinkle-style kids-carol risk | 7 dead |
+| 2 carols at once: can you hear both? | no data proof, hard to make sound right in one run | 6.5 dead |
+
 ## 2026-12-21 (videos for 22 Dec)
 **Fresh data (21 Dec ~19:40 UTC):** main YouTube 157,416 lifetime views, 78 subs, 135 videos (free vidIQ total). Per-video views: NO DATA (credits). All main TikToks 19–21 Dec 16:00 completed. Practice (Buffer, updated 21 Dec): hand reach 23,634 + 11 comments, clap Carol 4,357, tap test IG 1,358, all guess-type IG posts 123–165. Website: not pulled this run (no data).
 **Predictions 48 h+:** no new row due (20 Dec videos reach 48 h on 22 Dec).

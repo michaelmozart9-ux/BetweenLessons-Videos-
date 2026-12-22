@@ -53,8 +53,8 @@
 | 2026-12-20 | Guess the grade: Hark the Herald (x4hk) | main | GROWTH | 8 | 1–2.5k YT 48h | | |
 | 2026-12-20 | Festive set on alt Instagram (x2–x5) | practice IG | GROWTH | 8 | 2 of 4 over 1k (famous tune + test) | FINAL 22 Dec: Jingle Bells 123 · minor carol 163 · Hark 128 · Joy 132 = 0 of 4 over 1k | Judge wrong: guess-the-grade dies on IG |
 | 2026-12-20 | bee finger tap test → Bumblebee (copy of hand-reach mechanic: physical self-test + legend ending) | Main | GROWTH | 8 | 2–5k YT views 48h (if Michael uploads), 300+ TikTok | 21 Dec INTERIM (16 h): alt IG 1,358; YouTube + TikTok NO DATA | IG well over any main-style post |
-| 2026-12-21 | rft can your fingers do this? finger independence, thumb → ring → ring+pinky trill (copies rch's physical self-test mechanism) | Practice | GROWTH (concept test) | 8.5 | 3–8k YT 48h, 2+ comments, 200+ IG | | |
-| 2026-12-21 | tmw Turkish March too fast? which week are you? example 6-week tempo ladder 40→100% | Practice | SALES | 8 | 700+ IG 48h, 1+ plan in 7 days | | |
+| 2026-12-21 | rft can your fingers do this? finger independence, thumb → ring → ring+pinky trill (copies rch's physical self-test mechanism) | Practice | GROWTH (concept test) | 8.5 | 3–8k YT 48h, 2+ comments, 200+ IG | 22 Dec ~26 h (Buffer): YT 2,200 · IG 1,670 · 0 comments | YT under range so far (hand reach took off late, recheck); IG 8x |
+| 2026-12-21 | tmw Turkish March too fast? which week are you? example 6-week tempo ladder 40→100% | Practice | SALES | 8 | 700+ IG 48h, 1+ plan in 7 days | 22 Dec ~25 h: IG 892; plans NO DATA | views right |
 | 2026-12-21 | ocg Guess the grade: O Come, All Ye Faithful | main | GROWTH | 8 | 1.5–3k YT 48h | | |
 | 2026-12-21 | sng Silent Night: Grade 1 vs Grade 8 (15 s version of the 3–3.6k format) | main | GROWTH | 8 | 2–4k YT 48h | | |
 | 2026-12-21 | hbo Happy Birthday, every note in the wrong octave (Halving-a-note curiosity mechanism) | main | GROWTH | 8 | 2–5k YT 48h, 3+ level comments | | |
@@ -74,3 +74,5 @@
 | 2026-12-22 | vh how high can you sing? middle C → Queen of the Night (hand-reach mechanism) | main | GROWTH | 8.5 | 3–8k YT 48h, 3+ level comments | | |
 | 2026-12-23 | xh Carol of the Bells: can your hands do this? cross-hands test (normal → crossed → swap every bar → RH jumps over LH, Scarlatti payoff) | Practice | GROWTH (concept test) | 8.5 | 3–8k YT 48h, 2+ level comments; IG 1k+ only if IG is reconnected | | |
 | 2026-12-23 | snt Silent Night tap-along → hands separate 40% (Christmas Eve) | Practice IG | SALES | 8 | 1,000+ IG 48h (IG reconnected in time), 1+ plan in 7 days (unmeasurable while database paused) | | |
+| 2026-12-23 | fno Guess the grade: The First Noel | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-23 | swj Spot the wrong note: Jingle Bells, last round = a note between two piano keys (curiosity pushed to the extreme + test yourself) | main | GROWTH | 8 | 2–4k YT 48h, 3+ score comments | | |
