@@ -16,6 +16,8 @@
 
 **Kit fix:** plib effects (whoosh, boom, sparkle, kick) are ~100× louder than a piano note. In bl/gg.py they set the peak and buried the piano before loudness matching. Gains are now ~0.005–0.02, and the four versions are levelled so "quiet = low grade" gives nothing away. Always loudnorm audio.wav to I=-15 before encode.
 
+**22 Dec 08:03 UTC:** YouTube uploads done (re-set publishAt first): awh p3HXwZq9b4Q (13:00), kp wxg7s5BXJ28 (16:00), vh kwIJkpfOsm4 (20:00). vidIQ status shows scheduledFor null after upload (same as previous days).
+
 ## 2026-12-20 (videos for 21 Dec)
 **Fresh data (20 Dec 19:31 UTC):** main YouTube 153,492 lifetime views, 78 subs, 132 videos (free vidIQ total) = +11,116 views, +0 subs vs 18 Dec 19:35 (~5.5k/day, flat subs). Per-video views: NO DATA (credits). vidIQ list: 18 Dec TikTok "secret scale" FAILED (retriesExhausted); all 19–20 Dec TikToks completed. Site/Practice: not pulled this run (no data).
 **Predictions 48 h+:** sxs, ccg, cbe, grg, gcb, mks = no per-video data (free). Not filled.
