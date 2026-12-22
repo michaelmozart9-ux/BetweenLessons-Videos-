@@ -1,5 +1,21 @@
 # Practice channel: light-loop log
 
+## 2026-12-22 (videos for 23 Dec)
+**Fresh data** (Buffer, pulled 22 Dec 18:50; YT metrics 22 Dec 11:14, IG 10:01; YouTube / Instagram views): **Hand reach 24,612 + 13 comments** / 178 · Clap Carol 4,868 (48 h) / 1,549 · Ring finger test 2,200 (25 h) / 1,670 · Guess the BPM 1,940 / 165 · Rhythm guess 3,316 / 156 · Turkish March "which week?" (IG) **892** (best product-led IG after taps) · Für Elise tap (IG) 1,256 · Bumblebee tap (alt IG) 1,360 · festive guess posts 123–163. Finger numbers went out 22 Dec 18:04 YT (0 so far).
+**INSTAGRAM DISCONNECTED** in Buffer: 22 Dec 17:30 finger-numbers reel failed ("lost authorization"), 19:00 Entertainer reel will fail. New IG posts refused ("channel is disconnected") → saved as drafts.
+**Website 15–22 Dec (Lovable):** 81 visitors, 63 views of /plan/new, sources direct 48, youtube.com 17, l.instagram.com 14; 73 desktop / 6 mobile. Plans: NO DATA, database still paused (503).
+**YouTube limit:** last Practice YT post sent 22 Dec 18:04:03 → 23 Dec slot 18:10.
+**Predictions 48 h+:** cbc final 4,868 YT / 1,549 IG (Judge right); fet final 1,256 IG; festive IG set final 0 of 4 over 1k.
+**Scout:** search for hand-crossing Shorts: only lesson pages (pianote, dummies), no dated views. Fact check: Scarlatti's keyboard sonatas are known for hand crossing (midiworld.com/handcross.html). No outside proof; signal is internal (physical self-test = 24.6k, 4.9k, 2.2k).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Carol of the Bells: can your hands do this? cross-hands test, RH jumps over LH, Scarlatti payoff | hands DO something + famous Christmas tune + legend ending = the rch/clap mechanism. Attack: Carol on Practice 20 Dec (clap). Passes: new format on both channels (crossing never done), 2 days to Christmas, sneak peek of level 4 | 8.5 MADE (YT + IG draft) |
+| Silent Night tap-along → hands separate 40% | tap-alongs are the only product videos with views (1,256–1,305); Christmas Eve timing. Attack: 4th tap-along; Silent Night on main 21 Dec. Passes: different format from main's grade video, real problem (hands won't go together) → real feature (hands separate + tempo target) | 8 MADE (IG draft) |
+| Hand jump → La Campanella (C4), two rhythms (C7) | still waiting for Michael's go | – |
+| Turkish March week ladder part 2 (another piece) | dead: tempo ladder 2 days ago | – |
+
 ## 2026-12-21 (videos for 22 Dec)
 **Fresh data** (Buffer, pulled 21 Dec 18:51; YT metrics refreshed 21 Dec 07:37, IG 10:00; YouTube / Instagram views): **Hand reach 23,634 + 11 comments** / 178 · Clap along 7,026 / 143 · Clap Carol 4,357 (~14 h) / 1,528 · Rhythm guess 3,300 / 156 · FE 8 speeds 1,883 / 1,427 · Guess the BPM 1,835 / 165 · Für Elise tap (IG) 1,251 · Bumblebee tap (alt IG) 1,358 · Clair de Lune Day 1 (IG) 115. Ring finger test went out today 17:55 YT / 17:33 IG: no numbers yet.
 **Website 14–21 Dec (Lovable):** 78 visitors, 62 views of /plan/new, sources direct 39, l.instagram.com 20, youtube.com 17; 71 desktop / 6 mobile. Plans: NO DATA, Lovable Cloud database STILL paused (503).
