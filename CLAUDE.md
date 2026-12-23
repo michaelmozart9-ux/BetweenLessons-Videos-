@@ -43,6 +43,9 @@ Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on I
 - Every video asks a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
 - Tell Michael in the daily message to pin the comment "Free Day 1 plan for this piece 👉 betweenlessons.org/plan/new" on each video (and keep link in bio set); he does this by hand.
 
+## ANSWER TIME (Michael, 23 Dec: WINS over the 14-19 s cap)
+Viewers comment "he gives us 0.1 seconds to answer" (backwards carols, guess the grade). Every quiz / test / guess video (guess the grade, "easy → impossible", backwards, wrong note, major/minor, name the X) must give a visible THINK BEAT before each answer or reveal: at least 1.5 s of silence-free waiting with the question on screen (e.g. "Pick A / B / C / D" + a ticking bar), and each round's audio at least 2.5 s so the ear can judge it. Total length may stretch to 22 s to fit this; do not cut the think beat to hit 19 s. Michael also dislikes waiting until the very end for all answers: guess-the-grade TEST (one video, then compare views, comments, retention after 48 h): reveal each round's grade right after its think beat instead of all four at the end. Log which videos used it in history.md.
+
 ## RANDOMIZE GUESS-THE-GRADE (Michael, 19 Dec: WINS over any fixed 1/3/5/8 order)
 Every guess-the-grade video (Shorts and long ones) has 4 versions, A–D. Pick 4 DIFFERENT grades at random from Grade 1–8 (not always 1/3/5/8) and put them in a RANDOM order (e.g. A = Grade 6, B = Grade 2, C = Grade 8, D = Grade 4). Never in rising or falling order. Use a random shuffle in build.py and print it; check the last 3 guess-the-grade rows in history.md and reshuffle if the grades or order match any of them. Log the grades + order in history.md. Play order stays A → D; the reveal shows each letter's grade.
 
