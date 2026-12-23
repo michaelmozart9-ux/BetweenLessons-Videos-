@@ -90,3 +90,6 @@
 | 2026-12-23 | E1 'your level = your 2027 piece' finger-independence tap test (D9 upgraded): result maps to a piece, end 'tap our name', New Year deal €10 until 10 Jan (proposed, 29–30 Dec) | Practice | SALES | 8 only if the till works (D2) | 3–6k YT 48h, 3+ visits src=yt2-profile, 1+ saved plan in 7 days (honest cap: 0 plans in the last 8 days) | | |
 | 2026-12-24 | hj how far can your hand jump? → La Campanella (D5) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | | |
 | 2026-12-25 | y27 tap along: your level = your 2027 piece (D9) | Practice | SALES | 8 | 3k+ YT 48h, 2+ saved plans with src=yt2-2027-piece by 7 Jan | | |
+| 2026-12-24 | wcg Guess the grade: What Child Is This (Greensleeves), order A=2,B=8,C=6,D=4 | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-24 | gfn Guess the carol from fewer and fewer notes, 8 → 2 (shrinking-clue mechanism, guess-the-song 3.4k format) | main | GROWTH | 8 | 2–4k YT 48h, 3+ score comments | | |
+| 2026-12-24 | snsp Silent Night at 6 speeds 50% → 300%, Christmas Eve (first sung 24 Dec 1818) | main | GROWTH | 8.5 | 2–5k YT 48h | | |

@@ -1,5 +1,19 @@
 # Main channel: light-loop log
 
+## 2026-12-23 (videos for 24 Dec, Christmas Eve; no pre-booked slots)
+**Fresh data (23 Dec 19:35 UTC):** main YouTube 162,899 lifetime views, 78 subs, 141 videos (free vidIQ total). Views total unchanged since the 15:44 UTC review = stored figure. Per-video views: NO DATA (paid; D1 still waits for Michael's go). vidIQ list 21–23 Dec: all main YouTube + TikTok completed; swj TikTok 20:00 scheduled. Practice/site: not pulled this run (review 4 h ago).
+**Predictions 48 h+:** 21–22 Dec main rows already marked NO DATA; nothing new that is free.
+**Scout:** one free search (Christmas piano guess the song, Dec 2026): only blogs/apps, nothing dated with views. Fact check: Silent Night first performed Christmas Eve 1818, St Nicholas church, Oberndorf (historytoday.com, Wikipedia).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Silent Night at 6 speeds, 50% → 300% | speeds format last ran 19 Dec (5 days), Silent Night last on main 21 Dec (3 days, other format). Its own anniversary tonight = the most timely piece of the year. Warned: Practice snt (Silent Night tap) may go out on IG if reconnected; different format and platform | 8.5 MADE (20:00) |
+| Guess the carol from fewer and fewer notes, 8 → 2 | guess-the-song format (3.4k proven), guess-carol last 20 Dec; new twist (shrinking clue), no piece from the last 2 days (Jingle Bells, Carol, First Noel, Angels out) | 8 MADE (16:00) |
+| Guess the grade: What Child Is This (Greensleeves) | #1 format; Greensleeves gtg 2 Dec (22 days). Warned again: gtg 6 days running while channel growth slows | 8 MADE (13:00) |
+| Christmas Day self-test (main) | killed in today's review | dead |
+| We Wish You a Merry Christmas anything | kids-song risk + melody not certain from memory | dead |
+
 ## 2026-12-22 (videos for 23 Dec; 16:00 pre-booked = cgi)
 **Fresh data (22 Dec 19:32 UTC):** main YouTube 159,635 lifetime views, 79 subs, 138 videos (free vidIQ total) = +2,219 views / ~24 h, +1 sub vs 21 Dec 19:40. Growth slowed from ~5k/day to ~2.2k/day. Per-video views: NO DATA (credits). Practice (Buffer, sent): finger test rft YT 2,200 + IG 1,670 (~26 h), Turkish March weeks IG 892, finger numbers YT 0 (just posted). Website: not pulled (no data).
 **Predictions 48 h+:** rft (YT under 3k so far, IG 1,670), tmw (IG 892, right). 21 Dec main videos: no per-video data.
