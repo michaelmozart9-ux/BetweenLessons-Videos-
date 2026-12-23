@@ -9,7 +9,7 @@ Every daily run and every 2-day review READS this first and UPDATES it after che
 ## HITS (study these)
 | video | channel | views | why it worked |
 |---|---|---|---|
-| Can your hand reach this? fifth → Rachmaninoff (18 Dec) | Practice YT | 24,612 + 13 comments (22 Dec) | Viewer physically tests themselves on the screen; escalates to a legend (Rachmaninoff); answer is a number (cm, level 1–6); sneak peek of the impossible level; 16 s; YouTube picked it up late (1.6k at 46 h, then took off). Flopped on IG (178) → YouTube format. |
+| Can your hand reach this? fifth → Rachmaninoff (18 Dec) | Practice YT | 25,134 + 14 comments (23 Dec) | Viewer physically tests themselves on the screen; escalates to a legend (Rachmaninoff); answer is a number (cm, level 1–6); sneak peek of the impossible level; 16 s; YouTube picked it up late (1.6k at 46 h, then took off). Flopped on IG (178) → YouTube format. |
 | Halving a note (13 Dec) | Main YT | 6.7k | Curiosity "what happens if…" pushed to an extreme, surprise sound at the end, rewatch >100%. |
 | Clap along (13 Dec) | Practice YT | 7.0k | Viewer does it (claps), each line harder, "which line broke you?". |
 | Guess the grade: Mountain King (15 Dec) | Main YT | 4.7k | Famous piece + guess + reveal at the end. |
