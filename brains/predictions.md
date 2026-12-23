@@ -87,3 +87,4 @@
 | 2026-12-23 | D8 WILD reply to every level comment with a personal next step + 'tap our name' (proposed) | Practice YT | SALES | 8 | 5+ visits src=yt2-profile in 7 days | | |
 | 2026-12-23 | D9 WILD 'your level = your 2027 piece' tap test (29–31 Dec) | Practice | SALES | 8 | 3k+ YT, 2+ saved plans with &piece= by 7 Jan | | |
 | 2026-12-23 | D10 long video as Related video on Hand reach (C8 again) | Practice YT | SALES | 8 | 5+ mobile visits src=yt2-hand-long in 7 days | | |
+| 2026-12-23 | E1 'your level = your 2027 piece' finger-independence tap test (D9 upgraded): result maps to a piece, end 'tap our name', New Year deal €10 until 10 Jan (proposed, 29–30 Dec) | Practice | SALES | 8 only if the till works (D2) | 3–6k YT 48h, 3+ visits src=yt2-profile, 1+ saved plan in 7 days (honest cap: 0 plans in the last 8 days) | | |
