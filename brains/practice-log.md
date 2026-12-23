@@ -1,5 +1,10 @@
 # Practice channel: light-loop log
 
+## 2026-12-23 evening run (videos for 24 Dec) — SKIPPED, nothing made
+**Fresh data** (Buffer, pulled 23 Dec 18:50; YT metrics 23 Dec 15:03, unchanged since the 16:00 run): Hand reach 25,134 + 14 comments · Clap Carol 5,145 · Ring finger 4,474 · Guess the BPM 2,017 · Finger numbers 1,633 + 2 comments (~25 h) · Cross-hands Carol (xh) went out 18:10:27, 0 so far.
+**Why skipped:** no free slot. Practice YouTube already booked 24 Dec 18:00 (hj) and 25 Dec 18:00 (y27) by the 16:00 run; Buffer allows 1 YouTube post per rolling 24 h. Instagram STILL disconnected (2 drafts xh + snt waiting, 2 posts in error). New videos could only become more stuck drafts.
+**Predictions 48 h+:** none newly due (fng ~25 h, xh 0 h).
+
 ## 2026-12-22 (videos for 23 Dec)
 **Fresh data** (Buffer, pulled 22 Dec 18:50; YT metrics 22 Dec 11:14, IG 10:01; YouTube / Instagram views): **Hand reach 24,612 + 13 comments** / 178 · Clap Carol 4,868 (48 h) / 1,549 · Ring finger test 2,200 (25 h) / 1,670 · Guess the BPM 1,940 / 165 · Rhythm guess 3,316 / 156 · Turkish March "which week?" (IG) **892** (best product-led IG after taps) · Für Elise tap (IG) 1,256 · Bumblebee tap (alt IG) 1,360 · festive guess posts 123–163. Finger numbers went out 22 Dec 18:04 YT (0 so far).
 **INSTAGRAM DISCONNECTED** in Buffer: 22 Dec 17:30 finger-numbers reel failed ("lost authorization"), 19:00 Entertainer reel will fail. New IG posts refused ("channel is disconnected") → saved as drafts.
