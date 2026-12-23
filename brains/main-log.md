@@ -13,6 +13,8 @@
 | Grade 1 vs Grade 8: We Wish You a Merry Christmas | G1 vs G8 ran 21 Dec; Deck/Twinkle-style kids-carol risk | 7 dead |
 | 2 carols at once: can you hear both? | no data proof, hard to make sound right in one run | 6.5 dead |
 
+**23 Dec 08:05 UTC:** YouTube uploads done (re-set publishAt first, vidIQ had dropped both again): fno VpKcJ1IRDzE (13:00), swj WGesoTMWGgY (20:00); cgi nW5-YUIcHyQ (16:00) already uploaded by its own reminder.
+
 ## 2026-12-21 (videos for 22 Dec)
 **Fresh data (21 Dec ~19:40 UTC):** main YouTube 157,416 lifetime views, 78 subs, 135 videos (free vidIQ total). Per-video views: NO DATA (credits). All main TikToks 19–21 Dec 16:00 completed. Practice (Buffer, updated 21 Dec): hand reach 23,634 + 11 comments, clap Carol 4,357, tap test IG 1,358, all guess-type IG posts 123–165. Website: not pulled this run (no data).
 **Predictions 48 h+:** no new row due (20 Dec videos reach 48 h on 22 Dec).
