@@ -1,5 +1,21 @@
 # Main channel: light-loop log
 
+## 2026-12-24 (videos for 25 Dec, Christmas Day; no pre-booked slots)
+**Fresh data (24 Dec ~19:40 UTC):** main YouTube 167,962 lifetime views, 81 subs, 144 videos (free vidIQ total) = +5,063 views / ~24 h, +3 subs vs 23 Dec 19:35 (growth back up from ~2.2k/day on 22 Dec). Per-video views: NO DATA (paid). vidIQ list 24 Dec: wcg + gfn YouTube/TikTok completed, snsp YouTube completed, TikTok 20:00 scheduled. Practice/site: not pulled (no data this run).
+**Predictions 48 h+:** 23 Dec rows (fno, swj) reach 48 h on 25 Dec; 22 Dec already NO DATA. Nothing new to fill.
+**Scout:** one free search: fact check only (Good King Wenceslas tune from Piae Cantiones 1582, Neale's words 1853, Feast of Stephen = 26 Dec; en.wikipedia.org/wiki/Good_King_Wenceslas). No outside hit found with dated views.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Guess the grade: Good King Wenceslas, round-by-round reveal (Michael's 23 Dec test) | #1 format, carol never used, its own day is tomorrow (Feast of Stephen). Warned: gtg 8 days running | 8 MADE (13:00) |
+| Ode to Joy with fewer and fewer keys 5 → 3 → 1 | curiosity-extreme mechanism (halving a note 6.7k), true fact, new on both channels; Ode to Joy on main 17 Dec (other format), Practice fng 22 Dec (round 2, other format). Risk: not a carol on Christmas Day; 1-key level may bore | 8 MADE (16:00) |
+| Für Elise: Grade 1 vs Grade 8 | proven 3–3.6k format; Christmas Day = new keyboards, Für Elise is the piece they want; G1vG8 last 21 Dec (Silent Night), Für Elise last on main 16 Nov | 8.5 MADE (20:00) |
+| Guess the grade: Hallelujah Chorus | melody not certain from memory | dead |
+| anything Carol of the Bells / Silent Night / Jingle Bells | ran 23–24 Dec | dead |
+
+**Kit:** new bl/gx.py (generic sections, think beats with quiet ticks, rr reveal, down_every to stop flash strobing on fast pieces). Loudnorm I=-15 done before encode.
+
 ## 2026-12-23 (videos for 24 Dec, Christmas Eve; no pre-booked slots)
 **Fresh data (23 Dec 19:35 UTC):** main YouTube 162,899 lifetime views, 78 subs, 141 videos (free vidIQ total). Views total unchanged since the 15:44 UTC review = stored figure. Per-video views: NO DATA (paid; D1 still waits for Michael's go). vidIQ list 21–23 Dec: all main YouTube + TikTok completed; swj TikTok 20:00 scheduled. Practice/site: not pulled this run (review 4 h ago).
 **Predictions 48 h+:** 21–22 Dec main rows already marked NO DATA; nothing new that is free.

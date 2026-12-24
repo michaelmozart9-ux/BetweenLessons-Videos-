@@ -93,3 +93,6 @@
 | 2026-12-24 | wcg Guess the grade: What Child Is This (Greensleeves), order A=2,B=8,C=6,D=4 | main | GROWTH | 8 | 1.5–3k YT 48h | | |
 | 2026-12-24 | gfn Guess the carol from fewer and fewer notes, 8 → 2 (shrinking-clue mechanism, guess-the-song 3.4k format) | main | GROWTH | 8 | 2–4k YT 48h, 3+ score comments | | |
 | 2026-12-24 | snsp Silent Night at 6 speeds 50% → 300%, Christmas Eve (first sung 24 Dec 1818) | main | GROWTH | 8.5 | 2–5k YT 48h | | |
+| 2026-12-25 | gkw Guess the grade: Good King Wenceslas, ROUND-BY-ROUND reveal test (compare with wcg 24 Dec, reveal at end) | main | GROWTH | 8 | 1.5–3k YT 48h, more comments than wcg | | |
+| 2026-12-25 | ojk Ode to Joy with fewer and fewer keys 5 → 3 → 1 (curiosity-extreme mechanism, real fact) | main | GROWTH | 8 | 1.5–4k YT 48h, 3+ level comments | | |
+| 2026-12-25 | fe18 Für Elise: Grade 1 vs Grade 8 on Christmas Day (new-keyboard demand) | main | GROWTH | 8.5 | 2–4k YT 48h | | |
