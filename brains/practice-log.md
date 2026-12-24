@@ -1,5 +1,11 @@
 # Practice channel: light-loop log
 
+## 2026-12-24 evening run (videos for 25 Dec) — SKIPPED, nothing made
+**Fresh data** (Buffer, pulled 24 Dec 18:50): YT metrics NOT refreshed since 23 Dec 15:03 (same numbers: Hand reach 25,134 + 14 comments · Clap Carol 5,145 · Ring finger 4,474 · Guess the BPM 2,017 · Finger numbers 1,633 + 2) → no fresh per-video data; xh and hj show 0 (not refreshed). Hand jump (hj) went out 24 Dec 18:03:03.
+**Website 17–24 Dec (Lovable):** 115 visitors (27 on 23 Dec, 21 on 24 Dec), 68 views of /plan/new, sources direct 76, youtube.com 18, google.com 10, l.instagram.com 8; 92 desktop / 22 mobile. Plans: not queried.
+**Why skipped:** no free slot. Practice YouTube booked 25 Dec 18:00 (y27); Buffer allows 1 YouTube post per rolling 24 h, so the next free YT slot is 26 Dec 18:05, which tomorrow's run fills. Instagram STILL disconnected (3rd day: drafts xh + snt, 2 posts in error). New IG posts would only be more stuck drafts.
+**Predictions 48 h+:** fng due but no fresh metrics (still 1,633 at ~21 h) → left blank.
+
 ## 2026-12-23 evening run (videos for 24 Dec) — SKIPPED, nothing made
 **Fresh data** (Buffer, pulled 23 Dec 18:50; YT metrics 23 Dec 15:03, unchanged since the 16:00 run): Hand reach 25,134 + 14 comments · Clap Carol 5,145 · Ring finger 4,474 · Guess the BPM 2,017 · Finger numbers 1,633 + 2 comments (~25 h) · Cross-hands Carol (xh) went out 18:10:27, 0 so far.
 **Why skipped:** no free slot. Practice YouTube already booked 24 Dec 18:00 (hj) and 25 Dec 18:00 (y27) by the 16:00 run; Buffer allows 1 YouTube post per rolling 24 h. Instagram STILL disconnected (2 drafts xh + snt waiting, 2 posts in error). New videos could only become more stuck drafts.
