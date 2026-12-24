@@ -14,6 +14,8 @@
 | Christmas Day self-test (main) | killed in today's review | dead |
 | We Wish You a Merry Christmas anything | kids-song risk + melody not certain from memory | dead |
 
+**24 Dec 08:07 UTC:** YouTube uploads done (re-set publishAt first; vidIQ had dropped all 3 again; first try hit rateLimitExceeded, vidIQ retried OK): wcg NRYnMChVMQU (13:00), gfn nGUfz3lG9Mo (16:00), snsp z1M-itjR4pY (20:00).
+
 ## 2026-12-22 (videos for 23 Dec; 16:00 pre-booked = cgi)
 **Fresh data (22 Dec 19:32 UTC):** main YouTube 159,635 lifetime views, 79 subs, 138 videos (free vidIQ total) = +2,219 views / ~24 h, +1 sub vs 21 Dec 19:40. Growth slowed from ~5k/day to ~2.2k/day. Per-video views: NO DATA (credits). Practice (Buffer, sent): finger test rft YT 2,200 + IG 1,670 (~26 h), Turkish March weeks IG 892, finger numbers YT 0 (just posted). Website: not pulled (no data).
 **Predictions 48 h+:** rft (YT under 3k so far, IG 1,670), tmw (IG 892, right). 21 Dec main videos: no per-video data.
