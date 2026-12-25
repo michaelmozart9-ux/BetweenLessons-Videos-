@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Inter"; font-weight: 900; src: url("/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; src: url("/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-weight: 700; src: url("/node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-700-normal.woff2") format("woff2"); }
+html, body { margin: 0; background: #120A2E; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #120A2E; font-family: "Inter"; }
+#gl { position: absolute; inset: 0; }
+#topfade { position: absolute; left: 0; right: 0; top: 0; height: 640px; background: linear-gradient(rgba(8,4,24,.72) 0%, rgba(8,4,24,.4) 55%, rgba(8,4,24,0) 100%); }
+#dim { position: absolute; inset: 0; background: rgba(8,4,24,1); opacity: 0; }
+#flash { position: absolute; inset: 0; background: #FFF; opacity: 0; }
+.big { position: absolute; left: 40px; right: 40px; text-align: center; font-weight: 900; color: #FFF; opacity: 0; -webkit-text-stroke: 14px #0B0620; paint-order: stroke fill; }
+.big b { color: #FFD23F; }
+#head { top: 150px; font-size: 98px; line-height: 1.04; letter-spacing: -2px; }
+#num { top: 390px; font-size: 172px; line-height: 1; letter-spacing: -6px; }
+#line { top: 1560px; font-size: 62px; line-height: 1.12; -webkit-text-stroke-width: 12px; }
+#cta { top: 560px; z-index: 40; font-size: 92px; line-height: 1.08; } #cta small { display: block; margin-top: 34px; font-size: 54px; color: #FFD23F; }
+</style></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><div id="topfade"></div>
+  <div id="head" class="big"></div><div id="num" class="big"></div><div id="line" class="big"></div><div id="dim"></div><div id="cta" class="big">How many could<br><b>you</b> play?<small>Free Day 1 plan: tap our name 👇</small></div><div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="../f3/scene.js"></script></body></html>

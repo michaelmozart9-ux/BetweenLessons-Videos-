@@ -18,3 +18,5 @@
 - Seasonal: Vienna New Year's Concert 1 Jan 2027 ends with the Radetzky March, audience claps along (Strauss I, public domain).
 - vidiq.com free pages are old copies: Guomin /videos/ 5 Dec, Keys Tutorials 10 Dec, PianoDeuss 4 Dec. youtube.com/@learnbandroom/shorts shows no view counts.
 - 25 Dec 2026: virlo.ai/trends/2026-12 (snapshot 25 Dec): only New Year trend = "What's Your Wish for 2027?"; no piano/quiz trend. vidiq.com free pages @piano_in_the_wild (copy 7 Dec: "nobody can guess bro's next move" 2.7M, 23 Oct) and @musicalbasics (copy 5 Dec, median 3.5k, games-from-practice long videos) readable.
+
+- 25 Dec 2026: vidiq.com free page @piano_in_the_wild (copy 8 Dec, 24k subs, median Short 12 s): "it's only plastic bags" 8.24M, "nobody can guess bro's next move" 2.70M, "There's ALWAYS That One Weak Spot" 1.85M, "0% survival rate" 549k, "we're all equal - we just have different speed" 110k. Mechanism: a story/character/disaster title, not a lesson. Its "AMAZING piano challenge" got only 1.6k.

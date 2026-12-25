@@ -89,6 +89,14 @@ Data 25 Dec: main channel total still +5.3k views/day (162,899 on 23 Dec -> 173,
 - Log views at 24 h and 48 h per video in history.md (same-age comparison); the 2-day review compares same age only.
 - Before each batch read the top-flop retention/traffic source in Studio when Michael sends it (11-view Greensleeves, 17-view First Noel); until then treat the flop cause as unknown.
 
+## LOOK + HOOK (Michael, 25 Dec 22:45: WINS over "prefer bl/" in Daily run step 7 and over every "easy -> impossible" default)
+Michael: the flat dark 2D Shorts "look cheap", "looks like school", "no payoff, no hook, nothing", "same format over and over". Data: guess the grade in 3D falling notes (17-19 Dec) 1,066 / 2,357 / 1,926 vs flat 2D (20-25 Dec) 31 / 473 / 743 / 17 / 11 / 137. Small sample, order/effects/pacing changed too, so not proof.
+- Any video that PLAYS a piece: 3D falling notes, engine kit/f3/ (copy cdh/ or tmh10/: colour stage per section, one bright colour + one 3D glove per hand, one headline + one big number, nothing else). Physical tests (reach, clap) may use another look when it helps ("falling notes when you think it necessary").
+- No dark plain backgrounds. References: Bandroom ideas + MrBeast hooks.
+- HOOK: frame 0 = the wildest second of the video + ONE question with a stake ("Can 10 hands play 1 piano?"). The question is answered only in the last 3 s.
+- Do not reuse a format within 4 days. "Easy -> impossible" and guess the grade: max 1 a week each. Idea he likes: Beethoven's 5th 1 -> 1,000 pianos (liked the idea, not the execution).
+- 3 Shorts a day, each made as if it were the only one.
+
 ## 3 BRAINS + SCOUT (Michael, 15 Dec: WINS over older idea rules)
 Always read and update brains/hits-and-flops.md (study hits 5k+, explain flops <200, scrap formats that flop twice).
 Before choosing ANY video idea (daily runs, both channels) and in the 2-day business review, follow brains/BRAINS.md: fresh data only, Scout (outside channels, free sources), Planner, Michael (brains/michael.md), Judge. An idea needs 8+/10 to be made. Daily runs use the LIGHT loop (1 round; if an idea loops 3 times the Judge decides post or scrap; no 8+ = proven format). Log each made idea's prediction in brains/predictions.md and fill in actuals for 48 h+ old ones. Main channel = growth, Practice channel = new concepts + product sales; they must not copy each other. Buffer now allows 1 Practice YouTube post a day.
