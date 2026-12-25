@@ -16,6 +16,8 @@
 
 **Kit:** new bl/gx.py (generic sections, think beats with quiet ticks, rr reveal, down_every to stop flash strobing on fast pieces). Loudnorm I=-15 done before encode.
 
+**25 Dec 08:02 UTC:** YouTube uploads done (re-set publishAt first): gkw Cs5W_JkNLQA (13:00), ojk V4NmLY5yOYs (16:00), fe18 5KzcRLQQkFg (20:00).
+
 ## 2026-12-23 (videos for 24 Dec, Christmas Eve; no pre-booked slots)
 **Fresh data (23 Dec 19:35 UTC):** main YouTube 162,899 lifetime views, 78 subs, 141 videos (free vidIQ total). Views total unchanged since the 15:44 UTC review = stored figure. Per-video views: NO DATA (paid; D1 still waits for Michael's go). vidIQ list 21–23 Dec: all main YouTube + TikTok completed; swj TikTok 20:00 scheduled. Practice/site: not pulled this run (review 4 h ago).
 **Predictions 48 h+:** 21–22 Dec main rows already marked NO DATA; nothing new that is free.
