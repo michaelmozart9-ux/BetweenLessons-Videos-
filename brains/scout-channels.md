@@ -17,3 +17,4 @@
 - 21 Dec 2026: virlo.ai hook table (snapshot 20 Dec): curiosity 43.5%, trend reference 41.9%, cliffhanger 40.4%, question 29.7%. No quiz or New Year trend.
 - Seasonal: Vienna New Year's Concert 1 Jan 2027 ends with the Radetzky March, audience claps along (Strauss I, public domain).
 - vidiq.com free pages are old copies: Guomin /videos/ 5 Dec, Keys Tutorials 10 Dec, PianoDeuss 4 Dec. youtube.com/@learnbandroom/shorts shows no view counts.
+- 25 Dec 2026: virlo.ai/trends/2026-12 (snapshot 25 Dec): only New Year trend = "What's Your Wish for 2027?"; no piano/quiz trend. vidiq.com free pages @piano_in_the_wild (copy 7 Dec: "nobody can guess bro's next move" 2.7M, 23 Oct) and @musicalbasics (copy 5 Dec, median 3.5k, games-from-practice long videos) readable.

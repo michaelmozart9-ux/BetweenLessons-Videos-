@@ -62,31 +62,31 @@
 | 2026-12-21 | C1 instant Day 1 for the 14 linked pieces (proposed) | website | SALES | 9 | 1 in 4 mobile visitors to /plan/new?piece= opens Day 1; 3+ saved plans in 7 days after launch | | |
 | 2026-12-21 | C2 outage guard: no checkout when database is off + warning to Michael (proposed) | website | SALES | 8.5 | 0 payments without unlock; outage noticed within 24 h | | |
 | 2026-12-21 | C3 WILD Radetzky: the music vanishes, keep clapping (proposed, 31 Dec) | main | GROWTH | 8.5 | 3–6k YT 48h | | |
-| 2026-12-21 | C4 how far can your hand jump? → La Campanella (proposed, 28 Dec) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | | |
+| 2026-12-21 | C4 how far can your hand jump? → La Campanella (proposed, 28 Dec) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | built 24 Dec as hj (see D5) | |
 | 2026-12-21 | C5 alt IG: only clap / tap / speed on a famous tune (proposed) | Practice IG | GROWTH | 8.5 | next 4 posts average 1,000+ | | |
 | 2026-12-21 | C6 WILD what does 2027 sound like? (proposed, 30 Dec) | main | GROWTH | 8 | 2–5k YT 48h, 5+ number comments | | |
 | 2026-12-21 | C7 two hands, two rhythms → Chopin 4 against 3 (proposed, reworks P3) | Practice | GROWTH | 8 | 3–6k YT 48h | | |
 | 2026-12-21 | C8 long video "Can your hand play these pieces?" as Related video on Hand reach (proposed) | Practice YT | SALES | 8 | 5+ mobile visits from src=yt2-hand-long in 7 days | | |
-| 2026-12-22 | fng tap these finger numbers: which song is it? (Jingle Bells → Ode to Joy → Mountain King) | Practice | GROWTH (concept test) | 8.5 | 3–7k YT 48h, 700+ IG, 2+ score comments | 23 Dec INTERIM ~21 h: YT 1,633 · 2 comments · IG not posted (disconnected) | comments goal hit; views recheck 25 Dec |
-| 2026-12-22 | ent The Entertainer tap-along → hands separate 40% | Practice | SALES | 8 | 900+ IG 48h, 1+ plan in 7 days (unmeasurable while the database is paused) | | |
+| 2026-12-22 | fng tap these finger numbers: which song is it? (Jingle Bells → Ode to Joy → Mountain King) | Practice | GROWTH (concept test) | 8.5 | 3–7k YT 48h, 700+ IG, 2+ score comments | 25 Dec (Buffer read 24 Dec 19:13, ~49 h): YT 2,513 · 2 comments · IG not posted (disconnected) | Judge over-predicted views (2.5k vs 3–7k): finger numbers = guessing with hands, weaker than pure self-tests (reach 25k, clap 5–7k) |
+| 2026-12-22 | ent The Entertainer tap-along → hands separate 40% | Practice | SALES | 8 | 900+ IG 48h, 1+ plan in 7 days (unmeasurable while the database is paused) | 25 Dec: NOT POSTED (Practice IG disconnected since 21 Dec); 0 plans in 7 days | process failed, not the idea |
 | 2026-12-22 | awh Guess the grade: Angels We Have Heard on High | main | GROWTH | 8 | 1.5–3k YT 48h || 23 Dec: NO DATA per video (paid only). Channel 21→23 Dec: +6,349 views/48 h (156,550 → 162,899), 78 subs (+0), down from +9,086 | unjudgeable (7th run in a row without per-video main data) |
 | 2026-12-22 | kp Beethoven's 5th on 1 → 1,000 pianos (Halving-a-note mechanism, premiere anniversary) | main | GROWTH | 8.5 | 2–6k YT 48h, 3+ guess comments || 23 Dec: NO DATA per video (paid only). Channel 21→23 Dec: +6,349 views/48 h (156,550 → 162,899), 78 subs (+0), down from +9,086 | unjudgeable (7th run in a row without per-video main data) |
 | 2026-12-22 | vh how high can you sing? middle C → Queen of the Night (hand-reach mechanism) | main | GROWTH | 8.5 | 3–8k YT 48h, 3+ level comments || 23 Dec: NO DATA per video (paid only). Channel 21→23 Dec: +6,349 views/48 h (156,550 → 162,899), 78 subs (+0), down from +9,086 | unjudgeable (7th run in a row without per-video main data) |
-| 2026-12-23 | xh Carol of the Bells: can your hands do this? cross-hands test (normal → crossed → swap every bar → RH jumps over LH, Scarlatti payoff) | Practice | GROWTH (concept test) | 8.5 | 3–8k YT 48h, 2+ level comments; IG 1k+ only if IG is reconnected | | |
-| 2026-12-23 | snt Silent Night tap-along → hands separate 40% (Christmas Eve) | Practice IG | SALES | 8 | 1,000+ IG 48h (IG reconnected in time), 1+ plan in 7 days (unmeasurable while database paused) | | |
-| 2026-12-23 | fno Guess the grade: The First Noel | main | GROWTH | 8 | 1.5–3k YT 48h | | |
-| 2026-12-23 | swj Spot the wrong note: Jingle Bells, last round = a note between two piano keys (curiosity pushed to the extreme + test yourself) | main | GROWTH | 8 | 2–4k YT 48h, 3+ score comments | | |
+| 2026-12-23 | xh Carol of the Bells: can your hands do this? cross-hands test (normal → crossed → swap every bar → RH jumps over LH, Scarlatti payoff) | Practice | GROWTH (concept test) | 8.5 | 3–8k YT 48h, 2+ level comments; IG 1k+ only if IG is reconnected | 25 Dec INTERIM (Buffer read 24 Dec 19:13, ~25 h): YT 1,537 · 0 comments; IG not posted | on track for the low end at best; recheck 27 Dec |
+| 2026-12-23 | snt Silent Night tap-along → hands separate 40% (Christmas Eve) | Practice IG | SALES | 8 | 1,000+ IG 48h (IG reconnected in time), 1+ plan in 7 days (unmeasurable while database paused) | 25 Dec: NOT POSTED (IG still disconnected) | process failed |
+| 2026-12-23 | fno Guess the grade: The First Noel | main | GROWTH | 8 | 1.5–3k YT 48h | 25 Dec: NO DATA per video (paid only; D1 not approved). Channel 23→25 Dec: +8,442 views/48 h (162,899 → 171,341), subs 78 → 82 | unjudgeable (8th run without per-video main data) |
+| 2026-12-23 | swj Spot the wrong note: Jingle Bells, last round = a note between two piano keys (curiosity pushed to the extreme + test yourself) | main | GROWTH | 8 | 2–4k YT 48h, 3+ score comments | 25 Dec: NO DATA per video (paid only; D1 not approved). Channel 23→25 Dec: +8,442 views/48 h (162,899 → 171,341), subs 78 → 82 | unjudgeable (8th run without per-video main data) |
 
-| 2026-12-23 | D1 one 5-credit vidiq_get_videos_by_ids call (50 IDs) per review for main per-video views (proposed) | process | DECISIONS | 9 | every main row judged from 25 Dec | | |
-| 2026-12-23 | D2 till check: end-to-end test now + daily database heartbeat in the daily run (proposed) | website | SALES | 9 | outage seen within 24 h; first real saved plan within 7 days | | |
-| 2026-12-23 | D3 reconnect Practice Instagram in Buffer (2 drafts stuck) (proposed) | Practice IG | GROWTH | 9 | snt + xh posted 24 Dec, 1k+ each 48h | | |
+| 2026-12-23 | D1 one 5-credit vidiq_get_videos_by_ids call (50 IDs) per review for main per-video views (proposed) | process | DECISIONS | 9 | every main row judged from 25 Dec | 25 Dec: not approved → main rows still unjudged | no go |
+| 2026-12-23 | D2 till check: end-to-end test now + daily database heartbeat in the daily run (proposed) | website | SALES | 9 | outage seen within 24 h; first real saved plan within 7 days | 25 Dec: not done; DB up since 23 Dec, 19 /plan/new views in 48 h, 0 saved plans (last 13 Dec) | no go; risk grows |
+| 2026-12-23 | D3 reconnect Practice Instagram in Buffer (2 drafts stuck) (proposed) | Practice IG | GROWTH | 9 | snt + xh posted 24 Dec, 1k+ each 48h | 25 Dec: IG still disconnected; last IG post 21 Dec 19:06 | no go |
 | 2026-12-23 | D4 funnel events in the database: /plan/new view → Day 1 made → saved, with src (proposed) | website | SALES | 8.5 | we can name the step where visitors drop by 30 Dec | | |
-| 2026-12-23 | D5 how far can your hand jump? → La Campanella (C4 again, 28 Dec) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | | |
+| 2026-12-23 | D5 how far can your hand jump? → La Campanella (C4 again, 28 Dec) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | built as hj (24 Dec 18:03): 567 YT at ~1 h (Buffer read 24 Dec 19:13) | recheck 27 Dec |
 | 2026-12-23 | D6 Radetzky clap-along, music cuts out (C3 moved to Practice, 31 Dec/1 Jan) | Practice | GROWTH | 8.5 | 4–8k YT 48h, 1k+ IG | | |
 | 2026-12-23 | D7 WILD new keyboard? 15-second hand test (25–26 Dec) | Practice | SALES | 8 | 3k+ YT, 1+ saved plan from yt2-newkeys in 7 days | | |
 | 2026-12-23 | D8 WILD reply to every level comment with a personal next step + 'tap our name' (proposed) | Practice YT | SALES | 8 | 5+ visits src=yt2-profile in 7 days | | |
 | 2026-12-23 | D9 WILD 'your level = your 2027 piece' tap test (29–31 Dec) | Practice | SALES | 8 | 3k+ YT, 2+ saved plans with &piece= by 7 Jan | | |
-| 2026-12-23 | D10 long video as Related video on Hand reach (C8 again) | Practice YT | SALES | 8 | 5+ mobile visits src=yt2-hand-long in 7 days | | |
+| 2026-12-23 | D10 long video as Related video on Hand reach (C8 again) | Practice YT | SALES | 8 | 5+ mobile visits src=yt2-hand-long in 7 days | 25 Dec: not approved → main rows still unjudged | no go |
 | 2026-12-23 | E1 'your level = your 2027 piece' finger-independence tap test (D9 upgraded): result maps to a piece, end 'tap our name', New Year deal €10 until 10 Jan (proposed, 29–30 Dec) | Practice | SALES | 8 only if the till works (D2) | 3–6k YT 48h, 3+ visits src=yt2-profile, 1+ saved plan in 7 days (honest cap: 0 plans in the last 8 days) | | |
 | 2026-12-24 | hj how far can your hand jump? → La Campanella (D5) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | | |
 | 2026-12-25 | y27 tap along: your level = your 2027 piece (D9) | Practice | SALES | 8 | 3k+ YT 48h, 2+ saved plans with src=yt2-2027-piece by 7 Jan | | |
@@ -96,3 +96,11 @@
 | 2026-12-25 | gkw Guess the grade: Good King Wenceslas, ROUND-BY-ROUND reveal test (compare with wcg 24 Dec, reveal at end) | main | GROWTH | 8 | 1.5–3k YT 48h, more comments than wcg | | |
 | 2026-12-25 | ojk Ode to Joy with fewer and fewer keys 5 → 3 → 1 (curiosity-extreme mechanism, real fact) | main | GROWTH | 8 | 1.5–4k YT 48h, 3+ level comments | | |
 | 2026-12-25 | fe18 Für Elise: Grade 1 vs Grade 8 on Christmas Day (new-keyboard demand) | main | GROWTH | 8.5 | 2–4k YT 48h | | |
+
+| 2026-12-25 | F1 till test on a phone now + daily heartbeat in the daily run (D2, 3rd time) | website | SALES | 9.5 | 1 saved test row today; first stranger plan within 7 days | | |
+| 2026-12-25 | F2 reconnect Practice Instagram in Buffer (D3 again) | Practice IG | GROWTH | 9 | next 4 tap/clap posts avg 1,200+ IG views | | |
+| 2026-12-25 | F3 one 5-credit per-video read for main (D1 again) | process | DECISIONS | 9 | every main row judged at 27 Dec review | | |
+| 2026-12-25 | F4 Radetzky March clap-along, music cuts out (D6, 31 Dec/1 Jan) | Practice | GROWTH | 8.5 | 4–8k YT 48h | | |
+| 2026-12-25 | F5 WILD "Got a keyboard for Christmas?" Google landing page → &piece=ode-to-joy | website | SALES | 8 | 10+ google.com visits to the page + 1 saved plan by 3 Jan | | |
+| 2026-12-25 | F6 WILD reply to hand-reach/hand-jump comments with level + next step + "tap our name" (D8) | Practice YT | SALES | 8 | 5+ visits src=yt2-profile in 7 days | | |
+| 2026-12-25 | F7 Guess the grade: Auld Lang Syne (31 Dec), reveal style picked from gkw vs wcg | main | GROWTH | 8 | 1.5–3k YT 48h | | |
