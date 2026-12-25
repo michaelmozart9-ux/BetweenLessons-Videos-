@@ -29,3 +29,5 @@ Every daily run and every 2-day review READS this first and UPDATES it after che
 - Talking/explainer videos (8–16)
 - "But it gets EPIC" (comments dislike it, Michael 19 Dec)
 - Fixed 1/3/5/8 guess-the-grade order
+- 25 Dec flops: main 13:00 slot Shorts 17 / 11 / 137 views (First Noel, Greensleeves, Wenceslas), Hark 31 (20 Dec); guess-the-grade avg 751 vs 1,330 other formats; 8 carol gtg in 9 days (repeat fatigue is a guess, not proven)
+- 25 Dec Practice self-test decay: clap 5.2k, ring 4.8k, finger numbers 2.5k, crossed hands 1.5k, hand jump 567 (1 day old); copies of the hand-reach mechanism lose reach (guess)

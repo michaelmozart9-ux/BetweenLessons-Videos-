@@ -80,6 +80,15 @@ Hits: Turkish March guess the grade 5.5k (19s, 70.7% stayed), Mountain King EPIC
 6. Right after step 4 checks pass: vidiq_social_post_publish each draft (auto-schedule, no "go"), then vidiq_social_post_status to confirm. Then SendUserMessage + SendUserFile the 3 MP4s to Michael with titles, captions, times and the YouTube links, ending: "Already scheduled. Reply **cancel 1/2/3** to pull one." If he replies cancel N: vidiq_social_post_draft_update with replaceScheduled true for that post.
 7. Style: prefer the bl/ clean-notation formats (dark + gold, Bravura notation, 2D canvas, render_v.mjs): copy hv, dy, nn, nc, ft, rr. Quiz/test formats ("name the X easy → impossible, faster each level", "X at N speeds", "clap along") mixed with "Guess the grade".
 
+## VIEWS DROP RESPONSE (Michael, 25 Dec: WINS over the older format mix above)
+Data 25 Dec: main channel total still +5.3k views/day (162,899 on 23 Dec -> 173,325 on 25 Dec), but the newest Shorts flopped: 13:00 slot 17 / 11 / 137 views (23-25 Dec), guess-the-grade avg 751 vs 1,330 for other formats (8 carol gtg in 9 days). Best last 9 days: Jingle Bells wrong note 4.4k, Beethoven 5th 1,000 pianos 2.3k, guess the instrument 1.9k, Mountain King speeds 1.8k, Queen of the Night 1.8k. Practice self-tests fell 5.2k -> 4.8k -> 2.5k -> 1.5k -> 567 (24 Dec, 1 day old) as hand-reach was copied. Cause is NOT proven (age, slot, repeats are all guesses).
+- 13:00 slot: no carol/guess-the-grade there. Put a proven non-gtg format (wrong note, 1->1000, instrument, speeds, sing) or skip the slot.
+- Guess-the-grade: max 1 a day, a NEW piece (carols are over after 25 Dec), never two in a row.
+- Main channel mix: 2 of the last-9-days winners (above) + 1 new idea that passes brains.
+- Practice channel: no more copies of the hand-reach self-test. Max 1 self-test per 3 days, other days product-led/sales; Practice + main must not share a format on the same day.
+- Log views at 24 h and 48 h per video in history.md (same-age comparison); the 2-day review compares same age only.
+- Before each batch read the top-flop retention/traffic source in Studio when Michael sends it (11-view Greensleeves, 17-view First Noel); until then treat the flop cause as unknown.
+
 ## 3 BRAINS + SCOUT (Michael, 15 Dec: WINS over older idea rules)
 Always read and update brains/hits-and-flops.md (study hits 5k+, explain flops <200, scrap formats that flop twice).
 Before choosing ANY video idea (daily runs, both channels) and in the 2-day business review, follow brains/BRAINS.md: fresh data only, Scout (outside channels, free sources), Planner, Michael (brains/michael.md), Judge. An idea needs 8+/10 to be made. Daily runs use the LIGHT loop (1 round; if an idea loops 3 times the Judge decides post or scrap; no 8+ = proven format). Log each made idea's prediction in brains/predictions.md and fill in actuals for 48 h+ old ones. Main channel = growth, Practice channel = new concepts + product sales; they must not copy each other. Buffer now allows 1 Practice YouTube post a day.
