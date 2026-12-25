@@ -1,5 +1,20 @@
 # Main channel: light-loop log
 
+## 2026-12-25 (videos for 26 Dec, St Stephen's / Boxing Day; no pre-booked slots)
+**Fresh data (25 Dec 19:31 UTC):** main YouTube 173,325 lifetime views, 82 subs, 147 videos (free vidIQ total) = +5,363 views / 24 h, +1 sub vs 24 Dec 19:40. Per-video views: NO DATA (paid, F3 not approved). vidIQ list: 24–25 Dec YouTube + TikTok all completed, fe18 TikTok 20:00 scheduled. Practice/site: not pulled (review 4 h ago).
+**Predictions 48 h+:** 24 Dec rows reach 48 h tomorrow; 23 Dec already NO DATA. Nothing free to fill.
+**Scout:** skipped new search (25 Dec review Scout ran 4 h ago: no piano/quiz trend on virlo, vidIQ free pages stale).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Guess the grade: Canon in D, reveal-at-end + think beats | #1 format; Canon never a gtg Short (long 18 Dec, Practice y27 level 25 Dec). Keeps the gkw round-by-round test clean (control). Order 2,3,8,7 | 8 MADE (13:00) |
+| Guess the piece… in MAJOR (5th → Mountain King → Toccata) | curiosity flip + guess-the-song (3.4k); inverse of x3mc (20 Dec, 6 days, flagged); no piece from the last 2 days | 8 MADE (16:00) |
+| Turkish March: 1 finger → Grade 8 | new-keyboard week, learners = buyers; levels format last 20 Dec (Joy to the World); Turkish March on Practice 21/25 Dec in other formats (flagged) | 8 MADE (20:00) |
+| Spot the wrong note, new piece | ran 23 Dec (3 days) | dead |
+| speeds / G1 vs G8 / fewer notes | ran 24–25 Dec | dead |
+| clap-along on main | Practice owns clap (HIT); Radetzky booked there 31 Dec/1 Jan | dead (channel copy) |
+
 ## 2026-12-24 (videos for 25 Dec, Christmas Day; no pre-booked slots)
 **Fresh data (24 Dec ~19:40 UTC):** main YouTube 167,962 lifetime views, 81 subs, 144 videos (free vidIQ total) = +5,063 views / ~24 h, +3 subs vs 23 Dec 19:35 (growth back up from ~2.2k/day on 22 Dec). Per-video views: NO DATA (paid). vidIQ list 24 Dec: wcg + gfn YouTube/TikTok completed, snsp YouTube completed, TikTok 20:00 scheduled. Practice/site: not pulled (no data this run).
 **Predictions 48 h+:** 23 Dec rows (fno, swj) reach 48 h on 25 Dec; 22 Dec already NO DATA. Nothing new to fill.

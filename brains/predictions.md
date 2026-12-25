@@ -106,3 +106,6 @@
 | 2026-12-25 | F7 Guess the grade: Auld Lang Syne (31 Dec), reveal style picked from gkw vs wcg | main | GROWTH | 8 | 1.5–3k YT 48h | | |
 | 2026-12-26 | p43 two hands, two rhythms 1:1 → 4:3 → Chopin Fantaisie-Impromptu (C7, pure tap self-test) | Practice | GROWTH (concept test) | 8.5 | 3–6k YT 48h, 2+ level comments | | |
 | 2026-12-26 | mng Minuet in G tap-along → hands separate 40% (new-keyboard week) | Practice IG | SALES | 8 | 1,000+ IG 48h if IG is reconnected, 1+ saved plan in 7 days | | |
+| 2026-12-26 | cdg Guess the grade: Canon in D, reveal-at-end + think beats (control vs gkw round-by-round) | main | GROWTH | 8 | 1.5–3k YT 48h; compare comments/retention with gkw | | |
+| 2026-12-26 | mjq Guess the piece… in MAJOR (5th, Mountain King, Toccata) (curiosity flip + guess-the-song 3.4k format; inverse of x3mc 20 Dec) | main | GROWTH | 8 | 1.5–4k YT 48h, 3+ score or major/minor comments | | |
+| 2026-12-26 | tmf Turkish March: 1 finger → Grade 8 (new-keyboard week, levels/grades) | main | GROWTH | 8 | 1.5–3k YT 48h, 3+ level comments | | |
