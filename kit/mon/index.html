@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Inter"; font-weight: 900; src: url("/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bravura"; src: url("/bravura.otf"); }
+html,body{margin:0;background:#000} #stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:"Inter"} #gl{position:absolute;inset:0}
+.big{position:absolute;left:36px;right:36px;text-align:center;font-weight:900;color:#fff;-webkit-text-stroke:16px #0B0620;paint-order:stroke fill;opacity:0} .big b{color:#FFD23F}
+#cap{top:215px;font-size:104px;line-height:1.04;letter-spacing:-2px} #num{top:345px;font-size:170px;line-height:1;letter-spacing:-5px;color:#FFD23F} #unit{top:530px;font-size:78px;-webkit-text-stroke-width:13px}
+#note{position:absolute;left:0;right:0;bottom:330px;text-align:center;font-weight:700;font-size:32px;color:#fff;opacity:0;text-shadow:0 2px 8px #000,0 0 3px #000} #cta{top:1460px;font-size:58px;-webkit-text-stroke-width:12px;color:#FFD23F}
+#flash{position:absolute;inset:0;background:#fff;opacity:0} #black{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body><div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><div id="black"></div><div id="note">computer simulation · each presses 10 random keys a second</div>
+<div id="cap" class="big"></div><div id="num" class="big"></div><div id="unit" class="big"></div><div id="cta" class="big">Free Day 1 plan: tap our name 👇</div><div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><script type="module" src="./scene.js"></script></body></html>
