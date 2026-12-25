@@ -1,5 +1,20 @@
 # Practice channel: light-loop log
 
+## 2026-12-25 evening run (videos for 26 Dec)
+**Fresh data** (Buffer, pulled 25 Dec 18:50): YT metrics NOT refreshed since 24 Dec 19:13 (Hand reach 25,472 + 14 · Clap Carol 5,253 · Ring finger 4,834 · Rhythm 3,336 · Finger numbers 2,513 + 2 · BPM 2,030 · Cross hands 1,537 · Hand jump 567 at 1 h) → no fresh per-video data. y27 went out 25 Dec 18:03:23 (0 so far). Instagram STILL disconnected (5th day).
+**Website 23–25 Dec (Lovable):** 65 visitors, /plan/new 23, sources direct 50, google.com 11, Google app 2, youtube.com 2; 43 desktop / 22 mobile. Plans: 0 roadmaps in 7 days (last 13 Dec), 51 all-time.
+**Predictions 48 h+:** xh due but no fresh metrics (still 1,537 at 25 h) → left blank.
+**Scout:** nothing new readable (25 Dec review already checked virlo/vidiq pages). Proof is internal: pure physical self-tests (reach 25k, clap 7.0k/5.3k, ring 4.8k) beat hybrids (2.5k).
+**YouTube limit:** last Practice YT sent 25 Dec 18:03:23 → 26 Dec slot 18:10.
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Two hands, two rhythms: 1:1 → 2:1 → 3:2 → 4:3, Chopin Fantaisie-Impromptu payoff (C7) | pure tap self-test = clap mechanism (2 hits) + legend ending like reach; polyrhythm never made on either channel. Attack: tap formats daily (y27 yesterday). Passes: different body skill (independence of hands, not speed), no piece repeat | 8.5 MADE (YT + IG draft) |
+| Minuet in G tap-along → hands separate 40%, new-keyboard week | tap-alongs are the only product videos with IG views (1.25–1.3k). Attack: IG dark 5 days, so it can only be a draft. Passes: new piece, beginner piece fits Christmas keyboards | 8 MADE (IG draft) |
+| Canon in D tap-along | dead: Canon in y27 yesterday | – |
+| Radetzky clap-along (F4) | held for 31 Dec/1 Jan (timely then) | – |
+
 ## 2026-12-24 evening run (videos for 25 Dec) — SKIPPED, nothing made
 **Fresh data** (Buffer, pulled 24 Dec 18:50): YT metrics NOT refreshed since 23 Dec 15:03 (same numbers: Hand reach 25,134 + 14 comments · Clap Carol 5,145 · Ring finger 4,474 · Guess the BPM 2,017 · Finger numbers 1,633 + 2) → no fresh per-video data; xh and hj show 0 (not refreshed). Hand jump (hj) went out 24 Dec 18:03:03.
 **Website 17–24 Dec (Lovable):** 115 visitors (27 on 23 Dec, 21 on 24 Dec), 68 views of /plan/new, sources direct 76, youtube.com 18, google.com 10, l.instagram.com 8; 92 desktop / 22 mobile. Plans: not queried.

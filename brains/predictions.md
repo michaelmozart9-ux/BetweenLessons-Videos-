@@ -104,3 +104,5 @@
 | 2026-12-25 | F5 WILD "Got a keyboard for Christmas?" Google landing page → &piece=ode-to-joy | website | SALES | 8 | 10+ google.com visits to the page + 1 saved plan by 3 Jan | | |
 | 2026-12-25 | F6 WILD reply to hand-reach/hand-jump comments with level + next step + "tap our name" (D8) | Practice YT | SALES | 8 | 5+ visits src=yt2-profile in 7 days | | |
 | 2026-12-25 | F7 Guess the grade: Auld Lang Syne (31 Dec), reveal style picked from gkw vs wcg | main | GROWTH | 8 | 1.5–3k YT 48h | | |
+| 2026-12-26 | p43 two hands, two rhythms 1:1 → 4:3 → Chopin Fantaisie-Impromptu (C7, pure tap self-test) | Practice | GROWTH (concept test) | 8.5 | 3–6k YT 48h, 2+ level comments | | |
+| 2026-12-26 | mng Minuet in G tap-along → hands separate 40% (new-keyboard week) | Practice IG | SALES | 8 | 1,000+ IG 48h if IG is reconnected, 1+ saved plan in 7 days | | |
