@@ -1,4 +1,4 @@
-# PROTOTYPE "a million computers vs Beethoven's Fifth" (Beethoven Op. 67, 1804-1808). Scratch voice = Piper (ryan), wavs in /tmp/tts; final voice comes later.
+# PROTOTYPE "a million computers vs Beethoven's Fifth" (Beethoven Op. 67, 1804-1808). Voice = Kokoro-82M (Apache 2.0, free; pip kokoro-onnx + model files from github.com/thewh1teagle/kokoro-onnx releases model-files-v1.0), wavs in VO_DIR, made by say.py.
 # Waits = expected value for 1,000,000 computers, 10 random keys a second each, 88 keys: 88^4/1e7 = 6.0 s, 88^8/1e7 = 11.4 years, 88^12/1e7 = 683 million years. sim.c checks the 4-note case (68.5 steps = 6.9 s average over 300 runs).
 import os, sys, json; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(HERE))
 from plib import *
@@ -9,7 +9,7 @@ TX = [["A million monkeys", "with typewriters", "would eventually", "write <b>Sh
 FR = [[0, .3, .56, .72], [0, .5, .76], [0, .47, .7], [0], [0], [0], [0], [0], [0], [0, .48], [0, .5]]
 DUR = 24.2; mix = np.zeros(int((DUR + 2) * SR), np.float32); vo = np.zeros_like(mix); cap = []; lens = []
 for i, t in enumerate(VO):
-    y, sr = sf.read(f"/tmp/tts/l{i}.wav"); y = resample_poly(y, SR, sr).astype(np.float32); y /= np.abs(y).max(); add(vo, y, t, .62); L = len(y) / SR; lens.append(L)
+    y, sr = sf.read(os.environ.get("VO_DIR", "/tmp/kk/am_fenrir") + f"/l{i}.wav"); y = resample_poly(y, SR, sr).astype(np.float32); y /= np.abs(y).max(); add(vo, y, t, .62); L = len(y) / SR; lens.append(L)
     for x, f in zip(TX[i], FR[i]): cap.append(dict(t=round(t + f * L, 3), html=x))
 rng = np.random.default_rng(4)
 # monkeys: typewriter clatter + bell
