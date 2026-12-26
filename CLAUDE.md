@@ -97,6 +97,9 @@ Michael: the flat dark 2D Shorts "look cheap", "looks like school", "no payoff, 
 - Do not reuse a format within 4 days. "Easy -> impossible" and guess the grade: max 1 a week each. Idea he likes: Beethoven's 5th 1 -> 1,000 pianos (liked the idea, not the execution).
 - 3 Shorts a day, each made as if it were the only one.
 
+## LONG VIDEOS LOOK (Michael, 26 Dec: "less for kids and more for adults")
+No cartoon faces, googly eyes or joke-a-line narration in long videos. Use the cinematic look of kit/tpc (real-looking black piano, camera cuts, light, letterbox, small subtitles, calm narrator at speed 1.0). Any claim about what an AI heard must be re-tested on the final encoded file.
+
 ## FREE VOICEOVER (Michael, 26 Dec: use this for every voiceover, both channels)
 `python3 kit/tts/say.py OUTDIR "Line one." "Line two."` = Kokoro-82M, voice **am_puck** (Michael picked it from 5). Free, no account, no credits, Apache 2.0 so fine for ads. Setup: `pip install --break-system-packages kokoro-onnx soundfile`; the model downloads from GitHub on first use. Example: kit/mon. Do not spend vidIQ or ElevenLabs credits on Between Lessons voiceovers unless he asks.
 
