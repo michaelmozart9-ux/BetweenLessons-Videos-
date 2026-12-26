@@ -1,5 +1,24 @@
 # Main channel: light-loop log
 
+## 2026-12-26 (videos for 27 Dec; no pre-booked slots)
+**Fresh data (26 Dec 19:35 UTC):** main YouTube 175,024 lifetime views, 85 subs, 150 videos (free vidIQ total) = only +1,699 views / 24 h (vs +5,363 the day before), +3 subs. Per-video views: NO DATA (paid). vidIQ list 26 Dec: cdh/mjq/tmh10 YouTube completed, cdh/mjq TikTok completed, tmh10 TikTok 20:00 scheduled. Practice/site: not pulled.
+**Predictions 48 h+:** NO DATA (paid per-video reads).
+**Scout:** skipped (no free source with dated outside views this run).
+
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Mountain King: 1 note is WRONG, one round, think beat, 3D | wrong-note = best of last 9 days (4.4k); last wrong note 23 Dec (4 days, allowed); new piece; Practice wlh tomorrow is a TIMING test (which hand is late), not pitch, flagged but different format. G3 (Moonlight wrong note, 29 Dec) now too close: replace it | 8.5 MADE (13:00) |
+| This rhythm is secretly a CHORD (G1) | curiosity extreme (halving a note 6.7k), true physics, new on both channels, ONE question answered in last 2 s | 8.5 MADE (16:00) |
+| How LOW can you sing? → Osmin's low D | sing = 1.8k winner (22 Dec, 5 days); low mirror, new legend; physical test so viewers act | 8 MADE (20:00) |
+| 1 → 1,000 pianos on a new piece | too close to tmh10 "10 hands" (26 Dec) | dead |
+| speeds / G1 vs G8 / guess the piece / fewer keys | ran 24–26 Dec (inside 4 days) | dead |
+| guess the grade | max 1 a week (gkw 25 Dec) | dead |
+
+**Kit:** f3/scene.js gets UI.noglove (colours without a glove, e.g. red wrong note, sung note). Loudnorm I=-15 before encode. Render: ~1 min per 20 s video with 2 workers.
+
+**26 Dec 19:43 UTC:** TikTok scheduled 13:00/16:00/20:00 (mkw 9adc6092, rsc 4b8e269e, slw 97152481). YouTube publishAt set + public, waits for vidIQ 3-a-day reset: send_later 27 Dec 08:03 UTC.
+
 ## 2026-12-25 (videos for 26 Dec, St Stephen's / Boxing Day; no pre-booked slots)
 **Fresh data (25 Dec 19:31 UTC):** main YouTube 173,325 lifetime views, 82 subs, 147 videos (free vidIQ total) = +5,363 views / 24 h, +1 sub vs 24 Dec 19:40. Per-video views: NO DATA (paid, F3 not approved). vidIQ list: 24–25 Dec YouTube + TikTok all completed, fe18 TikTok 20:00 scheduled. Practice/site: not pulled (review 4 h ago).
 **Predictions 48 h+:** 24 Dec rows reach 48 h tomorrow; 23 Dec already NO DATA. Nothing free to fill.

@@ -120,3 +120,7 @@
 | 2026-12-26 | wlh Für Elise: which hand is late? 180 → 70 → 25 ms, think beat 1.5 s ×3 (PRACTICE concept test) | Practice YT | GROWTH (concept test) | 8.5 | 1.5–3k YT 48h, 2+ score comments | | |
 | 2026-12-26 | xms Skipped piano over Christmas? fixed calendar (illustration) vs missed day just waits (PRACTICE product-led) | Practice IG | SALES | 8 | 1+ visit from IG bio in 7 days if IG is reconnected; else not posted | | |
 | 2026-12-26 | 48 h ACTUALS Practice YT (Buffer 26 Dec 18:50 UTC) | Practice | — | — | — | xh 1,785 (73 h, pred 3–8k: Judge over-predicted), hj 2,569 + 1 comment (49 h, pred 4–10k: over), y27 881 (25 h) | Judge over-predicted the last 3 self-tests (3rd time) → cut self-test scores by 1 |
+| 2026-12-26 | mkw Mountain King: 1 note is WRONG, one round + 2 s think beat, 3D (wrong-note 4.4k mechanism, new piece; 13:00 slot) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ comments | | |
+| 2026-12-26 | rsc This rhythm is secretly a CHORD (G1 moved to 27 Dec; halving-a-note curiosity mechanism), 3D | main | GROWTH | 8.5 | 2–5k YT 48h, 3+ comments | | |
+| 2026-12-26 | slw How LOW can you sing? C4 → Osmin's low D, 3D (sing 1.8k mirror) | main | GROWTH | 8 | 1.5–3k YT 48h, 3+ "my lowest note" comments | | |
+| 2026-12-26 | 48 h ACTUALS main (24 Dec rows wcg/gfn/snsp, 25 Dec rows) | main | — | — | — | NO DATA: per-video stats cost 5 credits (F3 not approved); channel total 175,024 views (+1,699 since 25 Dec 19:31 UTC vs +5,363 the day before) | Judge can't be scored until per-video reads are approved |

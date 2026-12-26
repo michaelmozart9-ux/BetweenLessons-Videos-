@@ -73,7 +73,7 @@ const dustG = new THREE.BufferGeometry(); dustG.setAttribute("position", new THR
 scene.add(new THREE.Points(dustG, new THREE.PointsMaterial({ map: dotTex, size: 0.06, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending, color: "#FFE2A8" })));
 
 // ---------- 3D gloves: one per colour, glide between that hand's notes, dip on each hit
-const HANDS = UI.hands === false ? [] : Object.keys(COL).map((h, hi) => {
+const HANDS = UI.hands === false ? [] : Object.keys(COL).filter((h) => !(UI.noglove || []).includes(h)).map((h, hi) => {
   const g = new THREE.Group(), m = new THREE.MeshStandardMaterial({ color: COL[h].clone().multiplyScalar(0.75), emissive: COL[h], emissiveIntensity: 0.28, roughness: 0.55, toneMapped: false, fog: false });
   const add = (geo, x, y, z, rx = 0, ry = 0) => { const q = new THREE.Mesh(geo, m); q.position.set(x, y, z); q.rotation.set(rx, ry, 0); g.add(q); };
   add(new RoundedBoxGeometry(0.62, 0.24, 0.6, 4, 0.11), 0, 0.1, 0.42);
