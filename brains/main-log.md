@@ -15,6 +15,8 @@
 | speeds / G1 vs G8 / fewer notes | ran 24–25 Dec | dead |
 | clap-along on main | Practice owns clap (HIT); Radetzky booked there 31 Dec/1 Jan | dead (channel copy) |
 
+**26 Dec 08:05 UTC:** YouTube uploads done (re-set publishAt first; first try hit rateLimitExceeded, vidIQ retried OK). 13:00 + 20:00 had been swapped overnight by Michael's 3D session (cdh "How do 8 boring notes become THIS?" Canon, tmh10 "Can 10 hands play 1 piano?" Turkish March); 16:00 mjq unchanged. cdh Vf1-_dWf3YY (13:00), mjq LsezLx_o2nk (16:00), tmh10 hI4QeZAY3_k (20:00).
+
 ## 2026-12-24 (videos for 25 Dec, Christmas Day; no pre-booked slots)
 **Fresh data (24 Dec ~19:40 UTC):** main YouTube 167,962 lifetime views, 81 subs, 144 videos (free vidIQ total) = +5,063 views / ~24 h, +3 subs vs 23 Dec 19:35 (growth back up from ~2.2k/day on 22 Dec). Per-video views: NO DATA (paid). vidIQ list 24 Dec: wcg + gfn YouTube/TikTok completed, snsp YouTube completed, TikTok 20:00 scheduled. Practice/site: not pulled (no data this run).
 **Predictions 48 h+:** 23 Dec rows (fno, swj) reach 48 h on 25 Dec; 22 Dec already NO DATA. Nothing new to fill.
