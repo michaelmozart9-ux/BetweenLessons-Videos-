@@ -97,6 +97,9 @@ Michael: the flat dark 2D Shorts "look cheap", "looks like school", "no payoff, 
 - Do not reuse a format within 4 days. "Easy -> impossible" and guess the grade: max 1 a week each. Idea he likes: Beethoven's 5th 1 -> 1,000 pianos (liked the idea, not the execution).
 - 3 Shorts a day, each made as if it were the only one.
 
+## FREE VOICEOVER (Michael, 26 Dec: use this for every voiceover, both channels)
+`python3 kit/tts/say.py OUTDIR "Line one." "Line two."` = Kokoro-82M, voice **am_puck** (Michael picked it from 5). Free, no account, no credits, Apache 2.0 so fine for ads. Setup: `pip install --break-system-packages kokoro-onnx soundfile`; the model downloads from GitHub on first use. Example: kit/mon. Do not spend vidIQ or ElevenLabs credits on Between Lessons voiceovers unless he asks.
+
 ## 3 BRAINS + SCOUT (Michael, 15 Dec: WINS over older idea rules)
 Always read and update brains/hits-and-flops.md (study hits 5k+, explain flops <200, scrap formats that flop twice).
 Before choosing ANY video idea (daily runs, both channels) and in the 2-day business review, follow brains/BRAINS.md: fresh data only, Scout (outside channels, free sources), Planner, Michael (brains/michael.md), Judge. An idea needs 8+/10 to be made. Daily runs use the LIGHT loop (1 round; if an idea loops 3 times the Judge decides post or scrap; no 8+ = proven format). Log each made idea's prediction in brains/predictions.md and fill in actuals for 48 h+ old ones. Main channel = growth, Practice channel = new concepts + product sales; they must not copy each other. Buffer now allows 1 Practice YouTube post a day.
