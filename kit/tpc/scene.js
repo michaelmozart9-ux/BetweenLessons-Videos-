@@ -125,4 +125,4 @@ function words(t) {
   if (t >= M.chord) { const a = t - M.chord; tx("Happy New Year", W / 2, 500, 170, { f: "Cormorant", w: 500, c: "#FFE2B4", a: a / 1.2 }); tx("How many keys did you need?", W / 2, 590, 40, { a: (a - 1.3) / 0.8 }); }
 }
 window.render = (t) => { t = Math.min(t, T.duration - 1e-3); const S = secAt(t), sh = world(t); if (window.__skip) { g.drawImage(glc, 0, 0); return; } let d = 0; if (S.id === "slice" || S.id === "brain") d = 0.8 * fio(t, S.start, S.end, 0.5, 0.4); if (t >= M.chord) d = 0.42 * clamp((t - M.chord) / 1.2); post(t, sh, d); ridges(t); brain(t); phone(t); scale(t); words(t); finish(t); subs(t); const o = clamp((T.duration - t) / 0.9); if (o < 1) { g.fillStyle = `rgba(0,0,0,${1 - o})`; g.fillRect(0, 0, W, H); } };
-window.__dbg = { R, sc, key, keys, fall, li, lr, THREE }; window.render(0); window.__ready = true;
+window.__dbg = { cam, vl, kx, FZ, blk, nameP, desk, rim, R, sc, key, keys, fall, li, lr, THREE }; window.render(0); window.__ready = true;

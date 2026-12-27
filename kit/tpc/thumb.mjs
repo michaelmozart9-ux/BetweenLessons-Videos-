@@ -1,0 +1,19 @@
+// thumbnail 1280x720: node thumb.mjs out.jpg
+import { chromium } from "playwright"; import { writeFileSync } from "fs";
+const b = await chromium.launch({ executablePath: process.env.CHROME_PATH }), p = await b.newPage({ viewport: { width: 1920, height: 1080 } }); p.on("pageerror", (e) => console.log("ERR", e.message));
+await p.goto("http://127.0.0.1:8791/tpc/index.html"); await p.waitForFunction(() => window.__ready === true);
+for (const V of ["a", "b"]) { const u = await p.evaluate((V) => {
+  const D = window.__dbg, { R, THREE, cam, li, lr, keys, kx, FZ, vl, key } = D, W = 1920, H = 1080; window.render(4.5); R.setScissorTest(false); R.setSize(W, H, false); D.nameP.visible = false; D.desk.visible = false; R.toneMappingExposure = 2.1; key.intensity = 80;
+  const cfg = V === "a" ? { c: [-2.9, 1.35, 4.7], l: [0.35, 1.15, -0.7], f: 40, x0: 2.3 } : { c: [0, 1.15, 5.4], l: [0, 1.12, -0.7], f: 40, x0: 0 };
+  cam.position.set(...cfg.c); cam.lookAt(...cfg.l); cam.fov = cfg.f; cam.updateProjectionMatrix();
+  const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), P = new THREE.Vector3(), S = new THREE.Vector3(), a = new THREE.Color("#FF9A3C"), w = new THREE.Color("#FFF0D2"), c = new THREE.Color(); let n = 0; const rnd = (i) => { const s = Math.sin(i * 91.7 + 3) * 43758.5; return s - Math.floor(s); };
+  for (let m = 21; m <= 108; m++) { const x = kx(m) - cfg.x0, e = Math.exp(-x * x / 3.2) * (0.45 + 0.55 * Math.abs(Math.sin(x * 3.1 + 0.6))) * (0.55 + 0.45 * rnd(m)), K = keys[m]; if (e < 0.08) continue; const h = 2.15 * e; K.k.position.y = K.y0 - 0.085 * Math.min(1, e * 1.6); K.k.rotation.x = 0.045 * Math.min(1, e * 1.4); K.mt.emissive.copy(a); K.mt.emissiveIntensity = (K.b ? 0.02 : 0.22) * e;
+    const N = 26; for (let i = 0; i < N; i++) { const y0 = 0.24 + h * i / N, f = Math.pow(1 - i / N, 0.8); c.copy(a).lerp(w, f * e).multiplyScalar(0.3 * f * (0.35 + e)); P.set(kx(m), y0 + h / N / 2, FZ + 0.1); S.set(0.125, h / N * 5, 1); li.setMatrixAt(n, m4.compose(P, q, S)); li.setColorAt(n, c); P.z = FZ - 0.1; lr.setMatrixAt(n, m4.compose(P, q, S)); lr.setColorAt(n, c); n++; } }
+  for (const i of [li, lr]) { i.count = n; i.instanceMatrix.needsUpdate = true; i.instanceColor.needsUpdate = true; } vl[1].position.x = cfg.x0; vl[1].intensity = 9; vl[1].color.copy(a);
+  R.render(D.sc, cam); const o = document.createElement("canvas"); o.width = W; o.height = H; const g = o.getContext("2d"); g.drawImage(R.domElement, 0, 0);
+  const s = document.createElement("canvas"); s.width = 480; s.height = 270; const h = s.getContext("2d"); h.filter = "brightness(.8) contrast(1.9) blur(9px)"; h.drawImage(R.domElement, 0, 0, 480, 270); g.globalCompositeOperation = "lighter"; g.globalAlpha = 0.45; g.drawImage(s, 0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+  const v = g.createLinearGradient(0, 0, 0, H); v.addColorStop(0, "rgba(0,0,0,.25)"); v.addColorStop(0.3, "rgba(0,0,0,0)"); g.fillStyle = v; g.fillRect(0, 0, W, H);
+  const T = (t, x, y, z, col, al) => { g.font = `600 ${z}px Cormorant`; g.textAlign = al; g.shadowColor = "rgba(0,0,0,.95)"; g.shadowBlur = 40; g.fillStyle = col; g.fillText(t, x, y); g.fillText(t, x, y); g.shadowBlur = 0; g.shadowColor = "transparent"; g.lineJoin = "round"; g.lineWidth = z * 0.026; g.strokeStyle = col; g.strokeText(t, x, y); g.fillText(t, x, y); };
+  if (V === "a") { T("“Can you", 70, 240, 230, "#FFFFFF", "left"); T("hear me?”", 70, 440, 230, "#FFC05A", "left"); } else { T("“Can you hear me?”", W / 2, 262, 226, "#FFFFFF", "center"); }
+  const z = document.createElement("canvas"); z.width = 1280; z.height = 720; const k = z.getContext("2d"); k.imageSmoothingQuality = "high"; k.drawImage(o, 0, 0, 1280, 720); return z.toDataURL("image/jpeg", 0.93); }, V); writeFileSync(`/tmp/tp/thumb-${V}.jpg`, Buffer.from(u.split(",")[1], "base64")); }
+await b.close();
