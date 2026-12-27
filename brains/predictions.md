@@ -88,8 +88,8 @@
 | 2026-12-23 | D9 WILD 'your level = your 2027 piece' tap test (29–31 Dec) | Practice | SALES | 8 | 3k+ YT, 2+ saved plans with &piece= by 7 Jan | | |
 | 2026-12-23 | D10 long video as Related video on Hand reach (C8 again) | Practice YT | SALES | 8 | 5+ mobile visits src=yt2-hand-long in 7 days | 25 Dec: not approved → main rows still unjudged | no go |
 | 2026-12-23 | E1 'your level = your 2027 piece' finger-independence tap test (D9 upgraded): result maps to a piece, end 'tap our name', New Year deal €10 until 10 Jan (proposed, 29–30 Dec) | Practice | SALES | 8 only if the till works (D2) | 3–6k YT 48h, 3+ visits src=yt2-profile, 1+ saved plan in 7 days (honest cap: 0 plans in the last 8 days) | | |
-| 2026-12-24 | hj how far can your hand jump? → La Campanella (D5) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | | |
-| 2026-12-25 | y27 tap along: your level = your 2027 piece (D9) | Practice | SALES | 8 | 3k+ YT 48h, 2+ saved plans with src=yt2-2027-piece by 7 Jan | | |
+| 2026-12-24 | hj how far can your hand jump? → La Campanella (D5) | Practice | GROWTH | 8.5 | 4–10k YT 48h, 5+ comments | 27 Dec (Buffer 04:33 UTC, ~58 h): YT 2,859 · 1 comment | Judge over (4th self-test in a row) |
+| 2026-12-25 | y27 tap along: your level = your 2027 piece (D9) | Practice | SALES | 8 | 3k+ YT 48h, 2+ saved plans with src=yt2-2027-piece by 7 Jan | 27 Dec (~34 h): YT 1,188 · 0 comments · 0 saved plans (site-wide 0 since 13 Dec) | Judge over; sales part unjudgeable while no plan is saved by anyone |
 | 2026-12-24 | wcg Guess the grade: What Child Is This (Greensleeves), order A=2,B=8,C=6,D=4 | main | GROWTH | 8 | 1.5–3k YT 48h | | |
 | 2026-12-24 | gfn Guess the carol from fewer and fewer notes, 8 → 2 (shrinking-clue mechanism, guess-the-song 3.4k format) | main | GROWTH | 8 | 2–4k YT 48h, 3+ score comments | | |
 | 2026-12-24 | snsp Silent Night at 6 speeds 50% → 300%, Christmas Eve (first sung 24 Dec 1818) | main | GROWTH | 8.5 | 2–5k YT 48h | | |
@@ -104,7 +104,7 @@
 | 2026-12-25 | F5 WILD "Got a keyboard for Christmas?" Google landing page → &piece=ode-to-joy | website | SALES | 8 | 10+ google.com visits to the page + 1 saved plan by 3 Jan | | |
 | 2026-12-25 | F6 WILD reply to hand-reach/hand-jump comments with level + next step + "tap our name" (D8) | Practice YT | SALES | 8 | 5+ visits src=yt2-profile in 7 days | | |
 | 2026-12-25 | F7 Guess the grade: Auld Lang Syne (31 Dec), reveal style picked from gkw vs wcg | main | GROWTH | 8 | 1.5–3k YT 48h | | |
-| 2026-12-26 | p43 two hands, two rhythms 1:1 → 4:3 → Chopin Fantaisie-Impromptu (C7, pure tap self-test) | Practice | GROWTH (concept test) | 8.5 | 3–6k YT 48h, 2+ level comments | | |
+| 2026-12-26 | p43 two hands, two rhythms 1:1 → 4:3 → Chopin Fantaisie-Impromptu (C7, pure tap self-test) | Practice | GROWTH (concept test) | 8.5 | 3–6k YT 48h, 2+ level comments | 27 Dec INTERIM (~10 h): YT 1,557 · 0 comments = fastest start of the last 5 Practice uploads | recheck 29 Dec |
 | 2026-12-26 | mng Minuet in G tap-along → hands separate 40% (new-keyboard week) | Practice IG | SALES | 8 | 1,000+ IG 48h if IG is reconnected, 1+ saved plan in 7 days | | |
 | 2026-12-26 | cdg Guess the grade: Canon in D, reveal-at-end + think beats (control vs gkw round-by-round) | main | GROWTH | 8 | 1.5–3k YT 48h; compare comments/retention with gkw | | |
 | 2026-12-26 | mjq Guess the piece… in MAJOR (5th, Mountain King, Toccata) (curiosity flip + guess-the-song 3.4k format; inverse of x3mc 20 Dec) | main | GROWTH | 8 | 1.5–4k YT 48h, 3+ score or major/minor comments | | |
@@ -125,3 +125,14 @@
 | 2026-12-26 | slw How LOW can you sing? C4 → Osmin's low D, 3D (sing 1.8k mirror) | main | GROWTH | 8 | 1.5–3k YT 48h, 3+ "my lowest note" comments | | |
 | 2026-12-26 | 48 h ACTUALS main (24 Dec rows wcg/gfn/snsp, 25 Dec rows) | main | — | — | — | NO DATA: per-video stats cost 5 credits (F3 not approved); channel total 175,024 views (+1,699 since 25 Dec 19:31 UTC vs +5,363 the day before) | Judge can't be scored until per-video reads are approved |
 | 2026-12-27 | mon A million computers vs Beethoven: story + voiceover + 3D characters (first of its kind; curiosity + two number shocks) | main | GROWTH | 8.5 | 3-8k YT 48h, 5+ comments (guess, no earlier format to compare) | | |
+
+### 27 Dec BUSINESS REVIEW (full loop, 2 rounds) — see brains/reviews/2026-12-27.md
+| 2026-12-27 | 48 h ACTUALS main (24–25 Dec rows wcg/gfn/snsp/gkw/ojk/fe18, 26 Dec rows) | main | — | — | — | NO DATA per video (5 credits, F3 not approved). Channel 25 Dec 15:45 → 27 Dec 15:50 UTC: 171,341 → 182,335 = +10,994/48 h (best 48 h logged), subs 82 → 88 | unjudgeable (10th run) |
+| 2026-12-27 | H1 till test on a phone + find what broke saving (last saved plan 13 Dec 14:24; nearest site edits 13 Dec 20:52/20:59 payment + tester auth, suspect only) (F1, 4th time) | website | SALES | 9.5 | 1 saved test row today; first stranger plan within 7 days | | |
+| 2026-12-27 | H2 one 5-credit per-video read for main (F3 again) | process | DECISIONS | 9 | every main row judged at 29 Dec review | | |
+| 2026-12-27 | H3 reconnect Practice Instagram in Buffer (F2 again; 6 IG drafts stuck) | Practice IG | GROWTH | 9 | next 4 tap/clap IG posts avg 1,200+ views | | |
+| 2026-12-27 | H4 1 note is WRONG in Auld Lang Syne (31 Dec, 3D, wrong-note 4.4k mechanism) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ comments | | |
+| 2026-12-27 | H5 Radetzky March clap-along, music cuts out (1 Jan, Vienna New Year's Concert) (F4, self-test score cut by 1) | Practice | GROWTH | 8 | 2.5–5k YT 48h, 2+ line comments | | |
+| 2026-12-27 | H6 WILD Can a piano say Happy New Year? Short cut from kit/tpc, 1 → 88 keys, answer in last 3 s (31 Dec) | main | GROWTH | 8 | 2–10k YT 48h (wide, untested), 5+ comments | | |
+| 2026-12-27 | H7 WILD phone-first: channel profile link → the /games game that matches the Short → plan (only after H1) | website | SALES | 8 | 10+ mobile visits src=yt-profile-game + 1 saved plan from /games in 7 days | | |
+| 2026-12-27 | H8 Practice product-led: Start Mon 4 Jan, play it by 14 Feb (6 weeks, 1 milestone/week, missed day waits), link src=newyear-yt2-jan4 (existing New Year deal) | Practice | SALES | 8 | 3+ visits src=newyear-yt2-jan4, 1+ checkout view, 1 sale by 10 Jan | | |
