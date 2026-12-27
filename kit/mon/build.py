@@ -4,9 +4,9 @@ import os, sys, json; HERE = os.path.dirname(os.path.abspath(__file__)); sys.pat
 from plib import *
 from scipy.signal import resample_poly
 LINES = ["A million monkeys would eventually write Shakespeare.", "So I gave a million computers a piano, to see how long they'd take to play Beethoven.", "The answer blew me away.", "You'd guess years.", "It took... six seconds!", "So I asked for just eight more notes.", "Six hundred and eighty-three MILLION years!", "If they'd started before the dinosaurs, they'd still be going.", "You could learn those notes tonight."]
-VD = os.environ.get("VO_DIR", "/tmp/vo2")
-VO = [0.05, 2.5, 9.12, 10.4, 11.27, 12.6, 14.4, 16.45, 19.5]
-MORPH, STOP, HIT, RST, C1, C2, MET, C3, FIN, DUR = 2.45, 7.27, 7.47, 12.5, 14.34, 16.38, 18.45, 19.4, 21.1, 23.6
+VD = os.environ.get("VO_DIR", os.path.join(HERE, "vo"))
+VO = [0.05, 2.2] + [round(x - .9, 2) for x in (9.12, 10.4, 11.27, 12.6, 14.4, 16.45, 19.5)]
+MORPH, STOP, HIT, RST, C1, C2, MET, C3, FIN, DUR = [2.15] + [round(x - .9, 2) for x in (7.27, 7.47, 12.5, 14.34, 16.38, 18.45, 19.4, 21.1, 23.6)]
 TX = [["A million <b>monkeys</b>", "would eventually", "write <b>Shakespeare</b>"], ["So I gave a <b>million</b>", "<b>computers</b> a piano", "to see how long", "they'd take to play", "<b>BEETHOVEN</b>"], ["The answer", "<b>BLEW ME AWAY</b> 🤯"], ["You'd guess <b>years</b>"], ["It took...", ""], ["So I asked for just", "<b>8 more notes</b>"], [""], ["If they'd started", "before the <b>dinosaurs</b>", "they'd <b>STILL</b> be going"], ["You could learn", "those notes <b>tonight</b>"]]
 FR = [[0, .38, .66], [0, .2, .47, .64, .85], [0, .38], [0], [0, .5], [0, .55], [0], [0, .3, .66], [0, .42]]
 mix = np.zeros(int((DUR + 2) * SR), np.float32); vo = np.zeros_like(mix); cap = []; lens = []
@@ -17,7 +17,7 @@ for a, b in [(STOP, VO[2] - .05)]: cap.append(dict(t=a, html="DUN DUN DUN<br><b>
 cap.append(dict(t=round(VO[4] - .02, 3), html="It took...")); cap.sort(key=lambda c: c["t"])
 rng = np.random.default_rng(4)
 for _ in range(80): add(mix, tap(), rng.uniform(0, MORPH), rng.uniform(.05, .13))
-for x in (.6, 1.5): add(mix, ding(2100, .7), x, .03)
+for x in (.6, 1.4): add(mix, ding(2100, .7), x, .03)
 add(mix, whoosh(.5), MORPH - .25, .05); add(mix, boom(), MORPH + .1, .08)
 def chaos(a, b, r0, r1, v0, v1):
     t = a
@@ -32,6 +32,8 @@ def mot(t0, u, hold, v, octs, tag):
         notes.append(dict(n=n, t=round(t0 + i * u, 3), d=round(d, 3), g=tag))
 mot(HIT, .2, 1.0, .95, (0, -12), "a"); add(mix, boom(), HIT + .6, .10)
 for k in range(8): add(mix, click(k % 2 == 0), VO[3] + k * .11, .03)
+add(mix, pop(700), VO[2], .06)
+for k in range(9): add(mix, boing(320 + 40 * (k % 3), 800, .22), VO[2] + .1 + k * .242, .022)
 SIX = VO[4] + .55 * lens[4]; add(mix, boom(.9), SIX, .13); add(mix, ding(1320, 1.0), SIX, .05)
 add(mix, whoosh(.4), RST - .2, .05); chaos(RST, C1, 26, 48, .34, .5); add(mix, riser(1.2), C1 - 1.2, .04); cut(C1)
 add(mix, boom(), C1, .13); t = T(2.0)

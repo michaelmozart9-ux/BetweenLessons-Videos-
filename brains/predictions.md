@@ -124,3 +124,4 @@
 | 2026-12-26 | rsc This rhythm is secretly a CHORD (G1 moved to 27 Dec; halving-a-note curiosity mechanism), 3D | main | GROWTH | 8.5 | 2–5k YT 48h, 3+ comments | | |
 | 2026-12-26 | slw How LOW can you sing? C4 → Osmin's low D, 3D (sing 1.8k mirror) | main | GROWTH | 8 | 1.5–3k YT 48h, 3+ "my lowest note" comments | | |
 | 2026-12-26 | 48 h ACTUALS main (24 Dec rows wcg/gfn/snsp, 25 Dec rows) | main | — | — | — | NO DATA: per-video stats cost 5 credits (F3 not approved); channel total 175,024 views (+1,699 since 25 Dec 19:31 UTC vs +5,363 the day before) | Judge can't be scored until per-video reads are approved |
+| 2026-12-27 | mon A million computers vs Beethoven: story + voiceover + 3D characters (first of its kind; curiosity + two number shocks) | main | GROWTH | 8.5 | 3-8k YT 48h, 5+ comments (guess, no earlier format to compare) | | |
