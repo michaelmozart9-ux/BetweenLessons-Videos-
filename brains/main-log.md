@@ -19,6 +19,7 @@
 
 **26 Dec 19:43 UTC:** TikTok scheduled 13:00/16:00/20:00 (mkw 9adc6092, rsc 4b8e269e, slw 97152481). YouTube publishAt set + public, waits for vidIQ 3-a-day reset: send_later 27 Dec 08:03 UTC.
 **27 Dec 08:20 UTC:** YouTube re-set publishAt + public, published: rsc DjN7iwHO0cg (16:00), slw 1Z4vA9W9mPc (20:00). mkw (13:00) still retrying on rateLimitExceeded (4 tries); re-check 09:35 UTC.
+**27 Dec 09:30 UTC:** mkw YouTube completed after 7 tries: o-xf1YNYsvs (13:00).
 
 ## 2026-12-25 (videos for 26 Dec, St Stephen's / Boxing Day; no pre-booked slots)
 **Fresh data (25 Dec 19:31 UTC):** main YouTube 173,325 lifetime views, 82 subs, 147 videos (free vidIQ total) = +5,363 views / 24 h, +1 sub vs 24 Dec 19:40. Per-video views: NO DATA (paid, F3 not approved). vidIQ list: 24–25 Dec YouTube + TikTok all completed, fe18 TikTok 20:00 scheduled. Practice/site: not pulled (review 4 h ago).
