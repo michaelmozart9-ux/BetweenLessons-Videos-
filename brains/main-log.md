@@ -174,3 +174,4 @@
 | Polyrhythm both hands (P3) | waits for 22 Dec and Michael's go | – |
 
 **17 Dec 08:05 UTC:** YouTube uploads done: hm E2QG73wqw3M (13:00), spf boPGKANqBhw (16:00), bh 7PN8A3kRgmQ (20:00). vidIQ had dropped all 3 YouTube times again overnight. Always re-check and re-set publishAt right before a delayed YouTube publish.
+**28 Dec 08:25 UTC:** monkey video (mon, c7396daf) YouTube upload submitted 08:03 with publishAt 16:00 + public (time had been dropped again, re-set first); still retrying on rateLimitExceeded (6 tries), re-check 09:05. TikTok 7724076985407868193 live since 27 Dec 20:04: 230 views at 10 h. TikTok last 6 posts all 213-260 views whatever the video.
