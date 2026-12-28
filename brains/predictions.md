@@ -167,5 +167,5 @@
 - Judge: (1) 8.5. (2) 8. (3) 8.
 | 2026-12-28 | tk1k Toccata in D minor on 1 → 1,000 pianos, is it 1,000× louder? 3D (1,000-pianos mechanism; 13:00) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ YES/NO comments | | |
 | 2026-12-28 | mlg Moonlight Sonata: Grade 1 → Grade 8, 3D (G1 vs G8 mechanism; 16:00) | main | GROWTH | 8 | 1.5–3k YT 48h, 3+ grade comments | | |
-| 2026-12-28 | wwt Who wrote this? #3 is a trap (Petzold), 3D (guess-the-song + myth-bust; 20:00) | main | GROWTH | 8 | 2–4k YT 48h, 5+ A/B/C/D comments | | |
+| 2026-12-28 | wwc Who wrote this? #3 is a trap (Petzold), 3D (guess-the-song + myth-bust; 20:00) | main | GROWTH | 8 | 2–4k YT 48h, 5+ A/B/C/D comments | | |
 | 2026-12-28 | 48 h ACTUALS main (26–27 Dec rows mkw/rsc/slw/mon) | main | — | — | — | NO DATA per video (5 credits, H2 not approved); channel +9,146/24 h (best day logged) | unjudgeable (12th run) |

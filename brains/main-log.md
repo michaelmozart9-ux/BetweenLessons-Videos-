@@ -179,5 +179,5 @@
 
 ## 2026-12-28 (videos for 29 Dec)
 **Fresh data (28 Dec ~19:40 UTC):** main YT 191,481 views / 89 subs / 157 videos (free vidIQ) = +9,146 since 27 Dec 19:35. Per-video: NO DATA (credits). Nothing pre-booked for 29 Dec. Scout: free WebSearch, nothing dated + decision-useful.
-**Made (Judge):** tk1k Toccata 1 → 1,000 pianos 8.5 (13:00) · mlg Moonlight G1 → G8 8 (16:00) · wwt Who wrote this? #3 is a trap 8 (20:00). Killed: Für Elise in 7 octaves (same mechanism as tk1k), classical fewer-notes quiz (guess-the-piece fatigue). Details in predictions.md.
+**Made (Judge):** tk1k Toccata 1 → 1,000 pianos 8.5 (13:00) · mlg Moonlight G1 → G8 8 (16:00) · wwc Who wrote this? #3 is a trap 8 (20:00). Killed: Für Elise in 7 octaves (same mechanism as tk1k), classical fewer-notes quiz (guess-the-piece fatigue). Details in predictions.md.
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube blocked by vidIQ 3-a-day limit (resets 29 Dec 08:00 UTC) → send_later 08:03 UTC publishes the 3 YouTube destinations. postIds 9e0b7fb3 / 3c1bc063 / 97560161.
