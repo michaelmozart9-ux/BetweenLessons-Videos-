@@ -28,7 +28,7 @@ Michael runs Between Lessons (betweenlessons.org): an AI 6-week piano practice p
 
 ## Promotion rules (Michael: "lots of views but they don't promote it well")
 - The product must be PART of the payoff, not just an end card. Every video shows the Between Lessons phone UI (plan screen: today's session, Warm-up / Main work / Run-through, tempo target %/BPM, weekly milestone) as a small overlay during the last level (see RETENTION RULES), tied to the video's topic (e.g. after "Grade 8 version" show "Your plan for this piece: Week 1, 40% tempo"; cartoon: the character who wins is shown using the plan).
-- 1 of the 3 daily videos is product-led: a real practice problem (stuck bar, no time, missed day, don't know where to start) solved on screen by a real feature.
+- 1 of the 3 daily videos is purely promotional (see DAILY MIX): a real practice problem solved on screen by a real feature. The phone UI rule above applies to that video; in the 2 normal videos the phone is optional.
 - Pitch = a specific reason, not generic: "Want to play this? Type the piece in, get a free Day 1 plan" instead of "check out Between Lessons".
 - Caption first line is the hook; second line is the offer with "Day 1 free, no card"; keep #ad.
 - Aim the hook at people who play or are learning piano (problems, grades, practice), not only general music fans. They are the buyers.
@@ -40,7 +40,7 @@ Views are not the goal; visits to betweenlessons.org/plan/new are. Captions on I
 - YouTube description: FIRST line is the full link `https://betweenlessons.org/plan/new?src=yt-<video-slug>` with a reason, e.g. "Get your free Day 1 plan for this piece 👉 https://betweenlessons.org/plan/new?src=yt-carol". Then the hook line, then #ad and hashtags. (The site tracks `src`.)
 - TikTok/Instagram captions: "Free Day 1 plan 👉 link in bio (betweenlessons.org)" on the first line.
 - (SUPERSEDED by RETENTION RULES: overlay on the final chord, tail <=1.5 s) On-screen end card: "Which grade are you? Free Day 1 plan" + "betweenlessons.org" and a "tap the link" cue. The plan phone UI must appear before the end card (see Promotion rules).
-- Every video asks a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
+- Promo videos ask a grade question ("Which grade are you?") so viewers who play identify themselves; those are the buyers.
 - Tell Michael in the daily message to pin the comment "Free Day 1 plan for this piece 👉 betweenlessons.org/plan/new" on each video (and keep link in bio set); he does this by hand.
 
 ## ANSWER TIME (Michael, 23 Dec: WINS over the 14-19 s cap)
@@ -72,29 +72,28 @@ Hits: Turkish March guess the grade 5.5k (19s, 70.7% stayed), Mountain King EPIC
 
 ## Daily run (fires 7:31pm Europe/Dublin)
 - PRE-BOOKED SLOTS: before scheduling, vidiq_social_post_list for tomorrow; skip any 13:00/16:00/20:00 slot already taken (e.g. 23 Dec 16:00 Carol guess the instrument, postId 1aa2a372-cfb7-4922-96e4-30c9e913a600) and make only the remaining videos. A pre-booked draft whose YOUTUBE destination is still unpublished counts toward the 3-a-day vidIQ YouTube uploads: publish it together with yours (or leave it to its own send_later reminder), never more than 3 uploads a day.
-1. Read history.md. Make 3 NEW videos for TOMORROW, each a different format, none repeating the last 2 days' formats or pieces. Mix (from YouTube data 24 Nov): NO cartoons (last 6 cartoons got 0-24 views each), NO nursery/kids songs (Twinkle 24, Deck 49, Mary 45), NO talking/explainer videos (8-16 views). Use the formats that get 1-4k views: "Grade 1 vs Grade 8 <famous classical/Christmas piece>", "Guess the grade", "<famous piece> but it gets EPIC", "Guess the song: Easy to Impossible". Famous pieces only (Carol of the Bells, Beethoven 5th, Mountain King, Turkish March, Canon, Moonlight, Für Elise, Happy Birthday...). Grade formats are preferred: they attract learners and tie to the product ("Which grade are you? Get a plan for your grade"). UPDATE 27 Nov data: "Guess the grade" is the #1 format (Turkish March 5.1k, 5 comments); daily mix = 2x Guess the grade (gtg; start from cn/jg/hbg but cut tail to <=1.5 s per RETENTION RULES) + 1 other (Max vs Zoe practice cartoon got 1k, "but EPIC"/"gets HARDER" ~900). Avoid tip-style hooks ("don't start at 100%" got 482). Every caption/description asks "Comment your guess A, B, C or D". Hook in first second, payoff before 15 s, short Between Lessons pitch at the end.
+1. Read history.md, brains/ideas.md and DAILY MIX below. Make 3 NEW videos for TOMORROW: 1 promo + 2 originals. Hook in the first second, payoff in the last 3 s.
 2. Render, check sheets, encode.
 3. Upload (releases are blocked for this session type; use the orphan `media` branch, replaced each day so the repo stays small): `rm -rf /tmp/media && mkdir /tmp/media && cd /tmp/media && git init -q -b media && cp <kit>/out/*.mp4 . && git add . && git -c user.name=claude -c user.email=noreply@anthropic.com commit -q -m "media YYYY-MM-DD" && git remote add origin https://github.com/michaelmozart9-ux/BetweenLessons-Videos-.git && git push -q -f origin media`. Then vidiq_video_upload with url `https://raw.githubusercontent.com/michaelmozart9-ux/BetweenLessons-Videos-/media/<file>.mp4` (tested, works) and use the returned uploadId as the draft's video media.
 4. One vidiq_social_post_draft_create per video, YouTube + TikTok only (Instagram main account gets 0 reach; leave it out until Michael says otherwise), publishAt tomorrow 13:00 / 16:00 / 20:00 Europe/Dublin. YouTube needs title. IMPORTANT: put publishAt AND privacyStatus "public" inside the YOUTUBE destination itself (past runs left YouTube with no time, which would post it instantly). vidiq_social_post_draft_create DROPS the YouTube time (happened 3 days in a row), so ALWAYS follow each create with vidiq_social_post_draft_update setting the YOUTUBE destination publishAt + privacyStatus "public", then vidiq_social_post_draft_get to confirm all 3 destinations show scheduledFor. If publishing asks for YouTube verification, send Michael the link and retry after he says done.
 5. Add rows to history.md, commit kit changes + history, push to main.
 6. Right after step 4 checks pass: vidiq_social_post_publish each draft (auto-schedule, no "go"), then vidiq_social_post_status to confirm. Then SendUserMessage + SendUserFile the 3 MP4s to Michael with titles, captions, times and the YouTube links, ending: "Already scheduled. Reply **cancel 1/2/3** to pull one." If he replies cancel N: vidiq_social_post_draft_update with replaceScheduled true for that post.
-7. Style: prefer the bl/ clean-notation formats (dark + gold, Bravura notation, 2D canvas, render_v.mjs): copy hv, dy, nn, nc, ft, rr. Quiz/test formats ("name the X easy → impossible, faster each level", "X at N speeds", "clap along") mixed with "Guess the grade".
+7. Style: see LOOK + HOOK (3D, colour, one headline).
 
-## VIEWS DROP RESPONSE (Michael, 25 Dec: WINS over the older format mix above)
-Data 25 Dec: main channel total still +5.3k views/day (162,899 on 23 Dec -> 173,325 on 25 Dec), but the newest Shorts flopped: 13:00 slot 17 / 11 / 137 views (23-25 Dec), guess-the-grade avg 751 vs 1,330 for other formats (8 carol gtg in 9 days). Best last 9 days: Jingle Bells wrong note 4.4k, Beethoven 5th 1,000 pianos 2.3k, guess the instrument 1.9k, Mountain King speeds 1.8k, Queen of the Night 1.8k. Practice self-tests fell 5.2k -> 4.8k -> 2.5k -> 1.5k -> 567 (24 Dec, 1 day old) as hand-reach was copied. Cause is NOT proven (age, slot, repeats are all guesses).
-- 13:00 slot: no carol/guess-the-grade there. Put a proven non-gtg format (wrong note, 1->1000, instrument, speeds, sing) or skip the slot.
-- Guess-the-grade: max 1 a day, a NEW piece (carols are over after 25 Dec), never two in a row.
-- Main channel mix: 2 of the last-9-days winners (above) + 1 new idea that passes brains.
-- Practice channel: no more copies of the hand-reach self-test. Max 1 self-test per 3 days, other days product-led/sales; Practice + main must not share a format on the same day.
-- Log views at 24 h and 48 h per video in history.md (same-age comparison); the 2-day review compares same age only.
-- Before each batch read the top-flop retention/traffic source in Studio when Michael sends it (11-view Greensleeves, 17-view First Noel); until then treat the flop cause as unknown.
+## DAILY MIX (Michael, 28 Dec: replaces every older format mix)
+Main channel, every day: **1 purely promotional video + 2 normal videos.**
+- PROMO (1 a day): the whole video sells Between Lessons, start to finish. Still needs a real hook, 3D look and a story: one real problem -> the real product solves it on screen -> "free Day 1 plan: tap our name". Real product facts only, #ad, no invented users or results. Change the problem and the story every day.
+- NORMAL (2 a day): ORIGINAL ideas from brains/ideas.md (or a new one just as original). Michael: "not just same format over and over but with different songs". Old format + new song is NOT allowed: no Grade 1 vs 8, guess the grade, N speeds, 1 -> 1,000 pianos, who-wrote-this or guess-the-X unless Michael asks. A normal video is made for views: only the small end line sells ("free Day 1 plan: tap our name").
+- No format twice within 14 days on either channel. Never leave a slot to a repeat: if an idea fails, take the next one in brains/ideas.md.
+- Characters, story and voiceover (am_puck) are allowed when the idea needs them (the monkey video, kit/mon, is the quality bar). Nursery songs stay out.
+- Promo goes at 16:00, normal videos at 13:00 and 20:00 (test; compare same-age views after a week).
 
 ## LOOK + HOOK (Michael, 25 Dec 22:45: WINS over "prefer bl/" in Daily run step 7 and over every "easy -> impossible" default)
 Michael: the flat dark 2D Shorts "look cheap", "looks like school", "no payoff, no hook, nothing", "same format over and over". Data: guess the grade in 3D falling notes (17-19 Dec) 1,066 / 2,357 / 1,926 vs flat 2D (20-25 Dec) 31 / 473 / 743 / 17 / 11 / 137. Small sample, order/effects/pacing changed too, so not proof.
 - Any video that PLAYS a piece: 3D falling notes, engine kit/f3/ (copy cdh/ or tmh10/: colour stage per section, one bright colour + one 3D glove per hand, one headline + one big number, nothing else). Physical tests (reach, clap) may use another look when it helps ("falling notes when you think it necessary").
 - No dark plain backgrounds. References: Bandroom ideas + MrBeast hooks.
 - HOOK: frame 0 = the wildest second of the video + ONE question with a stake ("Can 10 hands play 1 piano?"). The question is answered only in the last 3 s.
-- Do not reuse a format within 4 days. "Easy -> impossible" and guess the grade: max 1 a week each. Idea he likes: Beethoven's 5th 1 -> 1,000 pianos (liked the idea, not the execution).
+- Do not reuse a format within 4 days. Idea he likes: Beethoven's 5th 1 -> 1,000 pianos (liked the idea, not the execution).
 - 3 Shorts a day, each made as if it were the only one.
 
 ## LONG VIDEOS LOOK (Michael, 26 Dec: "less for kids and more for adults")

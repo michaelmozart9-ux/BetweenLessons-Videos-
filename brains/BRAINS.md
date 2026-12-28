@@ -15,7 +15,7 @@ One session plays all four roles in turn (cheaper than separate agents). Write e
 - Never call paid vidIQ tools (outliers, channel_analytics, user_videos, tiktok/instagram analytics) unless Michael says so.
 
 ## HITS & FLOPS (Michael, 20 Dec)
-Read brains/hits-and-flops.md before any idea. Each run: for every video now 48 h+ old, log it as HIT (5k+), FLOP (<200 YT / <150 IG) or neither; write WHY for hits and flops; a format that flops twice goes to SCRAPPED. Planner must build at least 1 idea a day on a HIT mechanism (new topic); Michael brain kills anything in SCRAPPED.
+Read brains/hits-and-flops.md before any idea. Each run: for every video now 48 h+ old, log it as HIT (5k+), FLOP (<200 YT / <150 IG) or neither; write WHY for hits and flops; a format that flops twice goes to SCRAPPED. Hits show WHY people watch (stake, surprise, payoff); do not clone their format (Michael, 28 Dec). Michael brain kills anything in SCRAPPED.
 
 ## SCOUT (works alongside Michael)
 Finds brand-new ideas from OTHER channels, like "halving a note" came from Bandroom.
@@ -46,7 +46,7 @@ Scores each idea /10.
 ## LOOP
 Planner → Scout check → Michael → Planner fixes → Judge. Up to 3 rounds. Stop early when every idea is 8+ or dead.
 - 2-day review: send 7+ ideas that scored 8+ (2+ wild). If fewer than 7 pass after 3 rounds, send the ones that passed + one line each on why the others failed. Nothing is changed until Michael replies go.
-- Daily videos (LIGHT): 1 round normally. If an idea is still looping after 3 rounds, the Judge decides: post it if it is 7+ and nothing better exists, else scrap it. If no idea reaches 8, use a proven format (Guess the grade new piece, speeds "where do you drop out?", EPIC, curiosity experiment), still checked against the 14-day repeat rule.
+- Daily videos (LIGHT): 1 round normally. If an idea is still looping after 3 rounds, the Judge decides: post it if it is 7+ and nothing better exists, else scrap it. If no idea reaches 8, take the next unused one in brains/ideas.md. NEVER fall back to an old format with a new song (Michael, 28 Dec).
 
 ## LEARNING
 Every run, fill in the "actual" column of brains/predictions.md for ideas that are now 48 h+ old. Note in one line which brain was wrong and why, and adjust: if the Judge over-predicts a format 3 times, cut its score.

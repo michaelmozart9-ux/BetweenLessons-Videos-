@@ -1,0 +1,25 @@
+# Original idea bank (Michael, 28 Dec: "These are good ideas, this is how I want you to start thinking")
+The bar: each idea has its OWN mechanism. "Old format + new song" is not an idea. When one is made, mark it USED with date + folder. When fewer than 8 are left, add new ones of this kind (strange true stories, what-ifs, brain tricks, characters, games). Every fact must be checked with a source BEFORE building; if it is only a legend, say so on screen or drop it.
+
+| # | Idea | Payoff | Check first | Status |
+|---|---|---|---|---|
+| 1 | The pianist who faked a whole concert (Gottschalk, San Francisco 1865) | tuner removed the piano's insides, he never made a sound | wpr.org/culture/desperate-measures | |
+| 2 | The kid who stole the Pope's music (Mozart 14, Allegri Miserere) | writes it down from memory | the "ban" is probably exaggerated (classical-music.com/articles/musical-curses) | |
+| 3 | This song ends in the year 2640 (Halberstadt organ) | it is playing right now | dates; Cage's music is copyrighted, do not play it | |
+| 4 | An orchestra quits on stage (Haydn, Farewell) | players leave until it is nearly silent | reason for the protest | |
+| 5 | Moonlight Sonata on the actual Moon | Earth, Venus, Mars, Moon = silence | how each atmosphere changes sound; label simulation | |
+| 6 | A piano falls from space | the last note on impact | terminal speed, Doppler | |
+| 7 | Every human presses one key | that piano reaches about halfway to the Moon | population x 23.5 mm | |
+| 8 | Each key doubles the rice | by key 88 it outweighs the oceans | 2^87 grains x grain mass vs ocean mass | |
+| 9 | The piano's frame vanishes | about 20 tonnes of string tension lets go | tension source | |
+| 10 | One key knocks over a skyscraper | dominoes, each 1.5x bigger | number of dominoes | |
+| 11 | This note rises forever | Shepard tone, it never gets higher | | |
+| 12 | You'll hear notes that aren't there | brain fills gaps hidden by noise | must work on phone speakers; test on the encoded file | |
+| 13 | How old are your ears? | note climbs until you can't hear it | YouTube cuts the very top; not a medical test | |
+| 14 | The key nobody ever plays | key 88 waits all concert for its one note | | |
+| 15 | The left hand goes on strike | the song falls apart, then it comes back | | |
+| 16 | One wrong note is a virus | infects more keys on every repeat | | |
+| 17 | Day 1 you plays a duet with Day 42 you | PROMO; label "Illustration" | | |
+| 18 | Can the ball escape 88 keys? | every bounce plays a note and breaks a key | real simulation, real result | |
+| 19 | Why does this piano have 9 secret black keys? | Bosendorfer Imperial, 97 keys | key count | |
+| 20 | The comments write a song | top comment picks the next note, every day | needs a daily comment read | |
