@@ -176,3 +176,8 @@
 **17 Dec 08:05 UTC:** YouTube uploads done: hm E2QG73wqw3M (13:00), spf boPGKANqBhw (16:00), bh 7PN8A3kRgmQ (20:00). vidIQ had dropped all 3 YouTube times again overnight. Always re-check and re-set publishAt right before a delayed YouTube publish.
 **28 Dec 08:25 UTC:** monkey video (mon, c7396daf) YouTube upload submitted 08:03 with publishAt 16:00 + public (time had been dropped again, re-set first); still retrying on rateLimitExceeded (6 tries), re-check 09:05. TikTok 7724076985407868193 live since 27 Dec 20:04: 230 views at 10 h. TikTok last 6 posts all 213-260 views whatever the video.
 **28 Dec 09:06 UTC:** monkey video (mon) YouTube uploaded 08:36 after 7 tries: PEfbqIBxpvc, private with publish time 28 Dec 16:00 UTC (checked).
+
+## 2026-12-28 (videos for 29 Dec)
+**Fresh data (28 Dec ~19:40 UTC):** main YT 191,481 views / 89 subs / 157 videos (free vidIQ) = +9,146 since 27 Dec 19:35. Per-video: NO DATA (credits). Nothing pre-booked for 29 Dec. Scout: free WebSearch, nothing dated + decision-useful.
+**Made (Judge):** tk1k Toccata 1 → 1,000 pianos 8.5 (13:00) · mlg Moonlight G1 → G8 8 (16:00) · wwt Who wrote this? #3 is a trap 8 (20:00). Killed: Für Elise in 7 octaves (same mechanism as tk1k), classical fewer-notes quiz (guess-the-piece fatigue). Details in predictions.md.
+**Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube blocked by vidIQ 3-a-day limit (resets 29 Dec 08:00 UTC) → send_later 08:03 UTC publishes the 3 YouTube destinations. postIds 9e0b7fb3 / 3c1bc063 / 97560161.
