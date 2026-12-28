@@ -88,6 +88,14 @@ Main channel, every day: **1 purely promotional video + 2 normal videos.**
 - Characters, story and voiceover (am_puck) are allowed when the idea needs them (the monkey video, kit/mon, is the quality bar). Nursery songs stay out.
 - Promo goes at 16:00, normal videos at 13:00 and 20:00 (test; compare same-age views after a week).
 
+## PRACTICE CHANNEL = ALL PROMO (Michael, 28 Dec: replaces "new concepts" as this channel's job)
+Every Practice video (2 a day) has 2 parts:
+1. FORMAT first (about 14-17 s): a real, fun format that hooks on its own. Best here by data: the viewer DOES something with their hands (hand reach 25k, clap along 7.0k / 5.3k). No product talk or plan card in this part. It must show a problem that Between Lessons really solves. DAILY MIX's ban on "old format + new song" and the 14-day rule apply.
+2. PITCH last (about 6-7 s): voice **am_puck** (kit/tts) says why Between Lessons is a good fix for exactly THAT problem, one real feature, then "Day one is free. Just tap our name." Use kit/pitch/ (pitch.py + pitch.js; examples cco/, pcs/): captions + phone with the plan, marked "example". Write new words for every video, tied to its format; never the same pitch twice.
+- Whole video <= 24.5 s. This wins over "product tail max 1.5 s" and "talking videos are scrapped" for the Practice channel only.
+- Real product facts only, #ad, no invented users or results.
+- TEST: after 7 days compare views and visits (src=yt2-*) with 20-28 Dec. If views fall by more than half, shorten the pitch to ~3.5 s and tell Michael.
+
 ## LOOK + HOOK (Michael, 25 Dec 22:45: WINS over "prefer bl/" in Daily run step 7 and over every "easy -> impossible" default)
 Michael: the flat dark 2D Shorts "look cheap", "looks like school", "no payoff, no hook, nothing", "same format over and over". Data: guess the grade in 3D falling notes (17-19 Dec) 1,066 / 2,357 / 1,926 vs flat 2D (20-25 Dec) 31 / 473 / 743 / 17 / 11 / 137. Small sample, order/effects/pacing changed too, so not proof.
 - Any video that PLAYS a piece: 3D falling notes, engine kit/f3/ (copy cdh/ or tmh10/: colour stage per section, one bright colour + one 3D glove per hand, one headline + one big number, nothing else). Physical tests (reach, clap) may use another look when it helps ("falling notes when you think it necessary").
@@ -104,4 +112,4 @@ No cartoon faces, googly eyes or joke-a-line narration in long videos. Use the c
 
 ## 3 BRAINS + SCOUT (Michael, 15 Dec: WINS over older idea rules)
 Always read and update brains/hits-and-flops.md (study hits 5k+, explain flops <200, scrap formats that flop twice).
-Before choosing ANY video idea (daily runs, both channels) and in the 2-day business review, follow brains/BRAINS.md: fresh data only, Scout (outside channels, free sources), Planner, Michael (brains/michael.md), Judge. An idea needs 8+/10 to be made. Daily runs use the LIGHT loop (1 round; if an idea loops 3 times the Judge decides post or scrap; no 8+ = proven format). Log each made idea's prediction in brains/predictions.md and fill in actuals for 48 h+ old ones. Main channel = growth, Practice channel = new concepts + product sales; they must not copy each other. Buffer now allows 1 Practice YouTube post a day.
+Before choosing ANY video idea (daily runs, both channels) and in the 2-day business review, follow brains/BRAINS.md: fresh data only, Scout (outside channels, free sources), Planner, Michael (brains/michael.md), Judge. An idea needs 8+/10 to be made. Daily runs use the LIGHT loop (1 round; if an idea loops 3 times the Judge decides post or scrap; no 8+ = proven format). Log each made idea's prediction in brains/predictions.md and fill in actuals for 48 h+ old ones. Main channel = growth, Practice channel = all promo (format first, spoken pitch last); they must not copy each other. Buffer now allows 1 Practice YouTube post a day.

@@ -34,7 +34,16 @@ for i, (s, pct, b, n) in enumerate(SES):
 END = round(t, 3); fin = []
 for k, x in enumerate(["C2","C3","G3","C4","E4","G4","C5","E5"]): piano(mix, x, END + k * .03, 1.5, .74); fin.append([round(END + k * .03, 3), P(x), 1.2])
 add(mix, sparkle(), END, .004)
-DUR = round(END + 1.4, 3)
 mix = reverb(mix, wet=.3, dec=.6)
-finish(mix, DUR, HERE, dict(peek=PEEK, peekNotes=PK, s0=S0, n0=n0, wt=round(WT, 3), wrong=P("F#5"), right=P("F5"), stop=STOP, th=round(TH, 3), rv=round(RV, 3), ses=S, end=END, fin=fin))
+# spoken pitch (Practice rule, 28 Dec)
+sys.path.insert(0, os.path.join(HERE, "..", "pitch")); from pitch import pitch
+main = mix; mix = np.zeros(int(16 * SR), np.float32); q = 0
+for b in (0, 1, 2, 3): q, _ = play(q, pat(b) * 2, U100 * .9, .5)
+bed = mix; mix = main
+mix, PI, DUR = pitch(HERE, mix, round(END + .45, 3), [
+    ("Between Lessons gives you a tempo target every session.", "A tempo target|every session", "plan"),
+    ("Too easy? The next session speeds up.", "Too easy?|+5% next time", "tempo"),
+    ("Day one is free. Just tap our name.", "Day 1 is free", "cta")], bed,
+    today="Prelude in C · Week 1 · Day 1", rows=[["Warm-up", "slow broken chords"], ["Main work", "bars 1–4 · hit the tempo target"], ["Run-through", "play it once, no stopping"]], tempo="60%", speed=1.1)
+finish(mix, DUR, HERE, dict(peek=PEEK, peekNotes=PK, s0=S0, n0=n0, wt=round(WT, 3), wrong=P("F#5"), right=P("F5"), stop=STOP, th=round(TH, 3), rv=round(RV, 3), ses=S, end=END, fin=fin, pitch=PI))
 print("ok", DUR, STOP, RV, [x["st"] for x in S], END)

@@ -1,5 +1,6 @@
 // Prelude in C: keep missing the same note? EXAMPLE plan: tempo target per session, too easy = +5% next session.
 import { setup, bg, text, rect, rrect, brand, endCTA, ctx, W, BLUE, INK, GREY, CARD, clamp, ease, back } from "../bl/bl.js";
+import { pitch } from "../pitch/pitch.js";
 import { fxBegin, fxEnd, sparks, keyboard, pulses } from "../bl/fx.js";
 const T = await (await fetch("timing.json")).json();
 await setup();
@@ -48,7 +49,7 @@ window.render = (t) => {
   sparks(t, lvl, notes.filter((n, i) => n.t <= t && i % 8 === 0).slice(-2).map((n) => [n.t, xOf(n.m), 1390]));
   fxEnd(t, lvl, downs);
   if (r >= 0 && on) text("which tempo are you at? comment 👇", W / 2, 1700, { size: 40, weight: 900 });
-  endCTA(clamp((t - T.end) / 0.3), 1660);
   if (on) brand();
+  pitch(ctx, t, T.pitch);
 };
 window.__ready = true;

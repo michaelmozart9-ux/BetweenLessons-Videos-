@@ -1,5 +1,6 @@
 // Can-Can: can you clap BETWEEN the beats? 4 clap lanes over a beat grid, plan card in line 4.
 import { setup, bg, text, rect, rrect, brand, endCTA, ctx, W, BLUE, INK, GREY, CARD, clamp, ease, back } from "../bl/bl.js";
+import { pitch } from "../pitch/pitch.js";
 import { fxBegin, fxEnd, sparks, keyboard, pulses } from "../bl/fx.js";
 const T = await (await fetch("timing.json")).json();
 await setup();
@@ -52,7 +53,7 @@ window.render = (t) => {
       text(s, x + 58, y + 82 + i * 44, { size: 25, weight: i === 1 ? 900 : 700, align: "left", alpha: ap }); });
     text("tempo target 40% · too easy = +5%", x + 26, y + 214, { size: 23, weight: 800, color: GREY, align: "left", alpha: ap }); ctx.restore(); }
   if (!done) text("which line breaks you? 1–4 👇", W / 2, 1255, { size: 44, weight: 900 });
-  endCTA(clamp((t - T.end) / 0.3), 1700);
   if (!done) brand();
+  pitch(ctx, t, T.pitch);
 };
 window.__ready = true;

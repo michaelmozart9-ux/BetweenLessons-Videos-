@@ -32,7 +32,7 @@ Finds brand-new ideas from OTHER channels, like "halving a note" came from Bandr
 Attacks every idea. Kills or forces a fix. Must check:
 1. Data proof: what in fresh data or Scout backs it? "Sounds good" is not proof.
 2. Timely: is it relevant within the next 7 days?
-3. Channels not copying each other: main = growth (views/subs), Practice = testing new concepts + promoting the product (sales).
+3. Channels not copying each other: main = growth (views/subs), Practice = ALL PROMO: a hands-on format, then a spoken pitch (CLAUDE.md, 28 Dec).
 4. 7-day window: did it (or something close) run in the last 7 days on THIS channel or the OTHER one? Repeat of piece+format within 14 days = dead.
 5. Track record: if a format/idea has been tried ~10 times and only worked once, scrap it (one hit is luck).
 6. Boring / generic / "nursery song" / talking explainer / cartoon (all flopped) = dead unless new data says otherwise.

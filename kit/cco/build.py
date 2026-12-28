@@ -52,7 +52,14 @@ END = t
 fin = []
 for k, n in enumerate(["C2", "C3", "G3", "C4", "E4", "G4", "C5"]): piano(mix, n, END + k * .02, 1.6, .8); fin.append([round(END + k * .02, 3), P(n), 1.2])
 add(mix, CL, END, .34); add(mix, boom(1.0), END, .015)
-DUR = round(END + 1.45, 3)
 mix = reverb(mix, wet=.18, dec=.4)
-finish(mix, DUR, HERE, dict(levels=S, peek=PEEK, end=round(END, 3), fin=fin))
+# spoken pitch (Practice rule, 28 Dec)
+sys.path.insert(0, os.path.join(HERE, "..", "pitch")); from pitch import pitch
+main = mix; mix = np.zeros(int(16 * SR), np.float32); tune(0, .5, 0); tune(4, .5, 1); tune(8, .5, 0); bed = mix; mix = main
+mix, PI, DUR = pitch(HERE, mix, round(END + .45, 3), [
+    ("Got stuck? You need a plan.", "Got stuck?|You need a plan", "plan"),
+    ("Between Lessons tells you exactly what to practise, every session.", "Exactly what|to practise", "tempo"),
+    ("Day one is free. Just tap our name.", "Day 1 is free", "cta")], bed,
+    today="Can-Can · Week 1 · Day 1", rows=[["Warm-up", "clap the off-beats"], ["Main work", "right hand · built-in metronome"], ["Run-through", "play it once, no stopping"]], tempo="40%")
+finish(mix, DUR, HERE, dict(levels=S, peek=PEEK, end=round(END, 3), fin=fin, pitch=PI))
 print("ok", DUR, [x["st"] for x in S], END)
