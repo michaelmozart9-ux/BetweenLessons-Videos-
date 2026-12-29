@@ -7,9 +7,9 @@ The bar: each idea has its OWN mechanism. "Old format + new song" is not an idea
 | 2 | The kid who stole the Pope's music (Mozart 14, Allegri Miserere) | writes it down from memory | the "ban" is probably exaggerated (classical-music.com/articles/musical-curses) | |
 | 3 | This song ends in the year 2640 (Halberstadt organ) | it is playing right now | dates; Cage's music is copyrighted, do not play it | |
 | 4 | An orchestra quits on stage (Haydn, Farewell) | players leave until it is nearly silent | reason for the protest | |
-| 5 | Moonlight Sonata on the actual Moon | Earth, Venus, Mars, Moon = silence | how each atmosphere changes sound; label simulation | |
+| 5 | Moonlight Sonata on the actual Moon | Earth, Venus, Mars, Moon = silence | how each atmosphere changes sound; label simulation | USED 30 Dec (mos): Earth → Everest → Mars → Moon; Venus dropped (no source for how a piano sounds there) |
 | 6 | A piano falls from space | the last note on impact | terminal speed, Doppler | |
-| 7 | Every human presses one key | that piano reaches about halfway to the Moon | population x 23.5 mm | |
+| 7 | Every human presses one key | that piano reaches about halfway to the Moon | population x 23.5 mm | USED 30 Dec (hum): 8.24 bn (PRB 2026) × 23.5 mm = 193,640 km |
 | 8 | Each key doubles the rice | by key 88 it outweighs the oceans | 2^87 grains x grain mass vs ocean mass | |
 | 9 | The piano's frame vanishes | about 20 tonnes of string tension lets go | tension source | |
 | 10 | One key knocks over a skyscraper | dominoes, each 1.5x bigger | number of dominoes | |

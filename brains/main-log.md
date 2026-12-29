@@ -183,3 +183,9 @@
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube blocked by vidIQ 3-a-day limit (resets 29 Dec 08:00 UTC) → send_later 08:03 UTC publishes the 3 YouTube destinations. postIds 9e0b7fb3 / 3c1bc063 / 97560161.
 **29 Dec 08:15 UTC:** YouTube times dropped again overnight (re-set first). Uploaded: tk1k 1L1K6nhxweY (13:00), wwc mA8VA9BPswk (20:00). mlg (16:00) still retrying on YouTube rateLimitExceeded (4 tries), re-check 09:00.
 **29 Dec 09:21 UTC:** mlg YouTube uploaded after 8 tries: SKMrCxgKOk4 (16:00).
+
+## 2026-12-29 (videos for 30 Dec)
+**Fresh data (29 Dec ~19:40 UTC):** main YT 200,225 views / 90 subs / 160 videos (free vidIQ) = +8,744 since 28 Dec 19:40. Per-video: NO DATA (credits). Nothing pre-booked for 30 Dec. Scout: free WebSearch, nothing dated + decision-useful.
+**Made (Judge):** hum every human 1 piano key → halfway to the Moon 8.5 (13:00) · fe8 PROMO Für Elise "why can you only play the start?" 8 (16:00) · mos Moonlight Sonata on the actual Moon 8.5 (20:00). Killed: #8 rice doubling (2nd maths video same day), #17 Day 1 vs Day 42 (too close to Practice cdv). Details in predictions.md.
+**Facts:** PRB 2026 data sheet 8.24 bn; 23.5 mm white key; JPL Perseverance article (Mars very quiet, high tones carry hardly at all; no dB figure, so the video says "quieter", labelled simulation).
+**Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube blocked by vidIQ 3-a-day limit (resets 30 Dec 08:00 UTC) → send_later 08:03 UTC publishes the 3 YouTube destinations. postIds a6939f15 / 2a38d50d / e536a300.
