@@ -31,3 +31,6 @@ Every daily run and every 2-day review READS this first and UPDATES it after che
 - Fixed 1/3/5/8 guess-the-grade order
 - 25 Dec flops: main 13:00 slot Shorts 17 / 11 / 137 views (First Noel, Greensleeves, Wenceslas), Hark 31 (20 Dec); guess-the-grade avg 751 vs 1,330 other formats; 8 carol gtg in 9 days (repeat fatigue is a guess, not proven)
 - 25 Dec Practice self-test decay: clap 5.2k, ring 4.8k, finger numbers 2.5k, crossed hands 1.5k, hand jump 567 (1 day old); copies of the hand-reach mechanism lose reach (guess)
+
+## WEBSITE FUNNEL (29 Dec): "plan saving is broken" (H1) looks WRONG
+Lovable checked the code, database and live request log: 3 plans were generated on live in December (9, 11, 13 Dec) and all 3 saved. In the last 7 days /plan/new had 72 visits and 0 finished the questions (many visits may be bots). A guest plan made in the preview saved fine. So the problem to work on is people not finishing the questionnaire, not saving. Not yet confirmed on a real phone on the live site.
