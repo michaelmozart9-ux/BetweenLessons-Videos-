@@ -169,3 +169,16 @@
 | 2026-12-28 | mlg Moonlight Sonata: Grade 1 → Grade 8, 3D (G1 vs G8 mechanism; 16:00) | main | GROWTH | 8 | 1.5–3k YT 48h, 3+ grade comments | | |
 | 2026-12-28 | wwc Who wrote this? #3 is a trap (Petzold), 3D (guess-the-song + myth-bust; 20:00) | main | GROWTH | 8 | 2–4k YT 48h, 5+ A/B/C/D comments | | |
 | 2026-12-28 | 48 h ACTUALS main (26–27 Dec rows mkw/rsc/slw/mon) | main | — | — | — | NO DATA per video (5 credits, H2 not approved); channel +9,146/24 h (best day logged) | unjudgeable (12th run) |
+
+### 29 Dec BUSINESS REVIEW (full loop, 2 rounds) — see brains/reviews/2026-12-29.md
+| 2026-12-29 | 48 h ACTUALS Practice (wlh / p43 / cdv / lho) | Practice | — | — | — | wlh 2,931 YT at 45 h (pred 1.5–3k: Judge right); p43 2,968 at 69 h (pred 3–6k: Judge over, 5th self-test); cdv IG 87 at 20 h (Judge over on product IG); lho 2,229 YT at 21 h (on track) / IG 184 | product-led IG capped at 7 |
+| 2026-12-29 | 48 h ACTUALS main (mkw/rsc/slw/mon/bbs/spc) | main | — | — | — | NO DATA per video (5 credits); channel +13,838/48 h, subs 90 | unjudgeable (13th run) |
+| 2026-12-29 | 27 Dec review status | — | — | — | — | H1 half done (code says saving works; no live phone test; still 0 plans), H2 not approved, H3 DONE (IG reconnected 28 Dec), H4–H6 not built yet (31 Dec / 1 Jan), H7 not built, H8 = cdv IG 87 views | |
+| 2026-12-29 | R1 live phone till test + 5 funnel events on /plan/new + bot filter | website | SALES | 9.5 | first real drop-off point known in 48 h; 1 stranger plan in 7 days | | |
+| 2026-12-29 | R2 vidiq_channel_videos once (5 credits) | process | DECISIONS | 9 | every main row 26–29 Dec judged | | |
+| 2026-12-29 | R3 instant Day 1 first, 2 questions after (src=…-instant) | website | SALES | 8.5 | 3× the 7-day form completions of the control src | | |
+| 2026-12-29 | R4 WILD Moonlight Sonata on the actual Moon (Earth → Mars → Venus → Moon = silence, simulation) | main | GROWTH | 8.5 | 2–5k YT 48h | | |
+| 2026-12-29 | R5 8 billion people press one key each: how long is the piano? (≈ halfway to the Moon) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ guess comments | | |
+| 2026-12-29 | R6 WILD comment your piece → reply Short showing its real Day 1 | Practice | SALES | 8 | 5+ piece comments on the ask video, 3+ visits src=yt2-reply in 7 d | | |
+| 2026-12-29 | R7 exam in 7 weeks? ABRSM spring (page /exam + Practice video, 4–5 Jan) | website + Practice | SALES | 8 | 10+ visits src=*-exam, 1 plan in 7 d | | |
+| 2026-12-29 | R8 thumb-under scale test, easy → impossible (Practice, 4 Jan) | Practice YT+IG | GROWTH | 8 (self-test cut applied) | 2.5–4k YT 48h, IG 1,000+ | | |
