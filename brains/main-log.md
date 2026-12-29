@@ -182,3 +182,4 @@
 **Made (Judge):** tk1k Toccata 1 → 1,000 pianos 8.5 (13:00) · mlg Moonlight G1 → G8 8 (16:00) · wwc Who wrote this? #3 is a trap 8 (20:00). Killed: Für Elise in 7 octaves (same mechanism as tk1k), classical fewer-notes quiz (guess-the-piece fatigue). Details in predictions.md.
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube blocked by vidIQ 3-a-day limit (resets 29 Dec 08:00 UTC) → send_later 08:03 UTC publishes the 3 YouTube destinations. postIds 9e0b7fb3 / 3c1bc063 / 97560161.
 **29 Dec 08:15 UTC:** YouTube times dropped again overnight (re-set first). Uploaded: tk1k 1L1K6nhxweY (13:00), wwc mA8VA9BPswk (20:00). mlg (16:00) still retrying on YouTube rateLimitExceeded (4 tries), re-check 09:00.
+**29 Dec 09:21 UTC:** mlg YouTube uploaded after 8 tries: SKMrCxgKOk4 (16:00).
