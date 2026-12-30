@@ -189,3 +189,4 @@
 **Made (Judge):** hum every human 1 piano key → halfway to the Moon 8.5 (13:00) · fe8 PROMO Für Elise "why can you only play the start?" 8 (16:00) · mos Moonlight Sonata on the actual Moon 8.5 (20:00). Killed: #8 rice doubling (2nd maths video same day), #17 Day 1 vs Day 42 (too close to Practice cdv). Details in predictions.md.
 **Facts:** PRB 2026 data sheet 8.24 bn; 23.5 mm white key; JPL Perseverance article (Mars very quiet, high tones carry hardly at all; no dB figure, so the video says "quieter", labelled simulation).
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube blocked by vidIQ 3-a-day limit (resets 30 Dec 08:00 UTC) → send_later 08:03 UTC publishes the 3 YouTube destinations. postIds a6939f15 / 2a38d50d / e536a300.
+**30 Dec 08:52 UTC:** YouTube times dropped again overnight (re-set first). All 3 uploaded after rate-limit retries: hum yad8PdmMo7I (13:00), fe8 kX75K1DFh-M (16:00), mos mowR3y2HOkw (20:00).
