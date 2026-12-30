@@ -13,13 +13,17 @@ The bar: each idea has its OWN mechanism. "Old format + new song" is not an idea
 | 8 | Each key doubles the rice | by key 88 it outweighs the oceans | 2^87 grains x grain mass vs ocean mass | |
 | 9 | The piano's frame vanishes | about 20 tonnes of string tension lets go | tension source | |
 | 10 | One key knocks over a skyscraper | dominoes, each 1.5x bigger | number of dominoes | |
-| 11 | This note rises forever | Shepard tone, it never gets higher | | |
+| 11 | This note rises forever | Shepard tone, it never gets higher | | USED 31 Dec (shp): 24 Shepard steps on piano samples, step 25 = step 1; source Shepard 1964 JASA (Wikipedia Pitch circularity) |
 | 12 | You'll hear notes that aren't there | brain fills gaps hidden by noise | must work on phone speakers; test on the encoded file | |
 | 13 | How old are your ears? | note climbs until you can't hear it | YouTube cuts the very top; not a medical test | |
 | 14 | The key nobody ever plays | key 88 waits all concert for its one note | | |
 | 15 | The left hand goes on strike | the song falls apart, then it comes back | | |
 | 16 | One wrong note is a virus | infects more keys on every repeat | | |
 | 17 | Day 1 you plays a duet with Day 42 you | PROMO; label "Illustration" | | |
-| 18 | Can the ball escape 88 keys? | every bounce plays a note and breaks a key | real simulation, real result | |
+
+| 18 | Can the ball escape 88 keys? | every bounce plays a note and breaks a key | real simulation, real result | USED 31 Dec (bal): kit/bal/sim.py, escaped after 50 bounces, 38 keys left; gap must fit the whole ball |
 | 19 | Why does this piano have 9 secret black keys? | Bosendorfer Imperial, 97 keys | key count | |
 | 20 | The comments write a song | top comment picks the next note, every day | needs a daily comment read | |
+| 21 | WILD Haydn's Farewell on piano: the hands "leave" one by one until 1 finger is left | the prince took the hint (1772) | need checked score notes of the finale | |
+| 22 | Drop 88 keys like dominoes, each 1.5× bigger | key 30 knocks over the Burj Khalifa (828 m) | Whitehead 1983 domino amplification ~1.5× | |
+| 23 | The organ that plays until 2640 (Halberstadt) | it changed chord on 5 Aug 2026 | Cage is copyrighted: show the story, never play it (euronews 5 Aug 2026) | |

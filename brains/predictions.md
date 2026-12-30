@@ -207,3 +207,9 @@
 | 2026-12-30 | phr Pat your head, rub your tummy to Auld Lang Syne: make it to midnight? (PRACTICE, pitch: too hard = next session −5%) | Practice YT+IG | SALES+GROWTH | 8.3 | 2.5–4k YT 48h, 3+ level comments; IG 300+; 1+ visit src=yt2-pat-rub in 7 d | | |
 | 2026-12-30 | tum Thumb-under scale test → Mozart K.545 runs (PRACTICE, pitch: warm-up + too easy +5%) | Practice IG | SALES+GROWTH | 8 | IG 250+ at 48 h | | |
 | 2026-12-30 | 48 h ACTUALS Practice | Practice | — | — | — | lho 2,229 YT at 21 h (no fresher YT metrics in Buffer since 29 Dec 15:28) / IG 185 at 49 h (Judge: no IG pred); cco IG 119 at 25 h; pcs IG 48 at 24 h (product IG flops again); sil YT never posted (draft) → unjudgeable; mph IG not yet sent | YT metrics stale: Buffer refreshes YouTube ~1×/day |
+
+### 30 Dec MAIN run (LIGHT loop, videos for 31 Dec) — see brains/main-log.md
+| 2026-12-30 | bal Can the ball escape 88 piano keys? real sim, Mountain King (idea #18; 13:00) | main | GROWTH | 8.5 | 2–5k YT 48h, 5+ YES/NO comments | | |
+| 2026-12-30 | nyd PROMO Piano in 2027? Tomorrow is Day 1 (Gymnopédie, random notes → today's plan; 16:00) | main | SALES | 8 | 1–2k YT 48h, 2+ visits src=yt-day1-2027 in 7 d | | |
+| 2026-12-30 | shp This note goes UP forever… Shepard tone (idea #11; 20:00) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ A/B/C comments | | |
+| 2026-12-30 | 48 h ACTUALS main (28 Dec mon/bbs/spc, 29 Dec tk1k/mlg/wwc ~31–36 h) | main | — | — | — | NO DATA per video (5 credits); channel +6,186/24 h (down from +8.7k) | unjudgeable (15th run) |
