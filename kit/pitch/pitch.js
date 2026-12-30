@@ -22,7 +22,7 @@ export function pitch(ctx, t, P) {
     tx(q[0], x + 80, y + 34, 32, "#12233f", 900, "left"); tx(q[1], x + 80, y + 70, 26, "#5b6676", 700, "left"); });
   const ty = py + 672, hot = L.view === "tempo", z = hot ? 1 + .04 * Math.sin(lt * 9) : 1; ctx.save(); ctx.translate(W / 2, ty + 60); ctx.scale(z, z); ctx.translate(-W / 2, -ty - 60);
   rr(x - 12, ty, pw - 100, 120, 26, hot ? "#22a559" : "#12233f"); tx("Tempo target", x + 18, ty + 60, 32, "#fff", 800, "left"); tx(P.tempo, r - 8, ty + 60, 54, "#fff", 900, "right"); ctx.restore();
-  const by = py + 816; rr(x - 12, by, 280, 92, 46, "#e6ebf2"); tx("too hard −5%", x + 128, by + 47, 28, "#5b6676", 900); const tap = hot && lt > .9; rr(x + 288, by, 280, 92, 46, tap ? "#ffb52e" : "#e6ebf2"); tx("too easy +5%", x + 428, by + 47, 28, tap ? "#12233f" : "#5b6676", 900);
+  const by = py + 816, tap = hot && lt > .9, th = P.tap === "hard"; rr(x - 12, by, 280, 92, 46, tap && th ? "#ffb52e" : "#e6ebf2"); tx("too hard −5%", x + 128, by + 47, 28, tap && th ? "#12233f" : "#5b6676", 900); rr(x + 288, by, 280, 92, 46, tap && !th ? "#ffb52e" : "#e6ebf2"); tx("too easy +5%", x + 428, by + 47, 28, tap && !th ? "#12233f" : "#5b6676", 900);
   ctx.restore();
   // CTA
   const c = cta ? B(lt / .35) : 0; if (c > 0) { const b = 1 + .03 * Math.sin(t * 8); ctx.save(); ctx.translate(W / 2, 1585); ctx.scale(c * b, c * b); ctx.shadowColor = "rgba(18,35,63,.4)"; ctx.shadowBlur = 40; rr(-440, -105, 880, 210, 60, "#ff4d5e"); ctx.shadowColor = "transparent"; tx("FREE Day 1 · no card", 0, -42, 60, "#fff"); tx("tap our name 👇", 0, 42, 56, "#fff"); ctx.restore(); }
