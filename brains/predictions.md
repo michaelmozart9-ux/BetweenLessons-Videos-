@@ -213,3 +213,16 @@
 | 2026-12-30 | nyd PROMO Piano in 2027? Tomorrow is Day 1 (Gymnopédie, random notes → today's plan; 16:00) | main | SALES | 8 | 1–2k YT 48h, 2+ visits src=yt-day1-2027 in 7 d | | |
 | 2026-12-30 | shp This note goes UP forever… Shepard tone (idea #11; 20:00) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ A/B/C comments | | |
 | 2026-12-30 | 48 h ACTUALS main (28 Dec mon/bbs/spc, 29 Dec tk1k/mlg/wwc ~31–36 h) | main | — | — | — | NO DATA per video (5 credits); channel +6,186/24 h (down from +8.7k) | unjudgeable (15th run) |
+
+### 31 Dec BUSINESS REVIEW (full loop, 2 rounds) — see brains/reviews/2026-12-31.md
+| 2026-12-31 | 48 h ACTUALS Practice (cco / pcs / sil / mph) | Practice | — | — | — | cco IG 120 (pred 1,000+), pcs IG 63 + 0 visits, sil IG 130 (pred 800+), mph IG 132 (pred 900+); sil/cco YT never posted | Judge + Planner wrong: IG account reach fell ~90% after 28 Dec reconnect, all formats |
+| 2026-12-31 | 48 h ACTUALS main (tk1k/mlg/wwc/hum/fe8/mos) | main | — | — | — | NO DATA per video; channel +13,998/48 h, subs 92; fe8 src visits 0 (youtube.com 0 in 48 h) | unjudgeable (16th run) |
+| 2026-12-31 | 1 Funnel fix: live phone test + 5 events + instant Day 1 | website | SALES | 9.5 | first real drop-off known in 48 h; 1 stranger plan in 7 d | | |
+| 2026-12-31 | 2 Practice YT back online | Practice | GROWTH | 9 | 1 Practice YT post/day again, ~2.5k each | | |
+| 2026-12-31 | 3 Per-video read once (10 credits) | process | DECISIONS | 9 | every main row 28–31 Dec judged | | |
+| 2026-12-31 | 4 Four Seasons: your 2027 intro song by birth season | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ season comments | | |
+| 2026-12-31 | 5 Radetzky March clap-along (1 Jan) | Practice | GROWTH+SALES | 8.5 | 3–5k YT 48h if YT is back | | |
+| 2026-12-31 | 6 WILD 14 piece pages, real Day 1 instantly | website | SALES | 8.5 | 2+ plans from piece pages in 7 d | | |
+| 2026-12-31 | 7 WILD This piano refuses to play Für Elise | main | GROWTH | 8 | 2–5k YT 48h | | |
+| 2026-12-31 | 8 WILD long Practice with me: Day 1 of Für Elise | main long | SALES | 8 | 5+ visits src=yt-pwm in 7 d | | |
+| 2026-12-31 | 9 Practice IG 1/day for 3 days | Practice IG | GROWTH | 8 | 1 post 500+ at 48 h | | |

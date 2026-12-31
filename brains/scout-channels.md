@@ -20,3 +20,6 @@
 - 25 Dec 2026: virlo.ai/trends/2026-12 (snapshot 25 Dec): only New Year trend = "What's Your Wish for 2027?"; no piano/quiz trend. vidiq.com free pages @piano_in_the_wild (copy 7 Dec: "nobody can guess bro's next move" 2.7M, 23 Oct) and @musicalbasics (copy 5 Dec, median 3.5k, games-from-practice long videos) readable.
 
 - 25 Dec 2026: vidiq.com free page @piano_in_the_wild (copy 8 Dec, 24k subs, median Short 12 s): "it's only plastic bags" 8.24M, "nobody can guess bro's next move" 2.70M, "There's ALWAYS That One Weak Spot" 1.85M, "0% survival rate" 549k, "we're all equal - we just have different speed" 110k. Mechanism: a story/character/disaster title, not a lesson. Its "AMAZING piano challenge" got only 1.6k.
+
+- 31 Dec 2026: virlo.ai/trending-on-tiktok-this-week/2026-12-21 (copy 28 Dec): top Music video = IG @beastonkeyss "BEST PIANO TROLLING OF 2026" 44.3M (22 Dec), bold-claim hook. Hook rates 27 Dec: curiosity 46.6%, trend ref 44%, cliffhanger 43.3%, controversy 42.9%, question 31%.
+- 31 Dec 2026: "My 2026 exit song" / "My 2027 intro song" trend (fastcompany.com/91663078, 28 Dec; media.io trend page). Good for 1–3 Jan only.
