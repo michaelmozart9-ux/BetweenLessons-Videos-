@@ -1,5 +1,16 @@
 # Practice channel: light-loop log
 
+## 2026-12-31 evening run (videos for 1 Jan)
+**Fresh data** (Buffer, pulled 31 Dec 18:55): YT (metrics 30 Dec) lho 2,408 · wlh 3,009 · p43 3,038 · hj 3,277 · y27 1,416; 0 Practice YT uploads since 28 Dec (sil, phr drafts). IG 56–167 per post since 28 Dec. Site 24–31 Dec: 125 visitors, /plan/new 75, youtube.com 15; 0 plans since 13 Dec.
+**Radetzky dropped:** no source for the melody reachable here; not made from memory.
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Can you CONDUCT this? 2 → 3 → 4 → 5 beats (Mars) | new on both channels, no piano/table needed, pitch = metronome follows | 8.3 MADE (YT draft + IG) |
+| Oom-pah-pah left-hand waltz, Blue Danube | tap-on-table again, but new skill + 1 Jan timing; melody from memory, flagged | 8 MADE (IG) |
+| Radetzky clap-along | melody not verifiable → dead today | – |
+| Paradiddle table drum | 5th two-hands video in 9 days | – |
+
 ## 2026-12-25 evening run (videos for 26 Dec)
 **Fresh data** (Buffer, pulled 25 Dec 18:50): YT metrics NOT refreshed since 24 Dec 19:13 (Hand reach 25,472 + 14 · Clap Carol 5,253 · Ring finger 4,834 · Rhythm 3,336 · Finger numbers 2,513 + 2 · BPM 2,030 · Cross hands 1,537 · Hand jump 567 at 1 h) → no fresh per-video data. y27 went out 25 Dec 18:03:23 (0 so far). Instagram STILL disconnected (5th day).
 **Website 23–25 Dec (Lovable):** 65 visitors, /plan/new 23, sources direct 50, google.com 11, Google app 2, youtube.com 2; 43 desktop / 22 mobile. Plans: 0 roadmaps in 7 days (last 13 Dec), 51 all-time.
