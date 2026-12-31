@@ -27,3 +27,6 @@ The bar: each idea has its OWN mechanism. "Old format + new song" is not an idea
 | 21 | WILD Haydn's Farewell on piano: the hands "leave" one by one until 1 finger is left | the prince took the hint (1772) | need checked score notes of the finale | |
 | 22 | Drop 88 keys like dominoes, each 1.5× bigger | key 30 knocks over the Burj Khalifa (828 m) | Whitehead 1983 domino amplification ~1.5× | |
 | 23 | The organ that plays until 2640 (Halberstadt) | it changed chord on 5 Aug 2026 | Cage is copyrighted: show the story, never play it (euronews 5 Aug 2026) | |
+| 24 | Pause the video = your 2027 intro song (trend, Fast Company 28 Dec) | wheel stops on Ode to Joy | trend dates only 1–3 Jan | USED 1 Jan (ins) |
+| 25 | WILD This piano refuses to play Für Elise (review 31 Dec #7) | try 4 finally plays it | swerves must share the key | USED 1 Jan (rfe) |
+| 26 | Four Seasons: your 2027 intro song by birth season (review 31 Dec #4) | 4 seasons | DROPPED 1 Jan: no checked Vivaldi notes here (music21 corpus has none); Summer/Autumn/Winter from memory = "that's not it" comments | |

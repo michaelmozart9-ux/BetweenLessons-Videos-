@@ -234,3 +234,9 @@
 | 2026-12-31 | cnd Can you CONDUCT this? 2 → 5 beats, Holst's Mars (PRACTICE, pitch: tempo target + metronome) | Practice YT (draft)+IG | SALES+GROWTH | 8.3 | IG ≤300 (account reach cap); YT 2.5–4k 48h IF Michael posts the draft; 1+ visit src=yt2-conduct in 7 d | | |
 | 2026-12-31 | oom Oom-pah-pah: can your LEFT hand waltz? Blue Danube (PRACTICE, pitch: main work left hand alone + run-through) | Practice IG | SALES+GROWTH | 8 | IG 150–300 at 48 h | | |
 | 2026-12-31 | 48 h ACTUALS Practice | Practice | — | — | — | none newly due (cco/pcs/sil/mph logged in the 31 Dec review; phr/tum < 48 h) | Practice YT still 0 uploads since 28 Dec |
+
+### 31 Dec MAIN run (LIGHT loop, videos for 1 Jan) — see brains/main-log.md
+| 2026-12-31 | ins PAUSE the video = your 2027 intro song (trend; 13:00) | main | GROWTH | 8.5 | 2–4k YT 48h, 5+ "I got X" comments | | |
+| 2026-12-31 | tw20 PROMO Only 20 minutes a day? The Entertainer (warm-up / main work / run-through; 16:00) | main | SALES | 8 | 0.8–1.5k YT 48h, 2+ visits src=yt-20min in 7 d | | |
+| 2026-12-31 | rfe This piano REFUSES to play Für Elise (troll; 20:00) | main | GROWTH | 8 | 2–5k YT 48h | | |
+| 2026-12-31 | 48 h ACTUALS main (29 Dec tk1k/mlg/wwc now 48 h+) | main | — | — | — | NO DATA per video (5 credits); channel 212,197 views / 93 subs at 19:40 UTC = +2,026 since 15:45 UTC | unjudgeable (17th run) |

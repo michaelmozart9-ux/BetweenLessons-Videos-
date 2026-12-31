@@ -198,3 +198,10 @@
 - Judge: (1) 8.5. (2) 8.5. (3) 8 (promo, visits).
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube waits for the vidIQ 3-a-day reset → send_later 31 Dec 08:03 UTC (trig_01DbNbbXeRV87uShWPbAVn2b). postIds 09aad912 / 3178b84f / 7f2cd3a8.
 **31 Dec 09:16 UTC:** YouTube times dropped again overnight (re-set first). All 3 uploaded after rate-limit retries: bal OH29q_kli0w (13:00), nyd B6pAerjLRcc (16:00), shp 0S8DpxrTavo (20:00).
+
+## 2026-12-31 (videos for 1 Jan, New Year's Day)
+**Fresh data (31 Dec ~19:40 UTC):** main YT 212,197 views / 93 subs / 166 videos (free vidIQ) = +2,026 since the 15:45 review. 31 Dec posts: bal/nyd/shp YT completed, TikTok bal/nyd completed, shp 20:00 scheduled. Nothing pre-booked for 1 Jan. Per-video: NO DATA (5 credits). Scout: "My 2027 intro song" trend confirmed (fastcompany.com/91663078, 28 Dec; media.io trend page), timely 1–3 Jan only.
+- Planner: (1) review #4 Four Seasons by birth season. (2) review #7 WILD piano refuses Für Elise. (3) PROMO: new problem "no time: only 20 min a day" → 20-min session = warm-up / main work / run-through. (4) pause-roulette version of the intro-song trend (6 checked pieces from the kit).
+- Michael: (1) "Vivaldi from memory on the trend's one day = 'that's not it'. Same reason we dropped Radetzky." DEAD (no source: music21 corpus has no Vivaldi; other repos are out of scope). (4) replaces it: same trend, notes already checked in kit, pause = rewatch mechanism, never made. (2) "two famous-piece medleys in one day?" Roulette = viewer pauses, troll = surprise swerves, different payoff; swerves share A minor so they're seamless → ok. (3) "third A/B promo in a row?" No A/B this time: a timer story, new problem (time), real features only, plan labelled example → ok.
+- Judge: (4) 8.5, (2) 8, (3) 8 (promo, visits).
+**Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube waits for the vidIQ 3-a-day reset → send_later 1 Jan 08:03 UTC (trig_01XDVsVD6yUjxrXgEgoVk95k). postIds 3ed054f7 / bba84128 / 5f54c00a. YouTube publishAt kept by create this time (re-set anyway).
