@@ -197,3 +197,4 @@
 - Michael: (1) "Mountain King again 4 days after mkw?" Different format (sim, not wrong-note); genre proven outside; honest physics (gap must fit the ball) → ok. (2) A/B/C again after hum? Answer is an illusion, not a number; loop ending = rewatch → ok. (3) promo timely to the hour (NYE 16:00), features real, plan labelled example, no invented results → ok; not the Practice NYE video (pat/rub, Auld Lang Syne).
 - Judge: (1) 8.5. (2) 8.5. (3) 8 (promo, visits).
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube waits for the vidIQ 3-a-day reset → send_later 31 Dec 08:03 UTC (trig_01DbNbbXeRV87uShWPbAVn2b). postIds 09aad912 / 3178b84f / 7f2cd3a8.
+**31 Dec 09:16 UTC:** YouTube times dropped again overnight (re-set first). All 3 uploaded after rate-limit retries: bal OH29q_kli0w (13:00), nyd B6pAerjLRcc (16:00), shp 0S8DpxrTavo (20:00).
