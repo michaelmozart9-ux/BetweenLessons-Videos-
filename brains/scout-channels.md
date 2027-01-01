@@ -23,3 +23,4 @@
 
 - 31 Dec 2026: virlo.ai/trending-on-tiktok-this-week/2026-12-21 (copy 28 Dec): top Music video = IG @beastonkeyss "BEST PIANO TROLLING OF 2026" 44.3M (22 Dec), bold-claim hook. Hook rates 27 Dec: curiosity 46.6%, trend ref 44%, cliffhanger 43.3%, controversy 42.9%, question 31%.
 - 31 Dec 2026: "My 2026 exit song" / "My 2027 intro song" trend (fastcompany.com/91663078, 28 Dec; media.io trend page). Good for 1–3 Jan only.
+- 1 Jan 2027: Quitter's Day = Fri 8 Jan 2027 (nationaltoday.com/quitters-day; habi.app/insights/quitters-day). virlo.ai/trending/2026-12-29: #1 "New year, new era: 2027" 432K v/h, no piano topic in top 20.

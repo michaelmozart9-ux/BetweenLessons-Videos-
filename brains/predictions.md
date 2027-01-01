@@ -240,3 +240,16 @@
 | 2026-12-31 | tw20 PROMO Only 20 minutes a day? The Entertainer (warm-up / main work / run-through; 16:00) | main | SALES | 8 | 0.8–1.5k YT 48h, 2+ visits src=yt-20min in 7 d | | |
 | 2026-12-31 | rfe This piano REFUSES to play Für Elise (troll; 20:00) | main | GROWTH | 8 | 2–5k YT 48h | | |
 | 2026-12-31 | 48 h ACTUALS main (29 Dec tk1k/mlg/wwc now 48 h+) | main | — | — | — | NO DATA per video (5 credits); channel 212,197 views / 93 subs at 19:40 UTC = +2,026 since 15:45 UTC | unjudgeable (17th run) |
+
+### 1 Jan BUSINESS REVIEW (full loop, 2 rounds) — see brains/reviews/2027-01-01.md
+| 2027-01-01 | 48 h ACTUALS Practice (phr/tum IG) | Practice | — | — | — | phr IG 114 at 22 h (pred 300+), tum IG 127 at 21 h (pred 250+); sil/phr/cnd YT still drafts | Judge over-predicted IG again (4th) |
+| 2027-01-01 | 48 h ACTUALS main (hum/fe8/mos/bal/nyd/shp) | main | — | — | — | NO DATA per video; channel +4,504/24 h, subs 93; src visits: youtube.com 0 in 48 h → fe8/nyd 0 visits (pred 2+) | Judge wrong on promo visits (0 of 2+) |
+| 2027-01-01 | 1 Practice YT via vidIQ (post sil/phr/cnd, 1/day) | Practice | GROWTH | 9.5 | 3 uploads in 3 days, ~2.5k each at 48 h | | |
+| 2027-01-01 | 2 Funnel fix + real-human event | website | SALES | 9.5 | real human count known in 48 h; 1 stranger plan in 7 d | | |
+| 2027-01-01 | 3 Per-video read once (10 credits) | process | DECISIONS | 9 | all main rows 28 Dec–1 Jan judged | | |
+| 2027-01-01 | 4 Quitter's Day promo 8 Jan 16:00 | main | SALES | 8.5 | 1–2k YT 48h, 2+ visits src=yt-quitters in 7 d | | |
+| 2027-01-01 | 5 WILD Short → site game (clap-back) | Practice + site | SALES | 8 | 5+ visits src=yt2-game in 7 d, 1 plan from /games | | |
+| 2027-01-01 | 6 WILD One wrong note is a virus (Turkish March) | main | GROWTH | 8 | 2–4k YT 48h | | |
+| 2027-01-01 | 7 WILD Piano with 9 secret keys (Bösendorfer 97) | main | GROWTH | 8 | 2–4k YT 48h | | |
+| 2027-01-01 | 8 Practice IG 1/day 3 days | Practice IG | GROWTH | 8 | 1 post 500+ at 48 h | | |
+| 2027-01-01 | 9 Piece pages, real Day 1 instantly | website | SALES | 8.5 | 2+ plans from piece pages in 7 d | | |
