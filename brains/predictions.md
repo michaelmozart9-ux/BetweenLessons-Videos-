@@ -253,3 +253,11 @@
 | 2027-01-01 | 7 WILD Piano with 9 secret keys (Bösendorfer 97) | main | GROWTH | 8 | 2–4k YT 48h | | |
 | 2027-01-01 | 8 Practice IG 1/day 3 days | Practice IG | GROWTH | 8 | 1 post 500+ at 48 h | | |
 | 2027-01-01 | 9 Piece pages, real Day 1 instantly | website | SALES | 8.5 | 2+ plans from piece pages in 7 d | | |
+
+### 1 Jan PRACTICE run (LIGHT loop, videos for 2 Jan) — fresh data: Buffer (read 1 Jan 18:52 UTC; YT metrics 1 Jan 04:03): lho 2,479, wlh 3,040, p43 3,044, y27 1,416, hj 3,333; Practice YT still 0 uploads since 28 Dec (sil/phr/cnd drafts). IG (1 Jan 13:38): wlh 272, p43 171, mph 133, sil 130, mng 129, tum 127, cco 120, phr 114, cdv 90, pcs 64, xms 57. Site 25 Dec–1 Jan: 108 visitors, /plan/new 73, Direct 92, youtube.com 14; roadmaps 0 in 7 d (last 13 Dec, 51 total). Scout: free search = SEO spam only, nothing with views.
+- Planner: (1) hidden +5%/bar Turkish March, which bar did you notice? problem = rushing/too-big tempo jumps → too easy = next session +5%. (2) memory test, tap back 4 → 8 → 12 notes (Ode to Joy) → one small chunk as main work. (3) Hanon No. 1 speed follow-along: killed (5th finger-sequence video in 12 days: fng/mph/tum). (4) Haydn Surprise dynamics tap: killed (no real product feature for dynamics, pitch would not follow).
+- Michael: (1) never done on either channel; the reveal number is the payoff; the pitch IS the feature (5%). Passes. (2) "fng 22 Dec also showed Ode to Joy finger numbers" — format differs (memory, numbers hidden, score /3), piece repeat only; passes with warning.
+- Judge (50% views / 50% conversion): (1) views 8.5, conversion 9 → 8.8 → Practice YouTube (draft). (2) views 7.5 (IG reach ~130 cap), conversion 8.5 → 8.
+| 2027-01-01 | spd Turkish March is speeding up: which bar did you notice? (PRACTICE, pitch: too easy = next session +5%) | Practice YT (draft)+IG | SALES+GROWTH | 8.8 | IG 150–300 at 48 h; YT 2.5–4k 48h IF the draft is posted; 1+ visit src=yt2-speeding-up in 7 d | | |
+| 2027-01-01 | mem Can you remember this? tap it back, 4 → 8 → 12 notes, Ode to Joy (PRACTICE, pitch: one small chunk as main work) | Practice IG | SALES+GROWTH | 8 | IG 150–300 at 48 h | | |
+| 2027-01-01 | 48 h ACTUALS Practice | Practice | — | — | — | phr IG 114 / tum IG 127 (both ~48 h at 18:50, metrics from 13:38); cnd/oom < 48 h | Judge over-predicted IG (5th); cnd YT still a draft |

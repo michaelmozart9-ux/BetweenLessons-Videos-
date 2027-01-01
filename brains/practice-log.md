@@ -1,5 +1,15 @@
 # Practice channel: light-loop log
 
+## 2027-01-01 evening run (videos for 2 Jan)
+**Fresh data** (Buffer, pulled 1 Jan 18:52): YT (metrics 1 Jan 04:03) hj 3,333 · p43 3,044 · wlh 3,040 · lho 2,479 · y27 1,416; 0 Practice YT uploads since 28 Dec (sil, phr, cnd drafts). IG 57–272 per post. Site 25 Dec–1 Jan: 108 visitors, /plan/new 73, youtube.com 14; 0 plans since 13 Dec.
+**Planner → Michael → Judge**
+| idea | Michael | Judge |
+|---|---|---|
+| Turkish March speeds up 5% every bar: which bar did you notice? | new on both channels, number reveal payoff, pitch = the real +5% feature | 8.8 MADE (YT draft + IG) |
+| Memory test: tap it back 4 → 8 → 12 notes (Ode to Joy) | new format; piece overlaps fng (22 Dec) | 8 MADE (IG) |
+| Hanon No. 1 speed follow-along | 5th finger-sequence video in 12 days | – |
+| Haydn Surprise dynamics tap | no product feature for dynamics, pitch would not follow | – |
+
 ## 2026-12-31 evening run (videos for 1 Jan)
 **Fresh data** (Buffer, pulled 31 Dec 18:55): YT (metrics 30 Dec) lho 2,408 · wlh 3,009 · p43 3,038 · hj 3,277 · y27 1,416; 0 Practice YT uploads since 28 Dec (sil, phr drafts). IG 56–167 per post since 28 Dec. Site 24–31 Dec: 125 visitors, /plan/new 75, youtube.com 15; 0 plans since 13 Dec.
 **Radetzky dropped:** no source for the melody reachable here; not made from memory.
