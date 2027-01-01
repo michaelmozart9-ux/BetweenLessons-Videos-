@@ -206,3 +206,10 @@
 - Judge: (4) 8.5, (2) 8, (3) 8 (promo, visits).
 **Posting:** TikTok 13:00/16:00/20:00 scheduled. YouTube waits for the vidIQ 3-a-day reset → send_later 1 Jan 08:03 UTC (trig_01XDVsVD6yUjxrXgEgoVk95k). postIds 3ed054f7 / bba84128 / 5f54c00a. YouTube publishAt kept by create this time (re-set anyway).
 **1 Jan 08:50 UTC:** YouTube times dropped again overnight (re-set first). Uploaded: tw20 PHkVnR_QAIE (08:06), ins Zpq2tMTetIU + rfe WXUn8Zq7bLY (08:36 after rate-limit retries).
+
+## 2027-01-01 (videos for 2 Jan)
+**Fresh data (1 Jan ~19:35 UTC):** main YT 216,585 views / 93 subs / 169 videos (free vidIQ) = +1,910 since the 15:45 review. 1 Jan: ins/tw20 TikTok completed, rfe TikTok 20:00 scheduled. Nothing pre-booked for 2 Jan. Per-video: NO DATA (paid). Scout: skipped beyond the review's finds (same day, free search returned only reference pages).
+- Planner: (1) review P6 WILD virus (idea #16). (2) review P7 WILD Bösendorfer 97 keys (idea #19). (3) NEW flip the piano upside down: mirror around D, minor → major (Beethoven 5th, Chopin Funeral March). (4) PROMO new problem "never know when to move on" → tempo target + weekly milestone + too easy +5% (Canon in D).
+- Michael: (1) "Turkish March is the Practice video today (spd)." Different format (virus vs tempo); kept with warning, review picked it. (2) "f3 keyboard stops at C2 (MIDI 36); the 9 extra keys ARE the video." Needs an engine change → moved to a later day, not faked. (3) never made on either channel; payoff is a real, checkable fact (inverted minor triad = major triad); hook glimpse shows only the sad chord + spin, no answer. (4) not fe8/nyd/tw20's problem; features real; plan labelled example; attempt 41 labelled Illustration.
+- Judge: (1) 8, (3) 8.5, (4) 8 (promo, visits). (2) not made today.
+**Posting:** TikTok 13:00/16:00/20:00; YouTube waits for the vidIQ 3-a-day reset → send_later 2 Jan 08:03 UTC (trig_011FDUrwNbUYVSJ1CY1YNH4m). postIds e2608e09 / 89983c30 / 073e57f6. YouTube publishAt kept by create (re-set before publish anyway).

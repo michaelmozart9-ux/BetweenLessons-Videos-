@@ -261,3 +261,9 @@
 | 2027-01-01 | spd Turkish March is speeding up: which bar did you notice? (PRACTICE, pitch: too easy = next session +5%) | Practice YT (draft)+IG | SALES+GROWTH | 8.8 | IG 150–300 at 48 h; YT 2.5–4k 48h IF the draft is posted; 1+ visit src=yt2-speeding-up in 7 d | | |
 | 2027-01-01 | mem Can you remember this? tap it back, 4 → 8 → 12 notes, Ode to Joy (PRACTICE, pitch: one small chunk as main work) | Practice IG | SALES+GROWTH | 8 | IG 150–300 at 48 h | | |
 | 2027-01-01 | 48 h ACTUALS Practice | Practice | — | — | — | phr IG 114 / tum IG 127 (both ~48 h at 18:50, metrics from 13:38); cnd/oom < 48 h | Judge over-predicted IG (5th); cnd YT still a draft |
+
+### 1 Jan MAIN run (LIGHT loop, videos for 2 Jan) — see brains/main-log.md
+| 2027-01-01 | vir One wrong note is a VIRUS: Turkish March at 100% (idea #16; 13:00) | main | GROWTH | 8 | 2–4k YT 48h, 5+ YES/NO comments | | |
+| 2027-01-01 | rdy PROMO Canon in D: is it good enough yet? (tempo target + weekly milestone + too easy +5%; 16:00) | main | SALES | 8 | 0.8–1.5k YT 48h, 1+ visit src=yt-ready in 7 d | | |
+| 2027-01-01 | flp Flip the piano UPSIDE DOWN: saddest song turns happy? (new idea #27; 20:00) | main | GROWTH | 8.5 | 2–5k YT 48h, 5+ sad/happy comments | | |
+| 2027-01-01 | 48 h ACTUALS main (30 Dec hum/fe8/mos now 48 h+) | main | — | — | — | NO DATA per video (paid); channel 216,585 views / 93 subs at 19:35 UTC = +1,910 since 1 Jan 15:45 review | unjudgeable (19th run) |

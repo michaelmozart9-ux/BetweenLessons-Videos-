@@ -18,7 +18,7 @@ The bar: each idea has its OWN mechanism. "Old format + new song" is not an idea
 | 13 | How old are your ears? | note climbs until you can't hear it | YouTube cuts the very top; not a medical test | |
 | 14 | The key nobody ever plays | key 88 waits all concert for its one note | | |
 | 15 | The left hand goes on strike | the song falls apart, then it comes back | | |
-| 16 | One wrong note is a virus | infects more keys on every repeat | | |
+| 16 | One wrong note is a virus | infects more keys on every repeat | | USED 2 Jan (vir): Turkish March, infected = 1 key down, 100% = same tune in G# minor |
 | 17 | Day 1 you plays a duet with Day 42 you | PROMO; label "Illustration" | | |
 
 | 18 | Can the ball escape 88 keys? | every bounce plays a note and breaks a key | real simulation, real result | USED 31 Dec (bal): kit/bal/sim.py, escaped after 50 bounces, 38 keys left; gap must fit the whole ball |
@@ -30,3 +30,7 @@ The bar: each idea has its OWN mechanism. "Old format + new song" is not an idea
 | 24 | Pause the video = your 2027 intro song (trend, Fast Company 28 Dec) | wheel stops on Ode to Joy | trend dates only 1–3 Jan | USED 1 Jan (ins) |
 | 25 | WILD This piano refuses to play Für Elise (review 31 Dec #7) | try 4 finally plays it | swerves must share the key | USED 1 Jan (rfe) |
 | 26 | Four Seasons: your 2027 intro song by birth season (review 31 Dec #4) | 4 seasons | DROPPED 1 Jan: no checked Vivaldi notes here (music21 corpus has none); Summer/Autumn/Winter from memory = "that's not it" comments | |
+| 27 | Flip the piano upside down (mirror around D) | sad pieces turn happy: minor ↔ major | inversion of a minor triad = major triad | USED 2 Jan (flp): Beethoven 5th + Chopin Funeral March |
+| 28 | WILD The piano is secretly symmetrical: Für Elise played on the mirrored keyboard by a second "mirror" glove at the same time | the duet is a new piece | mirror maths checked in flp | |
+| 29 | Every key is a different year (A0 = 1700 → C8 = 2050): play the history of the piano | hit the year the piano got 88 keys (~1880s) | Steinway 88 keys date | |
+| 30 | One note per country: 88 keys = 88 anthems' first notes | national anthems are mostly public domain? check each | skip any with copyrighted music | |

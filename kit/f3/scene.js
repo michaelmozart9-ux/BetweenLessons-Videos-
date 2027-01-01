@@ -118,6 +118,9 @@ function ui(t) {
   let fl = 0; for (const [c, a0] of UI.flash) if (t >= c && t < c + 0.25) fl = Math.max(fl, a0 * (1 - (t - c) / 0.25)); $("flash").style.opacity = fl.toFixed(3);
   const ek = ease((t - CHORD - 0.1) / 0.25); $("cta").style.opacity = ek.toFixed(3); $("cta").style.transform = `scale(${lerp(0.85, 1, ek).toFixed(3)})`; $("dim").style.opacity = (0.32 * ek).toFixed(3);
   if (plan) plan(t);
+  // optional UI.flip = [[t0, dur], ...]: the whole 3D stage spins 360° (used for "flip the piano upside down")
+  let fr = 0, fs = 1; for (const [c, d] of UI.flip || []) if (t >= c && t < c + d) { const k = easeIO((t - c) / d); fr = 360 * k; fs = 1 - 0.28 * Math.sin(Math.PI * k); }
+  $("gl").style.transform = fr ? `rotate(${fr.toFixed(2)}deg) scale(${fs.toFixed(3)})` : "";
 }
 // ---------- per-frame
 window.render = (t) => core(t);
